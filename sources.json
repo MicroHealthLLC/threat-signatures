@@ -245,10 +245,10 @@
       "area": "nids/etopen",
       "include": [
         "rules/*.rules",
-        "LICENSE",
-        "BSD-License.txt",
-        "gpl-2.0.txt",
-        "classification.config"
+        "rules/LICENSE",
+        "rules/BSD-License.txt",
+        "rules/gpl-2.0.txt",
+        "rules/classification.config"
       ],
       "exclude": [
         "rules/emerging-deleted.rules",
@@ -262,7 +262,30 @@
         "classification.config"
       ],
       "validate": "nids",
-      "note": "Proofpoint's Emerging Threats Open ruleset for Suricata 7, the network IDS corpus. Mixed licence, named per sid in its own LICENSE: sids 2000000-2799999 are BSD-3-Clause, sids 1-3464 and 100000000-100000908 are GPL-2.0-only. Kept whole and unmerged for exactly that reason. deleted and retired (rules ET withdrew) and ja3 (MD5 fingerprints, not FIPS-approved) are left out. The archive is pinned by sha256; upstream publishes over the same URL daily, so the pin moves by a reviewed pull request."
+      "note": "Proofpoint's Emerging Threats Open ruleset for Suricata 7, the network IDS corpus. Mixed licence, named per sid in its own LICENSE: sids 2000000-2799999 are BSD-3-Clause, sids 1-3464 and 100000000-100000908 are GPL-2.0-only. Kept whole and unmerged for exactly that reason. deleted and retired (rules ET withdrew) and ja3 (MD5 fingerprints, not FIPS-approved) are left out. The archive is pinned by sha256; upstream publishes over the same URL daily, so the pin moves by a reviewed pull request.",
+      "rename": [
+        [
+          "rules/LICENSE",
+          "LICENSE"
+        ],
+        [
+          "rules/BSD-License.txt",
+          "BSD-License.txt"
+        ],
+        [
+          "rules/gpl-2.0.txt",
+          "gpl-2.0.txt"
+        ],
+        [
+          "rules/classification.config",
+          "classification.config"
+        ]
+      ],
+      "license_files": [
+        "LICENSE",
+        "BSD-License.txt",
+        "gpl-2.0.txt"
+      ]
     },
     "ossec": {
       "kind": "github",
@@ -299,6 +322,9 @@
           "contrib/ossec-testing/tests/",
           "tests/"
         ]
+      ],
+      "license_files": [
+        "LICENSE"
       ]
     },
     "sigma": {
@@ -318,7 +344,10 @@
         "LICENSE"
       ],
       "validate": "sigma",
-      "note": "SigmaHQ's detection rules under the Detection Rule License 1.1. The rules are mirrored as SigmaHQ writes them; which statuses a consumer imports and how they are translated is the consumer's policy, not this repository's. rules-threat-hunting, -placeholder, -compliance, -dfir, deprecated and unsupported are not mirrored: they are not verdicts about a host."
+      "note": "SigmaHQ's detection rules under the Detection Rule License 1.1. The rules are mirrored as SigmaHQ writes them; which statuses a consumer imports and how they are translated is the consumer's policy, not this repository's. rules-threat-hunting, -placeholder, -compliance, -dfir, deprecated and unsupported are not mirrored: they are not verdicts about a host.",
+      "license_files": [
+        "LICENSE"
+      ]
     }
   }
 }

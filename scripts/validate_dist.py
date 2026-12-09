@@ -83,6 +83,12 @@ def check_mirrors(bad: list[str]) -> dict[str, int]:
                 if kept.strip() != text.strip():
                     bad.append(f"dist/{rel}: it holds something its check does not keep")
                 n += mirror._count(m.get("validate", "none"), text)
+        for lf in m.get("license_files") or []:
+            if not os.path.exists(os.path.join(area, *lf.split("/"))):
+                # The one thing that must travel with a corpus under someone
+                # else's licence. Shipping GPLv2 rules without GPLv2 beside
+                # them is the licence breach, not a missing file.
+                bad.append(f"dist/{m['area']}/{lf} is missing — a mirror ships with the licence it arrived under")
         if n == 0:
             # Rule 1: nothing read is not a pass.
             bad.append(f"dist/{m['area']}: no rule was read — the mirror is empty or was not built")

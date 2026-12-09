@@ -18,6 +18,10 @@
     "rules/emerging-malware.rules: sid 2037797": "it quotes a Google OAuth refresh token, which no repository can publish"
    },
    "files": {
+    "BSD-License.txt": "2fba5e256c061fd24855c2a46d2ecf9f4eed7869cdf3b5a22d53fc26578ae906",
+    "LICENSE": "03ecce62500a3fbc131dc41b99b3e69632101542e3fc9a303698ef8578c4d4b3",
+    "classification.config": "94d360a6a9b47e4d5658b1bf9050407fff8317f47c295c8a801dbc3ecc982bad",
+    "gpl-2.0.txt": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
     "rules/botcc.portgrouped.rules": "3daac5427d24c2b31c9d92fb0e28215f1ee8e36012691f4c9f88585370753b7a",
     "rules/botcc.rules": "00301b84b0605c6ebe7daf47590dabaa7d57ca12fd8d056c56de1e3f8700323c",
     "rules/ciarmy.rules": "514f31be8d77fbfd2b6fc01169beea5114dc0ecc02e9403bcd3b1b5db112f207",
@@ -70,7 +74,7 @@
     "rules/threatview_CS_c2.rules": "58dfaa407fa7a037e0643e0f216c2458b31a93c18f01777d45be5bf453028d6a",
     "rules/tor.rules": "58c61069c8d6bf7a5a44e2c59f61541668d59ca7b7dad97c8801aac57c51a3a6"
    },
-   "kept": 51,
+   "kept": 55,
    "license": "BSD-3-Clause and GPL-2.0-only",
    "pin": "de3a777b82e46b814e5cfc44fa6b17d97c8a4b9338ffc46fe9f5be953884e52f",
    "rules": 52690
