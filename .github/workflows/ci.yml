@@ -33,7 +33,9 @@ jobs:
         run: python3 scripts/build.py
 
   publish:
-    if: github.event_name != 'pull_request'
+    # Only here: a fork that turns Actions on never runs it (secrets are never
+    # copied to a fork, and its pushes would only reach the fork).
+    if: github.event_name != 'pull_request' && github.repository == 'MicroHealthLLC/threat-signatures'
     runs-on: ubuntu-latest
     permissions:
       contents: write

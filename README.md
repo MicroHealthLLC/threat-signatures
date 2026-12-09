@@ -22,6 +22,50 @@ Read them from `main`, e.g.
 In Tueri Core they are the feeds **Tueri Threat Signatures** and **Tueri Threat
 Signatures (malware SHA-256s)**, on by default.
 
+## What to use it for
+
+| You want to | Use | With |
+|---|---|---|
+| Find malware in files on disk, in uploads, in a mail gateway or an archive | `dist/product/yara.yar` | any YARA 4.x engine (`yara -r dist/product/yara.yar <dir>`), YARA-X, ClamAV (`.yar` is accepted), Tueri Core's own scanner |
+| Block or flag known malware by its exact hash | `dist/product/sha256.txt` | an EDR or antivirus custom-IOC list, a SIEM lookup table, a mail or web proxy, `sha256sum` and `grep` |
+| Alert on a host's logs | `dist/product/hids.xml` | Wazuh or OSSEC (as a local rules file), Tueri Core's HIDS |
+| Alert on network traffic | `dist/product/nids.rules` | Suricata (`rule-files:`), Tueri Core's NIDS |
+| Find vulnerable or malicious code in a repository | `dist/product/sast/` | Opengrep or Semgrep (`opengrep scan --config dist/product/sast/ .`) |
+
+They are detection content: they tell you a thing matches. None of them is
+an instruction to delete anything. Test new rules on your own clean files
+before you let anything act on a match by itself.
+
+## Licensing
+
+You may use, copy and redistribute everything in `dist/`, including inside a
+commercial product, as long as you keep the notices: **`dist/NOTICE.md` and
+`dist/licenses/` go with any copy**. Every YARA rule also carries its own
+`license`, `author` and source in its meta; keep them.
+
+| Content | Licence | What it asks |
+|---|---|---|
+| This repository's scripts, workflows and docs, and every contribution under `contributions/` (and what is built from them) | [MIT](LICENSE), MicroHealth, LLC | Keep the copyright and licence notice |
+| Rules and hashes from the upstream sources below | each source's own: MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, CC0-1.0, or the Detection Rule License 1.1 (DRL) | Keep the notice; Apache-2.0 also asks you to say what changed (every rule's meta names its source); the **DRL** asks that a rule's author be credited where the rule is used and, where practicable, in what a match shows |
+
+Only those licences are let in (`licenses.json`, enforced by the build). A
+rule whose own meta names another licence — non-commercial (CC BY-NC), GPL —
+is dropped even when its repository is open, and so are GPL rule sets,
+Elastic's rules (Elastic License 2.0) and abuse.ch's exports whose
+commercial use may need a Spamhaus subscription. Every rule dropped, and why,
+is in `rules.lock.json`. This summary is not legal advice; the licence texts
+in `dist/licenses/` are what applies.
+
+## Forks
+
+Fork it freely. A fork gets the files, never this repository's secrets:
+GitHub does not copy secrets into a fork, a pull request from a fork runs
+without them, and every workflow job that uses a secret or pushes is limited
+to `MicroHealthLLC/threat-signatures` itself, so a fork that turns Actions on
+runs none of them. A Tueri Core deployment contributes through a fork with
+its own token; the contributions workflow here reads that pull request's
+files as data and never runs anything from it.
+
 ## Where the content comes from
 
 - **Open-licence sources**, each pinned to one commit in [`sources.json`](sources.json):

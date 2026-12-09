@@ -16,6 +16,8 @@ permissions:
 
 jobs:
   verify:
+    # Only in this repository; a fork's copy never runs with anyone's token.
+    if: github.repository == 'MicroHealthLLC/threat-signatures'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -39,10 +41,12 @@ jobs:
           n=0
           while IFS=$'\t' read -r status path; do
             n=$((n+1))
-            case "$path" in
-              contributions/*/*) ;;
-              *) echo "$path: a contribution changes only contributions/" >> "$RUNNER_TEMP/problems.txt"; continue ;;
-            esac
+            # Exactly contributions/<kind>/<name>, safe characters only: a
+            # path is written under $RUNNER_TEMP/pr, so nothing in it may
+            # climb out of there (no "..", no further directories).
+            if ! [[ "$path" =~ ^contributions/(yara|sha256|hids|nids|sast)/[A-Za-z0-9][A-Za-z0-9._-]{0,127}$ ]] || [[ "$path" == *..* ]]; then
+              echo "$path: a contribution adds contributions/<kind>/<name> only" >> "$RUNNER_TEMP/problems.txt"; continue
+            fi
             if [ "$status" != added ]; then
               echo "$path: $status — a contribution only adds files" >> "$RUNNER_TEMP/problems.txt"; continue
             fi

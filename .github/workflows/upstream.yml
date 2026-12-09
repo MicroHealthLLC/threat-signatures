@@ -13,6 +13,7 @@ permissions:
 
 jobs:
   update:
+    if: github.repository == 'MicroHealthLLC/threat-signatures'
     runs-on: ubuntu-latest
     permissions:
       contents: write
