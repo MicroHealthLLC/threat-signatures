@@ -11,6 +11,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 
+import purpose
 import yara_split
 
 KINDS = {"yara": "yar", "sha256": "json", "hids": "xml", "nids": "rules", "sast": "yaml"}
@@ -104,7 +105,12 @@ def check_yara(content: str) -> str | None:
         return "include is not accepted"
     if not r.condition.strip():
         return "the rule has no condition"
-    return None
+    # The same bar every source's rule is held to (purpose.py): a
+    # contribution has to read as a verdict about a file.
+    why = purpose.hunting(r.name, r.meta, r.tags, r.condition)
+    if why:
+        return why
+    return purpose.all_strings_common(content)
 
 
 def check_nids(content: str) -> str | None:

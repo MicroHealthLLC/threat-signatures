@@ -11,7 +11,9 @@ where it names one, else its source's — is in licenses.json; it gets meta
 the BSD licences ask), so every consumer can read where it came from. Rules
 are deduplicated by name and by body (the first source in sources.json wins),
 a rule that needs a rule which was dropped is dropped too, and global rules,
-`include`, and rules that need a scanner's external variables are dropped.
+`include`, rules that need a scanner's external variables, hunting rules and
+rules every string of which is a word ordinary files contain (purpose.py) are
+dropped.
 Every dropped rule is in rules.lock.json with its reason. Standard library
 only."""
 
@@ -30,6 +32,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import checks  # noqa: E402
+import purpose  # noqa: E402
 import yara_split  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
@@ -115,6 +118,14 @@ def build(files_of=fetch) -> dict:
                 why = "needs a scanner's external variables"
             elif r.name in names:
                 why = "a rule of this name is already in the set"
+            else:
+                # It has to read as a verdict about a file, not as a lead
+                # (purpose.py). Everything here is read by every Tueri Core
+                # by default, and a match there can quarantine a file.
+                refs = bool(yara_split.references(r, file_names))
+                why = purpose.hunting(r.name, r.meta, r.tags, r.condition, refs=refs)
+                if not why:
+                    why = purpose.all_strings_common(r.text)
             if why:
                 dropped[r.name] = why
             else:

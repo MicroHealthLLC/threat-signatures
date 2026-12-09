@@ -24,6 +24,7 @@ class Rule:
     meta: dict[str, str] = field(default_factory=dict)
     imports: set[str] = field(default_factory=set)
     condition: str = ""
+    tags: set[str] = field(default_factory=set)
 
     @property
     def private(self) -> bool:
@@ -140,6 +141,7 @@ def split(src: str) -> list[Rule]:
                 meta=_meta(body),
                 imports={i for i in imports if re.search(rf"\b{re.escape(i)}\.", body)},
                 condition=_section(body, "condition"),
+                tags=set((m.group(3) or "").split()),
             )
         )
         pos = end
