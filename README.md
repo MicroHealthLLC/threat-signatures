@@ -96,8 +96,13 @@ Every rule dropped, and why, is in [`rules.lock.json`](rules.lock.json).
   is in the set once.
 - A contribution's pull request is checked by `scripts/verify_contribution.py`
   from the base branch, on the pull request's files read as data: nothing from
-  a pull request is executed. It is merged only when every file passes and
-  touches only `contributions/`.
+  a pull request is executed. It is merged automatically only when every file
+  passes, touches only `contributions/`, and comes from a MicroHealthLLC
+  member or the contribution relay's account (`TRUSTED_CONTRIBUTORS`); anyone
+  else's waits for a person, because every Tueri Core reads what is merged.
+- In Tueri Core, a match from a contributed rule or hash (as against a
+  curated source) is a proposal a person decides, never an automatic
+  quarantine.
 - Upstream sources move by a daily pull request a person reviews.
 
 ## Develop

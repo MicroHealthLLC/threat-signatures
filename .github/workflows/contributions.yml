@@ -4,8 +4,12 @@ name: Contributions
 # so it NEVER checks out or runs the pull request's code: it checks out the
 # base branch, reads the pull request's files through the API as data, checks
 # them with the base branch's scripts/verify_contribution.py, and merges only
-# when every file is a new file under contributions/ and passes. Anything else
-# is left for a person, with the reasons in a comment.
+# when every file is a new file under contributions/ and passes AND the
+# author is trusted: a member of MicroHealthLLC, or an account named in the
+# repository variable TRUSTED_CONTRIBUTORS (the contribution relay's). Every
+# Tueri Core reads what is merged, so a stranger's well-formed rule is never
+# merged by a machine. Anything else is left for a person, with the reasons
+# in a comment.
 on:
   pull_request_target:
     types: [opened, synchronize, reopened]
@@ -57,6 +61,10 @@ jobs:
           if [ "$n" -gt 50 ]; then echo "more than 50 files in one pull request" >> "$RUNNER_TEMP/problems.txt"; fi
       - name: Check them
         id: check
+        env:
+          ASSOC: ${{ github.event.pull_request.author_association }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          TRUSTED: ${{ vars.TRUSTED_CONTRIBUTORS }}
         run: |
           set -uo pipefail
           paths=$(cat "$RUNNER_TEMP/paths.txt" 2>/dev/null || true)
@@ -64,6 +72,13 @@ jobs:
             python3 -I scripts/verify_contribution.py "$RUNNER_TEMP/pr" $paths >> "$RUNNER_TEMP/problems.txt" || true
           fi
           grep -v " file(s) checked, 0 problem(s)$" "$RUNNER_TEMP/problems.txt" | grep -v "file(s) checked" > "$RUNNER_TEMP/bad.txt" || true
+          case "$ASSOC" in
+            OWNER|MEMBER) ;;
+            *)
+              if ! printf '%s\n' $TRUSTED | grep -qx -- "$AUTHOR"; then
+                echo "$AUTHOR is not a MicroHealthLLC member or a trusted contributor: a person reviews it" >> "$RUNNER_TEMP/bad.txt"
+              fi ;;
+          esac
           if [ -s "$RUNNER_TEMP/bad.txt" ]; then echo "ok=false" >> "$GITHUB_OUTPUT"; else echo "ok=true" >> "$GITHUB_OUTPUT"; fi
       - name: Merge
         if: steps.check.outputs.ok == 'true'
