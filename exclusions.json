@@ -1,4 +1,33 @@
 {
   "_comment": "Rules left out by name, each with the reason: a rule that matched clean files (a false positive) or is known to be wrong. A reviewed change, never a default. Listed in rules.lock.json as dropped with this reason.",
-  "rules": {}
+  "rules": {
+    "AutoIT_Script": "matched clean system libraries (libclamav, libgsf): detects any AutoIt script, not malware",
+    "Embedded_PE": "matched a clean system library (libclamav): detects any embedded PE file, not malware",
+    "PE_File": "matched a clean system library (libclamav): detects any PE file, not malware",
+    "eicar_substring_test": "matches the EICAR test string, which Tueri Core's own agent carries for its self-test",
+    "malware_PlugX_config": "matched clean system libraries (Qt6 Core, MediaInfo)",
+    "hacktool_socat_strings": "matches the socat binary Linux distributions install: a tool, not malware",
+    "PowerTool": "too broad, ordinary files would match: a file containing only \"Modify kill process Bug.\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "RagnarLocker": "too broad, ordinary files would match: a file containing only \"---END KEY R_R---\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "Satan_Mutexes": "too broad, ordinary files would match: a file containing only \"STA__APP\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "dino": "too broad, ordinary files would match: a file containing only \"you forgot value name\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "stack_string": "too broad, ordinary files would match: a file containing only the regular expression $bp matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "not_ms": "too broad, ordinary files would match: its condition is true without any of its strings (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "EquationGroup_smash": "too broad, ordinary files would match: a file containing only \"no port. assuming 22...\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "IronTiger_ASPXSpy": "too broad, ordinary files would match: a file containing only \"IIS Spy\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "Suspicious_BAT_Strings": "too broad, ordinary files would match: a file containing only \"ping 192.0.2.2 -n 1\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "APT_MAL_CN_Wocao_xserver_csharp": "too broad, ordinary files would match: a file containing only \"public class xserver\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "Nautilus_forensic_artificats": "too broad, ordinary files would match: a file containing only \"ar_sa.txt\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "SUSP_LNX_SH_CryptoMiner_Indicators_Dec20_1": "too broad, ordinary files would match: a file containing only \"miner running\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "EXPL_Log4j_CallBackDomain_IOCs_Dec21_1": "too broad, ordinary files would match: a file containing only the regular expression $xr1 matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "SUSP_EXPL_OBFUSC_Dec21_1": "too broad, ordinary files would match: a file containing only \"<html\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "Armitage_MeterpreterSession_Strings": "too broad, ordinary files would match: a file containing only \"sniffer_dump\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "Empire_Invoke_DllInjection": "too broad, ordinary files would match: a file containing only \"-Dll evil.dll\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "PUA_Crypto_Mining_CommandLine_Indicators_Oct21": "too broad, ordinary files would match: a file containing only \" -o pool.\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "HackTool_Samples": "too broad, ordinary files would match: a file containing only \"Dump system passwords\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "ngh_php_php": "too broad, ordinary files would match: a file containing only \"NGH edition\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "r57shell_php_php": "too broad, ordinary files would match: a file containing only \"RusH security team\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "ClamAV_Emotet_String_Aggregate": "too broad, ordinary files would match: a file containing only \"Case 106092274\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "hacktool_windows_mimikatz_copywrite": "too broad, ordinary files would match: a file containing only \"Kiwi en C\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)"
+  }
 }

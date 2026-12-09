@@ -5,7 +5,7 @@
   "nids": 0,
   "sast": 0,
   "sha256": 13278,
-  "yara_rules": 9428
+  "yara_rules": 9398
  },
  "sources": {
   "atr": {
@@ -23,9 +23,14 @@
   },
   "bartblaze": {
    "commit": "53d575275173d1beba460e4d7bd911cd1daf27ea",
-   "dropped": {},
+   "dropped": {
+    "AutoIT_Script": "excluded: matched clean system libraries (libclamav, libgsf): detects any AutoIt script, not malware",
+    "PowerTool": "excluded: too broad, ordinary files would match: a file containing only \"Modify kill process Bug.\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "RagnarLocker": "excluded: too broad, ordinary files would match: a file containing only \"---END KEY R_R---\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "Satan_Mutexes": "excluded: too broad, ordinary files would match: a file containing only \"STA__APP\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)"
+   },
    "hashes": 0,
-   "kept": 147,
+   "kept": 143,
    "license": "MIT"
   },
   "binaryalert": {
@@ -34,14 +39,16 @@
     "cobaltstrike_beacon_b64": "its file uses include",
     "cobaltstrike_beacon_exe": "its file uses include",
     "cobaltstrike_beacon_raw": "its file uses include",
+    "eicar_substring_test": "excluded: matches the EICAR test string, which Tueri Core's own agent carries for its self-test",
     "hacktool_macos_macpmem": "its file uses include",
     "hacktool_windows_cobaltstrike_artifact_exe": "its file uses include",
     "hacktool_windows_cobaltstrike_beacon": "its file uses include",
+    "hacktool_windows_mimikatz_copywrite": "excluded: too broad, ordinary files would match: a file containing only \"Kiwi en C\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "malware_macos_apt_sofacy_xagent": "its file uses include",
     "malware_macos_proton_rat_generic": "its file uses include"
    },
    "hashes": 0,
-   "kept": 77,
+   "kept": 75,
    "license": "Apache-2.0"
   },
   "ditekshen": {
@@ -71,9 +78,15 @@
   },
   "eset": {
    "commit": "1889c1d8eecdf4cf2b4e936a380d5d8ceceda281",
-   "dropped": {},
+   "dropped": {
+    "atollon": "needs stack_string, which is not kept",
+    "dino": "excluded: too broad, ordinary files would match: a file containing only \"you forgot value name\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "not_ms": "excluded: too broad, ordinary files would match: its condition is true without any of its strings (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "stack_string": "excluded: too broad, ordinary files would match: a file containing only the regular expression $bp matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "turla_outlook_gen": "needs not_ms, which is not kept"
+   },
    "hashes": 6158,
-   "kept": 138,
+   "kept": 133,
    "license": "BSD-2-Clause"
   },
   "gcti": {
@@ -177,21 +190,25 @@
   "inquest": {
    "commit": "922e6a8a24027152935b1a1ec8f07912a57dbf2b",
    "dropped": {
+    "ClamAV_Emotet_String_Aggregate": "excluded: too broad, ordinary files would match: a file containing only \"Case 106092274\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "Embedded_PE": "excluded: matched a clean system library (libclamav): detects any embedded PE file, not malware",
     "Hunting_Rule_ShikataGaNai": "a rule of this name is already in the set",
+    "PE_File": "excluded: matched a clean system library (libclamav): detects any PE file, not malware",
     "SC_Signed_Executable_With_Custom_Elliptic_Curve_Parameters": "needs a scanner's external variables"
    },
    "hashes": 0,
-   "kept": 38,
+   "kept": 35,
    "license": "MIT"
   },
   "jpcert": {
    "commit": "7837438e7bcb100bcc7f9d2be09152b19d967c0c",
    "dropped": {
     "Lazarus_httpbot_jsessid": "needs a scanner's external variables",
+    "malware_PlugX_config": "excluded: matched clean system libraries (Qt6 Core, MediaInfo)",
     "tick_daserf_mmid": "needs a scanner's external variables"
    },
    "hashes": 0,
-   "kept": 237,
+   "kept": 236,
    "license": "BSD-3-Clause"
   },
   "mandiant_redteam": {
@@ -377,6 +394,7 @@
     "apt_luckymouse_sysupdate_removing_tool": "the same rule is already in the set under another name",
     "apt_muddywater_rotrot_strings": "the same rule is already in the set under another name",
     "crime_sload_vbs_downloader_strings_2": "the same rule is already in the set under another name",
+    "hacktool_socat_strings": "excluded: matches the socat binary Linux distributions install: a tool, not malware",
     "infostealer_win_acrstealer_str": "a rule of this name is already in the set",
     "infostealer_win_aurora": "a rule of this name is already in the set",
     "infostealer_win_mars_stealer_xor_routine": "a rule of this name is already in the set",
@@ -387,7 +405,7 @@
     "wiper_hermeticwiper_variants": "the same rule is already in the set under another name"
    },
    "hashes": 0,
-   "kept": 776,
+   "kept": 775,
    "license": "DRL-1.1"
   },
   "signaturebase": {
@@ -397,6 +415,7 @@
     "APT_Cloaked_PsExec": "needs a scanner's external variables",
     "APT_Cloaked_ScanLine": "needs a scanner's external variables",
     "APT_Cloaked_SuperScan": "needs a scanner's external variables",
+    "APT_MAL_CN_Wocao_xserver_csharp": "excluded: too broad, ordinary files would match: a file containing only \"public class xserver\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "APT_MAL_RU_Snake_Malware_Queue_File_May23_1": "needs a scanner's external variables",
     "APT_MAL_Win_BlueLight": "its own licence is not open: See license at https://github.com/volexity/threat-intel/LICENSE.txt",
     "APT_MAL_Win_BlueLight_B": "its own licence is not open: See license at https://github.com/volexity/threat-intel/LICENSE.txt",
@@ -407,6 +426,7 @@
     "APT_SUSP_Solarwinds_Orion_Config_Anomaly_Dec20": "needs a scanner's external variables",
     "APT_SharpTongue_JS_SharpExt_Chrome_Extension": "its own licence is not open: See license at https://github.com/volexity/threat-intel/blob/main/LICENSE.txt",
     "Acrotray_Anomaly": "needs a scanner's external variables",
+    "Armitage_MeterpreterSession_Strings": "excluded: too broad, ordinary files would match: a file containing only \"sniffer_dump\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "Base64_encoded_Executable": "needs a scanner's external variables",
     "COZY_FANCY_BEAR_modified_VmUpgradeHelper": "needs a scanner's external variables",
     "Cloaked_RAR_File": "needs a scanner's external variables",
@@ -415,7 +435,10 @@
     "EXE_cloaked_as_TXT": "needs a scanner's external variables",
     "EXE_extension_cloaking": "needs a scanner's external variables",
     "EXPL_Citrix_Netscaler_ADC_ForensicArtifacts_CVE_2023_3519_Jul23": "needs a scanner's external variables",
+    "EXPL_Log4j_CallBackDomain_IOCs_Dec21_1": "excluded: too broad, ordinary files would match: a file containing only the regular expression $xr1 matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "EXPL_SUSP_Outlook_CVE_2023_23397_Exfil_IP_Mar23": "needs a scanner's external variables",
+    "Empire_Invoke_DllInjection": "excluded: too broad, ordinary files would match: a file containing only \"-Dll evil.dll\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
+    "EquationGroup_smash": "excluded: too broad, ordinary files would match: a file containing only \"no port. assuming 22...\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "Exe_Cloaked_as_ThumbsDb": "needs a scanner's external variables",
     "Fake_AdobeReader_EXE": "needs a scanner's external variables",
     "Gazer_certificate": "a rule of this name is already in the set",
@@ -428,10 +451,12 @@
     "HKTL_SentinelOne_RemotePotato0_PrivEsc": "needs a scanner's external variables",
     "HackTool_MSIL_Rubeus_1": "needs a scanner's external variables",
     "HackTool_Producers": "needs a scanner's external variables",
+    "HackTool_Samples": "excluded: too broad, ordinary files would match: a file containing only \"Dump system passwords\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "HvS_APT27_HyperBro_Decrypted_Stage2": "its own licence is not open: https://creativecommons.org/licenses/by-nc/4.0/",
     "HvS_APT27_HyperBro_Encrypted_Stage2": "its own licence is not open: https://creativecommons.org/licenses/by-nc/4.0/",
     "HvS_APT27_HyperBro_Stage3_C2": "its own licence is not open: https://creativecommons.org/licenses/by-nc/4.0/",
     "HvS_APT27_HyperBro_Stage3_Persistence": "its own licence is not open: https://creativecommons.org/licenses/by-nc/4.0/",
+    "IronTiger_ASPXSpy": "excluded: too broad, ordinary files would match: a file containing only \"IIS Spy\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "IronTiger_Gh0stRAT_variant": "needs a scanner's external variables",
     "MAL_Cisco_LINE_VIPER_AES_Enc_Tasking_Exfil": "its own licence is not open: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
     "MAL_Cisco_LINE_VIPER_ICMP_Tasking_Shellcode_Payloads": "its own licence is not open: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
@@ -446,8 +471,10 @@
     "MAL_QakBotLoader_Export_Section_Feb23": "its own licence is not open: https://github.com/kevoreilly/CAPEv2/blob/master/LICENSE",
     "MAL_QakBot_ConfigExtraction_Feb23": "its own licence is not open: https://github.com/kevoreilly/CAPEv2/blob/master/LICENSE",
     "Malware_QA_update_test": "needs a scanner's external variables",
+    "Nautilus_forensic_artificats": "excluded: too broad, ordinary files would match: a file containing only \"ar_sa.txt\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "OpCloudHopper_Cloaked_PSCP": "needs a scanner's external variables",
     "PAExec_Cloaked": "needs a scanner's external variables",
+    "PUA_Crypto_Mining_CommandLine_Indicators_Oct21": "excluded: too broad, ordinary files would match: a file containing only \" -o pool.\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "PUA_VULN_Renamed_Driver_3F20": "needs a scanner's external variables",
     "PUA_VULN_Renamed_Driver_Adlicesoftware_Truesight_Truesight_BFC2": "needs a scanner's external variables",
     "PUA_VULN_Renamed_Driver_Advancedmicrodevices_Amdryzenmasterdriversys_Amdryzenmasterservicedriver_909D": "needs a scanner's external variables",
@@ -971,8 +998,10 @@
     "SUSP_Double_Base64_Encoded_Executable": "needs a scanner's external variables",
     "SUSP_EXPL_Confluence_RCE_CVE_2021_26084_Indicators_Sep21": "needs a scanner's external variables",
     "SUSP_EXPL_Msg_CVE_2023_23397_Mar23": "needs a scanner's external variables",
+    "SUSP_EXPL_OBFUSC_Dec21_1": "excluded: too broad, ordinary files would match: a file containing only \"<html\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "SUSP_Fake_AMSI_DLL_Jun23_2": "needs a scanner's external variables",
     "SUSP_Known_Type_Cloaked_as_JPG": "needs a scanner's external variables",
+    "SUSP_LNX_SH_CryptoMiner_Indicators_Dec20_1": "excluded: too broad, ordinary files would match: a file containing only \"miner running\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "SUSP_Password_XLS_Encrypted": "needs a scanner's external variables",
     "SUSP_Password_XLS_Unencrypted": "needs a scanner's external variables",
     "SUSP_Renamed_Bitdefender_Submission_Wizard_Feb26": "needs a scanner's external variables",
@@ -985,6 +1014,7 @@
     "SUSP_VCRuntime_Sideloading_Indicators_Aug23": "needs a scanner's external variables",
     "SUSP_VULN_DRV_PROCEXP152_Renamed_May23": "needs a scanner's external variables",
     "SndVol_ANOMALY": "needs a scanner's external variables",
+    "Suspicious_BAT_Strings": "excluded: too broad, ordinary files would match: a file containing only \"ping 192.0.2.2 -n 1\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "Suspicious_Size_chrome_exe": "needs a scanner's external variables",
     "Suspicious_Size_csrss_exe": "needs a scanner's external variables",
     "Suspicious_Size_explorer_exe": "its own licence is not open: https://creativecommons.org/licenses/by-nc/4.0/",
@@ -1047,8 +1077,10 @@
     "mimikatz_lsass_mdmp": "needs a scanner's external variables",
     "msi_dll_Anomaly": "needs a scanner's external variables",
     "narrator_ANOMALY": "needs a scanner's external variables",
+    "ngh_php_php": "excluded: too broad, ordinary files would match: a file containing only \"NGH edition\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "notepad_ANOMALY": "needs a scanner's external variables",
     "osk_ANOMALY": "needs a scanner's external variables",
+    "r57shell_php_php": "excluded: too broad, ordinary files would match: a file containing only \"RusH security team\" matches (Tueri Core's avscan.TooBroad, 2026-12-09)",
     "sethc_ANOMALY": "needs a scanner's external variables",
     "svchost_ANOMALY": "needs a scanner's external variables",
     "taskmgr_ANOMALY": "needs a scanner's external variables",
@@ -1057,7 +1089,7 @@
     "winlogon_ANOMALY": "needs a scanner's external variables"
    },
    "hashes": 0,
-   "kept": 5247,
+   "kept": 5233,
    "license": "DRL-1.1"
   },
   "stairwell": {
