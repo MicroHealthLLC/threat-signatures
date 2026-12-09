@@ -40,11 +40,23 @@ jobs:
     permissions:
       contents: write
     steps:
+      # main and integration are protected; this repository's write deploy
+      # key (PROMOTE_DEPLOY_KEY) is the one actor besides admins their
+      # rulesets let push. Its pushes start the next run, unlike the Actions
+      # token's. A fork never receives it.
+      - name: Require the promotion deploy key
+        env:
+          HAVE_KEY: ${{ secrets.PROMOTE_DEPLOY_KEY != '' }}
+        run: |
+          if [ "$HAVE_KEY" != true ]; then
+            echo "::error::PROMOTE_DEPLOY_KEY is not set; main and integration are protected, so nothing can be published"
+            exit 1
+          fi
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # actions/checkout v7.0.1
         with:
           ref: integration
           fetch-depth: 0
-          token: ${{ secrets.GH_PAT || github.token }}
+          ssh-key: ${{ secrets.PROMOTE_DEPLOY_KEY }}
       - run: python3 -m unittest discover -s tests
       - run: python3 scripts/verify_contribution.py .
       - name: Rebuild dist/
