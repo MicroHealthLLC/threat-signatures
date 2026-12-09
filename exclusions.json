@@ -1,0 +1,4 @@
+{
+  "_comment": "Rules left out by name, each with the reason: a rule that matched clean files (a false positive) or is known to be wrong. A reviewed change, never a default. Listed in rules.lock.json as dropped with this reason.",
+  "rules": {}
+}

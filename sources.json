@@ -1,0 +1,235 @@
+{
+  "_comment": "Where every rule and hash comes from, pinned to one commit. scripts/sync_upstream.py moves `commit`; never edit it by hand. A source is added only after its licence is read (the licence of the repository, and of any rule that names its own), and the reasoning goes in `note`. Left out on purpose: Yara-Rules/rules and CAPEv2 (GPL), Elastic's rules (Elastic License 2.0), abuse.ch's MalwareBazaar/URLhaus/ThreatFox exports (commercial use may need a Spamhaus subscription), LOLDrivers (vulnerable legitimate drivers, not malware), and YARA Forge (Tueri Core reads it directly as its own feed).",
+  "sources": {
+    "ditekshen": {
+      "repo": "ditekshen/detection",
+      "branch": "master",
+      "commit": "e76c93dcdedff04076380ffc60ea54e45b313635",
+      "license": "BSD-2-Clause",
+      "copyright": "Copyright 2021 by ditekSHen",
+      "include": {
+        "yara": [
+          "yara/malware.yar",
+          "yara/indicator_knownbad_certs.yar",
+          "yara/indicator_knownbad_id.yar"
+        ]
+      },
+      "note": "Malware and known-bad YARA rules. indicator_suspicious, _tools, _rmm, _packed and _office are left out: they flag admin tools, packers and Office macros, not malware."
+    },
+    "reversinglabs": {
+      "repo": "reversinglabs/reversinglabs-yara-rules",
+      "branch": "develop",
+      "commit": "e0a0be54aa1e11ccfd6854e4f19e9476f328fd84",
+      "license": "MIT",
+      "copyright": "Copyright (c) ReversingLabs",
+      "include": {
+        "yara": [
+          "yara/**"
+        ]
+      }
+    },
+    "bartblaze": {
+      "repo": "bartblaze/Yara-rules",
+      "branch": "master",
+      "commit": "53d575275173d1beba460e4d7bd911cd1daf27ea",
+      "license": "MIT",
+      "copyright": "Copyright (c) bartblaze",
+      "include": {
+        "yara": [
+          "rules/**"
+        ]
+      }
+    },
+    "eset": {
+      "repo": "eset/malware-ioc",
+      "branch": "master",
+      "commit": "1889c1d8eecdf4cf2b4e936a380d5d8ceceda281",
+      "license": "BSD-2-Clause",
+      "copyright": "Copyright (c) ESET spol. s r.o.",
+      "include": {
+        "yara": [
+          "**"
+        ],
+        "sha256": [
+          "**/samples.sha256"
+        ]
+      },
+      "note": "YARA rules and the SHA-256s of the samples in ESET's published research."
+    },
+    "signaturebase": {
+      "repo": "Neo23x0/signature-base",
+      "branch": "master",
+      "commit": "06a9af77fab17c5492b27f7b921fa4907721a1ca",
+      "license": "DRL-1.1",
+      "copyright": "Florian Roth and the signature-base contributors",
+      "include": {
+        "yara": [
+          "yara/**"
+        ]
+      },
+      "note": "A rule whose own meta names another licence (CC BY-NC, GPL) is dropped; rules that need THOR/LOKI external variables (filename, filepath, extension) are dropped."
+    },
+    "inquest": {
+      "repo": "InQuest/yara-rules",
+      "branch": "master",
+      "commit": "922e6a8a24027152935b1a1ec8f07912a57dbf2b",
+      "license": "MIT",
+      "copyright": "Copyright (c) InQuest",
+      "include": {
+        "yara": [
+          "**"
+        ]
+      }
+    },
+    "mandiant_redteam": {
+      "repo": "mandiant/red_team_tool_countermeasures",
+      "branch": "master",
+      "commit": "3561b71724dbfa3e2bb78106aaa2d7f8b892c43b",
+      "license": "BSD-2-Clause",
+      "copyright": "Copyright (c) FireEye / Mandiant",
+      "include": {
+        "yara": [
+          "rules/**"
+        ]
+      },
+      "note": "Archived upstream; frozen."
+    },
+    "binaryalert": {
+      "repo": "airbnb/binaryalert",
+      "branch": "master",
+      "commit": "f979bcfc295a0ab4daa810ee224d4e96c3d45174",
+      "license": "Apache-2.0",
+      "copyright": "Copyright Airbnb, Inc.",
+      "include": {
+        "yara": [
+          "rules/public/**"
+        ]
+      },
+      "note": "rules/public only; the rest of the repository is the scanner, not rules."
+    },
+    "volexity": {
+      "repo": "volexity/threat-intel",
+      "branch": "main",
+      "commit": "683296427d8c7f08938ce6c587f618c938cf4c54",
+      "license": "BSD-2-Clause",
+      "copyright": "Copyright 2022 by Volexity, Inc.",
+      "include": {
+        "yara": [
+          "**"
+        ]
+      }
+    },
+    "jpcert": {
+      "repo": "JPCERTCC/jpcert-yara",
+      "branch": "main",
+      "commit": "7837438e7bcb100bcc7f9d2be09152b19d967c0c",
+      "license": "BSD-3-Clause",
+      "copyright": "Copyright 2023 JPCERT Coordination Center",
+      "include": {
+        "yara": [
+          "**"
+        ]
+      }
+    },
+    "stairwell": {
+      "repo": "stairwell-inc/threat-research",
+      "branch": "main",
+      "commit": "e5d0aa858575768619c824ace1f512c241874980",
+      "license": "MIT",
+      "copyright": "Copyright (c) Stairwell, Inc.",
+      "include": {
+        "yara": [
+          "**"
+        ]
+      }
+    },
+    "sekoia": {
+      "repo": "SEKOIA-IO/Community",
+      "branch": "main",
+      "commit": "23207cb6c4506932c57130dab5a5f7902c8dd741",
+      "license": "DRL-1.1",
+      "copyright": "SEKOIA.IO",
+      "include": {
+        "yara": [
+          "**"
+        ]
+      }
+    },
+    "atr": {
+      "repo": "advanced-threat-research/Yara-Rules",
+      "branch": "master",
+      "commit": "1919562a59f190bda60c982424f6a24c542ee3e0",
+      "license": "Apache-2.0",
+      "copyright": "Copyright McAfee Advanced Threat Research / Trellix",
+      "include": {
+        "yara": [
+          "**"
+        ]
+      },
+      "note": "Archived upstream; frozen."
+    },
+    "embee": {
+      "repo": "embee-research/Yara-detection-rules",
+      "branch": "main",
+      "commit": "ac56d6f6fd2a30c8cb6e5c0455d6519210a8b0f4",
+      "license": "DRL-1.1",
+      "copyright": "Matthew (Embee Research)",
+      "include": {
+        "yara": [
+          "**"
+        ]
+      },
+      "note": "Its README states the Detection Rule License 1.1."
+    },
+    "elceef": {
+      "repo": "elceef/yara-rulz",
+      "branch": "main",
+      "commit": "5683b294a12cf0c875b624933586029ae43a852f",
+      "license": "MIT",
+      "copyright": "Copyright (c) elceef",
+      "include": {
+        "yara": [
+          "**"
+        ]
+      }
+    },
+    "withsecure": {
+      "repo": "WithSecureLabs/iocs",
+      "branch": "master",
+      "commit": "1a8384468dd292c6d2c5114c32e42dc0da1f5ae1",
+      "license": "BSD-2-Clause",
+      "copyright": "Copyright (c) WithSecure",
+      "include": {
+        "yara": [
+          "**"
+        ]
+      }
+    },
+    "gcti": {
+      "repo": "chronicle/GCTI",
+      "branch": "main",
+      "commit": "1c5fd42b1895098527fde00c2d9757edf6b303bb",
+      "license": "Apache-2.0",
+      "copyright": "Copyright Google LLC",
+      "include": {
+        "yara": [
+          "**"
+        ]
+      },
+      "note": "Archived upstream; frozen."
+    },
+    "talos": {
+      "repo": "Cisco-Talos/IOCs",
+      "branch": "main",
+      "commit": "b95464c1c0fbda9c36a893e3b17712ed1ea69355",
+      "license": "CC0-1.0",
+      "copyright": "Cisco Talos (CC0 1.0)",
+      "include": {
+        "sha256": [
+          "**/*.txt"
+        ]
+      },
+      "note": "SHA-256s from Talos' published IOC lists; IPs, domains and URLs in the same files are not taken."
+    }
+  }
+}
