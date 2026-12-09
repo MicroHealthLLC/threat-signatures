@@ -38,11 +38,13 @@ class Nids(unittest.TestCase):
             self.assertEqual(dropped, {}, line[:60])
             self.assertIn("sid:", kept)
 
-    def test_comments_and_blank_lines_are_kept_as_upstream_wrote_them(self):
-        text = "# Emerging Threats\n#\n" + ET_TCP + "\n"
+    def test_a_file_nothing_was_dropped_from_is_byte_for_byte_upstreams(self):
+        """"Copied unmodified" has to be literally true: a reader checks a
+        mirrored file against upstream's own, trailing bytes and all."""
+        text = "# Emerging Threats\n#\n" + ET_TCP + "\n\n\n"
         kept, dropped = mirror.validate_nids(text)
         self.assertEqual(dropped, {})
-        self.assertTrue(kept.startswith("# Emerging Threats\n#\n"))
+        self.assertEqual(kept, text)
 
     def test_a_line_that_is_not_a_rule_is_dropped_with_its_reason(self):
         kept, dropped = mirror.validate_nids("alert tcp (this is not a rule)\n" + ET_TCP + "\n")

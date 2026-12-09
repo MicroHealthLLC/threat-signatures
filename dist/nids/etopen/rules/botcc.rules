@@ -49,3 +49,4 @@ alert ip $HOME_NET any -> [50.16.16.211] any (msg:"ET CNC Feodo Tracker Reported
 
 
 #Ransomware Tracker
+

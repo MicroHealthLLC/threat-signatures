@@ -135,6 +135,9 @@ def validate_nids(text: str) -> tuple[str, dict[str, str]]:
     kept: list[str] = []
     dropped: dict[str, str] = {}
     seen: set[str] = set()
+    # A file nothing was dropped from is returned exactly as upstream wrote
+    # it, down to its trailing bytes: "copied unmodified" has to be literally
+    # true, so a reader can check a mirrored file against upstream's own.
     for raw in text.splitlines():
         line = raw.strip()
         cred = credential_like(raw)
@@ -158,6 +161,8 @@ def validate_nids(text: str) -> tuple[str, dict[str, str]]:
             continue
         seen.add(sid)
         kept.append(raw)
+    if not dropped:
+        return text, {}
     return "\n".join(kept).rstrip("\n") + "\n", dropped
 
 

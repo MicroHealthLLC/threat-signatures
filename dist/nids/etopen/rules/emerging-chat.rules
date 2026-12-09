@@ -169,3 +169,4 @@ alert tcp $HOME_NET any -> $EXTERNAL_NET 5222 (msg:"GPL CHAT Google Talk Startup
 alert http $HOME_NET any <> $EXTERNAL_NET any (msg:"ET CHAT General MSN Chat Activity"; flow:established,to_server; http.request_header; header_lowercase; content:"content-type|3a|"; content:"application/x-msn-messenger"; fast_pattern; reference:url,www.hypothetic.org/docs/msn/general/http_examples.php; classtype:policy-violation; sid:2009375; rev:10; metadata:created_at 2010_07_30, confidence Medium, signature_severity Informational, tag Description_Generated_By_Proofpoint_Nexus, updated_at 2024_04_22;)
 
 alert http $HOME_NET any -> $EXTERNAL_NET any (msg:"GPL CHAT ICQ access"; flow:established,to_server; http.header; header_lowercase; content:"user-agent|3a 20|ICQ"; classtype:policy-violation; sid:2100541; rev:16; metadata:created_at 2010_09_23, signature_severity Informational, updated_at 2024_05_21;)
+
