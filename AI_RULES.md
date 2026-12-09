@@ -14,8 +14,19 @@
    `scripts/build.py`; never edit them by hand. `sources.json` `commit` moves
    only through `scripts/sync_upstream.py`.
 5. **Mirror Tueri Core.** `scripts/checks.py` mirrors Tueri Core's
-   `backend/app/threat_signatures.py` (identity, normalisation, the checks) and
-   `license_id` mirrors `agent-go/internal/avdefs/feeds.go` `LicenseID`. Change
-   both together.
+   `backend/app/threat_signatures.py` (identity, normalisation, the checks),
+   `license_id` mirrors `agent-go/internal/avdefs/feeds.go` `LicenseID`, and
+   `scripts/purpose.py` mirrors `agent-go/internal/avdefs/purpose.go`
+   (`Hunting`) and the cheap half of `agent-go/internal/avscan/breadth.go`
+   (`TooBroad`), with the same word list
+   (`agent-go/internal/avscan/common_words.txt.gz`). Change both together.
+7. **Only a verdict about a file goes into `dist/`.** A hunting rule — one
+   written to find a file worth looking at rather than to say a file IS
+   malware — and a rule every string of which is a word ordinary files
+   contain are dropped, with the reason, by `scripts/purpose.py`. Everything
+   in `dist/` is read by every Tueri Core by default and a match there can
+   quarantine someone's file, so never relax that gate to let a rule in; a
+   rule that belongs in the set and is refused is a bug in `purpose.py`, and
+   is fixed there and in Tueri Core together.
 6. **integration, then main.** Every change goes to `integration`; `main` is
    moved by CI from integration only.

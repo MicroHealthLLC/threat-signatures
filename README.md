@@ -86,12 +86,36 @@ files as data and never runs anything from it.
   A contribution carries the signature and its public references, never a
   host name, file path, address, project or person.
 
-Every rule dropped, and why, is in [`rules.lock.json`](rules.lock.json).
+Every rule dropped, and why, is in [`rules.lock.json`](rules.lock.json) —
+the licence ones, and the ones that are not a verdict about a file.
 
 ## How it is kept honest
 
+- **Every rule has to be a verdict about a file.** A public feed carries two
+  kinds of rule that look alike to a scanner. A *detection* rule says a file
+  **is** a particular piece of malware. A *hunting* rule is written to find a
+  file worth **looking at** — a technique, a packer, a capability, a sample
+  someone uploaded — and is usually right about the file and still wrong as a
+  verdict: "this binary was built by PyInstaller" is true of a great many
+  harmless programs. `scripts/purpose.py` reads what the rule's author wrote —
+  its name (`HUNT_`, `SUSP_`, `Capability_`, `PUA_`, `CVE_`, `*_hunt`), its
+  tags, a `score` under 70, a `false_positives` meta that names some, a
+  description that says "suspicious" or "possible", an author or description
+  that says a machine mined it — and drops those, with the reason, into
+  `rules.lock.json`. It also drops a rule **every** string of which is a word
+  ordinary files contain: YARAify's `NSVPS_Hydra_SSH_Bruteforce` is "libssh"
+  and two of "root", "admin", "password", "123456" — an SSH brute-force tool,
+  and also every Ansible module that configures sshd. A rule that names a
+  *tool* rather than a family (signature-base's `HKTL_`, ditekSHen's
+  `INDICATOR_KB_CERT_` certificate serials) is **not** judged on its name: it
+  is a verdict about a particular file, and the string check decides it on the
+  evidence. This is why: on 2026-12-09 one fleet raised 2,350 quarantine
+  proposals in a day and every one was a person's own file, raised by 51
+  community rules of exactly those two kinds.
 - `scripts/build.py` builds `dist/` from the pinned sources and the
   contributions; CI fails when the committed `dist/` is not what they build.
+  The same two checks run on every contribution before it is merged, so a
+  rule that is not a verdict cannot come in that way either.
 - Rules are deduplicated by name and by body: the same rule from two sources
   is in the set once.
 - A contribution's pull request is checked by `scripts/verify_contribution.py`

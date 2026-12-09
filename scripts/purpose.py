@@ -1,0 +1,277 @@
+"""What a YARA rule is FOR, and whether ordinary files would match it.
+
+A mirror of Tueri Core's `agent-go/internal/avdefs/purpose.go` (`Hunting`)
+and the cheap half of `agent-go/internal/avscan/breadth.go` (`TooBroad`).
+AI_RULES rule 5: change both together.
+
+Why this repository needs it. Everything in `dist/` is read by every Tueri
+Core by default, and Tueri Core's malware scanner can quarantine a file on a
+match. A detection rule says a file IS a particular piece of malware. Public
+feeds carry two other kinds beside those, and they look identical to an
+engine:
+
+  * hunting rules, written to find files worth LOOKING at (a technique, a
+    packer, a capability, a sample someone uploaded). Such a rule is usually
+    RIGHT about the file and still wrong as a verdict: "this binary was built
+    by PyInstaller" is true of a great many harmless programs;
+  * rules ordinary files match, because every string they name is a word
+    ordinary files contain.
+
+Measured on 2026-12-09: one fleet raised 2,350 quarantine proposals in a day
+and every one was a person's own file — Ansible modules, node_modules, .pyc
+files, fonts, object files, READMEs — raised by 51 community rules of exactly
+those two kinds. None was malware. So no rule of either kind goes into
+`dist/`: it is dropped, with the reason, into rules.lock.json.
+
+Tueri Core's builder makes the same two judgements again, with its engine, on
+whatever it is given. This is the first line, here, where the rule is merged.
+"""
+
+from __future__ import annotations
+
+import gzip
+import os
+import re
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+#: Words a rule's name uses to say it is looking rather than concluding.
+#: Matched as whole words of the name (split on "_", "-" and camel-case
+#: boundaries), never as substrings: "Hunt" in "Hunter_Stealer" is the
+#: malware's name, "hunt" in "nix_rust_hunt" is the author saying what the
+#: rule is.
+HUNTING_TOKENS = {
+    "hunt": "a hunting rule",
+    "hunting": "a hunting rule",
+    "hunts": "a hunting rule",
+    "masshunt": "a hunting rule",
+    "retrohunt": "a hunting rule",
+    "th": "a threat-hunting rule",
+    "susp": "a suspicious-looking rule, not a malware verdict",
+    "suspicious": "a suspicious-looking rule, not a malware verdict",
+    "anomaly": "an anomaly rule, not a malware verdict",
+    "capability": "a capability rule: what a file can do, not what it is",
+    "capabilities": "a capability rule: what a file can do, not what it is",
+    "generic": "a generic rule, not a malware verdict",
+    "pua": "a potentially-unwanted-application rule: by its own name, not a malware verdict",
+    "cve": "an exploit rule, named after a vulnerability: it matches an attempt, not a malware family",
+    "recon": "a technique rule, not a malware verdict",
+    "method": "a technique rule, not a malware verdict",
+    "meth": "a technique rule, not a malware verdict",
+    "poc": "a proof-of-concept rule, not a malware verdict",
+    "demo": "a demonstration rule, not a malware verdict",
+    "test": "a test rule, not a malware verdict",
+    "testing": "a test rule, not a malware verdict",
+    "debug": "a debugging rule, not a malware verdict",
+    "pentest": "a tool-identification rule, not malware",
+}
+
+#: A rule that names a TOOL rather than a malware family — signature-base's
+#: HKTL_ rules, ditekSHen's INDICATOR_KB_CERT_ certificate serials — is NOT
+#: hunting: it is a verdict about a particular file, and most are as specific
+#: as a family rule. Whether ordinary files match one is decided below, on the
+#: evidence, not by what its author called it.
+
+#: Tokens that say so only as a name's FIRST word: "Detect_PyInstaller"
+#: identifies what built a file; "XWorm_Detect" is the family.
+HUNTING_FIRST = {
+    "detect": "an identification rule: what built or packed a file, not that it is malware",
+    "detects": "an identification rule: what built or packed a file, not that it is malware",
+}
+
+#: What an author writes in the rule's own description when it is not a
+#: verdict. Matched in the lower-cased description/comment meta only.
+HUNTING_PHRASES = (
+    "hunting", "hunt for", "threat hunt", "retrohunt",
+    "suspicious", "possible ", "possibly", "potentially", "may be", "might be",
+    "not necessarily", "worth investigating", "for triage",
+    "indicator of", "indicators of", "generic detection",
+    "compiled executables", "packed with", "built with", "written in",
+)
+
+#: What a rule says when a machine mined it from samples rather than an
+#: analyst writing it. YARA Forge's automatic rules say so in their name;
+#: VIG-IA's say so in their author and warn in the rule itself that "false
+#: positives and blind spots may occur"; signature-base's yarGen rules say
+#: "Auto-generated rule - file <sample>" in their description. Such a rule
+#: is a lead for an analyst, not a signature that may quarantine a file.
+#: Read in the author AND the description meta.
+MACHINE_AUTHORS = ("vig-ia", "auto-generated", "autogenerated", "automatically generated")
+#: Read in the AUTHOR meta only: a description may say these about what the
+#: MALWARE does ("evades detection by machine learning applications").
+MACHINE_AUTHORS_BY_AUTHOR = ("ai-assisted", "ai generated", "ai-generated", "machine learning")
+
+#: Name markers of a rule a machine wrote from one sample.
+AUTO_GENERATED = ("forgeauto", "sample_unique", "_extrait")
+
+#: Values of a `false_positives` meta that say the author knows of none.
+NO_FALSE_POSITIVES = {
+    "", "unknown", "none", "none known", "no", "n/a", "na", "-",
+    "none expected", "unlikely", "minimal", "low", "rare",
+}
+
+#: The `score` meta at or above which a rule reads as a verdict.
+#: signature-base's own convention: 60 is "suspicious", 70-74 "high", 75+
+#: "alert". Below 70 the author is saying "look", not "this is malware".
+MIN_SCORE = 70
+
+#: A name is split on its separators only, never on camel case: "BlackHunt"
+#: in INDICATOR_KB_ID_Ransomware_BlackHunt is a ransomware family, not an
+#: author saying the rule hunts. An author who means it writes the word as
+#: its own part ("nix_rust_hunt", "TH_AntiVM_MassHunt").
+_SPLIT = re.compile(r"[_\-. ]+")
+#: A string definition: $a = "text" | { hex } | /regex/
+_STRING = re.compile(
+    r'(?:^|[\s:])\$\w*\s*=\s*(?:"((?:[^"\\]|\\.)*)"|\{([0-9A-Fa-f?\s\[\]\-|()~]+)\}|/((?:[^/\\\n]|\\.)+)/)',
+    re.M,
+)
+_WORDS = re.compile(r"[A-Za-z0-9]+")
+
+
+def name_tokens(name: str) -> list[str]:
+    """A rule name as lower-case words: "TH_AntiVM_MassHunt" → th, antivm,
+    masshunt."""
+    return [p.lower() for p in _SPLIT.split(name) if p]
+
+
+def hunting(name: str, meta: dict, tags, condition: str, refs: bool = False) -> str | None:
+    """Why this rule is not evidence a file is malware; None when it is. It
+    reads only what the rule's author wrote."""
+    low = name.lower()
+    for marker in AUTO_GENERATED:
+        if marker in low:
+            return "written automatically from one sample, not a reviewed signature"
+    author = (meta.get("author") or "").lower()
+    for key in ("author", "description", "comment"):
+        value = (meta.get(key) or "").lower()
+        for marker in MACHINE_AUTHORS:
+            if marker in value:
+                return f"mined from samples by a machine ({marker}), not a reviewed signature"
+    for marker in MACHINE_AUTHORS_BY_AUTHOR:
+        if marker in author:
+            return f"mined from samples by a machine ({marker}), not a reviewed signature"
+    toks = name_tokens(name)
+    for i, t in enumerate(toks):
+        if t in HUNTING_TOKENS:
+            return f'{HUNTING_TOKENS[t]} (its name says "{t}")'
+        if i == 0 and t in HUNTING_FIRST:
+            return f'{HUNTING_FIRST[t]} (its name begins "{t}")'
+    for tag in tags or ():
+        t = str(tag).lower()
+        if t in HUNTING_TOKENS:
+            return f'{HUNTING_TOKENS[t]} (it is tagged "{t}")'
+    score = (meta.get("score") or "").strip()
+    if score.isdigit() and int(score) < MIN_SCORE:
+        return f"its author scores it {int(score)} of 100, below the {MIN_SCORE} a verdict needs"
+    fp = (meta.get("false_positives") or "").strip().lower()
+    if fp not in NO_FALSE_POSITIVES:
+        return f"its author names its own false positives ({fp[:57] + '…' if len(fp) > 60 else fp})"
+    for key in ("description", "comment", "info"):
+        d = (meta.get(key) or "").lower()
+        for p in HUNTING_PHRASES:
+            if p in d:
+                return f'its own description says "{p.strip()}"'
+    if not refs and not uses_string(condition):
+        return "it names no string: it describes a file's shape, not its content"
+    return None
+
+
+def uses_string(condition: str) -> bool:
+    """Whether the condition rests on a string of the rule's own, a content
+    hash, or a literal (ditekSHen's INDICATOR_KB_CERT rules name a signing
+    certificate's serial, which is one certificate and nothing else). A
+    condition of module fields and numbers alone — `pe.is_pe and
+    pe.number_of_imports == 0` — describes a shape every build of some
+    toolchain has, and is not a verdict."""
+    if "hash.sha256" in condition or "hash.sha512" in condition or '"' in condition:
+        return True
+    if "of them" in condition:
+        return True
+    return bool(re.search(r"[$#@]|![A-Za-z_]", condition))
+
+
+_COMMON: set[str] | None = None
+
+
+def common_words() -> set[str]:
+    """Words at least 20 of about 97,000 ordinary text files contain — the
+    Python standard library and packages, /usr/share, /usr/include, /etc and
+    a Node project's packages. The same list Tueri Core's engine embeds
+    (agent-go/internal/avscan/common_words.txt.gz)."""
+    global _COMMON
+    if _COMMON is None:
+        path = os.path.join(HERE, "common_words.txt.gz")
+        try:
+            with gzip.open(path, "rt", encoding="utf-8") as fh:
+                _COMMON = {w.strip() for w in fh if w.strip()}
+        except OSError:
+            _COMMON = set()
+    return _COMMON
+
+
+def common_text(text: str) -> bool:
+    """Text ordinary files are full of — every word of it common, every
+    number a number. "your files are encrypted" is; "SharpHostInfo",
+    "XWorm 3.0" and "odhyrfjcnfkdtslt" are not."""
+    if len(text) > 24 or not re.fullmatch(r"[A-Za-z0-9 _.\-]*", text):
+        return False
+    fields = _WORDS.findall(text)
+    # A compound name of three or more parts and no spaces —
+    # "ld_preload_inject_dll", "se-blurry.biz" — is an identifier or a domain
+    # someone chose, not prose, whatever its parts are.
+    if len(fields) >= 3 and len(text) >= 12 and " " not in text:
+        return False
+    words = common_words()
+    if not words:
+        return False
+    for f in fields:
+        w = f.lower()
+        if w.isdigit():
+            continue
+        if len(w) < 3 and w.isalpha():
+            continue
+        if w not in words:
+            return False
+    return True
+
+
+def weak_string(text: str | None, hexs: str | None, regex: str | None) -> bool:
+    """Whether ordinary benign files routinely contain this string: a literal
+    under six bytes, common text, a hex pattern with fewer than four fully
+    known bytes, or a regular expression with no literal run of four."""
+    if text is not None:
+        if len(text) < 6:
+            return True
+        return common_text(text)
+    if hexs is not None:
+        return len(re.findall(r"\b[0-9A-Fa-f]{2}\b", hexs)) < 4
+    if regex is not None:
+        runs = re.findall(r"[A-Za-z0-9_/\\. -]{2,}", regex)
+        return max((len(r) for r in runs), default=0) < 4
+    return False
+
+
+def all_strings_common(text: str) -> str | None:
+    """Why ordinary files would match this rule; None when they would not.
+
+    The cheap, certain half of Tueri Core's engine analysis: when EVERY
+    string a rule names is one ordinary files contain, no condition over
+    them can be evidence. YARAify's NSVPS_Hydra_SSH_Bruteforce is "libssh"
+    and two of "root", "admin", "password", "123456" — an SSH brute-force
+    tool, and also every Ansible module that configures sshd, which is what
+    it quarantined. A rule with one string nobody else uses is left to Tueri
+    Core's engine, which reads the condition itself.
+    """
+    if "hash.sha256" in text or "hash.sha512" in text:
+        return None
+    found = _STRING.findall(text)
+    if not found:
+        return None
+    weak: list[str] = []
+    for s, hexs, rx in found:
+        if not weak_string(s or None, hexs or None, rx or None):
+            return None
+        weak.append(s or hexs or rx)
+    shown = ", ".join(f'"{w.strip()[:24]}"' for w in weak[:4])
+    more = f" and {len(weak) - 4} more" if len(weak) > 4 else ""
+    return f"every string it names is one ordinary files contain ({shown}{more})"
