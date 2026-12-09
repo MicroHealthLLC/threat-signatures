@@ -73,7 +73,8 @@ def check_mirrors(bad: list[str]) -> dict[str, int]:
             for f in sorted(files):
                 full = os.path.join(dirpath, f)
                 rel = os.path.relpath(full, DIST).replace(os.sep, "/")
-                if mirror._accept(rel[len(m["area"]) + 1 :], m.get("verbatim", []), []):
+                inner = rel[len(m["area"]) + 1 :]
+                if inner == "MIRROR.json" or mirror._accept(inner, m.get("verbatim", []), []):
                     continue
                 with open(full, encoding="utf-8", errors="replace") as fh:
                     text = fh.read()
@@ -83,6 +84,14 @@ def check_mirrors(bad: list[str]) -> dict[str, int]:
                 if kept.strip() != text.strip():
                     bad.append(f"dist/{rel}: it holds something its check does not keep")
                 n += mirror._count(m.get("validate", "none"), text)
+        card = os.path.join(area, "MIRROR.json")
+        if not os.path.exists(card):
+            bad.append(f"dist/{m['area']}/MIRROR.json is missing — an area says where its content came from")
+        else:
+            with open(card) as fh:
+                got = json.load(fh)
+            if got.get("pin") != mirror.pin_of(m) or got.get("license") != m["license"]:
+                bad.append(f"dist/{m['area']}/MIRROR.json does not match sources.json")
         for lf in m.get("license_files") or []:
             if not os.path.exists(os.path.join(area, *lf.split("/"))):
                 # The one thing that must travel with a corpus under someone

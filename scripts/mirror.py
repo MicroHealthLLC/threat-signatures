@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import hashlib
 import io
+import json
 import os
 import re
 import sys
@@ -313,6 +314,22 @@ def build_mirrors(mirrors: dict, *, github_fetch, have: dict[str, bytes], old: d
             record["kept"] += 1
             if not verbatim:
                 record["rules"] += _count(m.get("validate", "none"), kept_text)
+        # Every area says where its content really came from, so a consumer
+        # can attribute a rule to its author's repository at its author's
+        # commit — which the DRL and the BSD licences ask for — rather than
+        # to this repository, and can check the pin without reading
+        # sources.json.
+        card = {
+            "mirror": mid,
+            "upstream": m.get("repo") or m.get("url"),
+            "pin": pin_of(m),
+            "version": m.get("version"),
+            "license": m["license"],
+            "copyright": m["copyright"],
+            "note": m["note"],
+        }
+        out[f"{area}/MIRROR.json"] = json.dumps({k: v for k, v in card.items() if v is not None}, indent=1) + "\n"
+        record["files"]["MIRROR.json"] = hashlib.sha256(out[f"{area}/MIRROR.json"].encode()).hexdigest()
         lock[mid] = record
     return out, lock
 

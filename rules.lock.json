@@ -20,6 +20,7 @@
    "files": {
     "BSD-License.txt": "2fba5e256c061fd24855c2a46d2ecf9f4eed7869cdf3b5a22d53fc26578ae906",
     "LICENSE": "03ecce62500a3fbc131dc41b99b3e69632101542e3fc9a303698ef8578c4d4b3",
+    "MIRROR.json": "198ab96f106609531ff656211c8984a1456a287bbbf52febf099f84ab042d14c",
     "classification.config": "94d360a6a9b47e4d5658b1bf9050407fff8317f47c295c8a801dbc3ecc982bad",
     "gpl-2.0.txt": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
     "rules/botcc.portgrouped.rules": "3daac5427d24c2b31c9d92fb0e28215f1ee8e36012691f4c9f88585370753b7a",
@@ -83,6 +84,7 @@
    "dropped": {},
    "files": {
     "LICENSE": "9c09723e3b8610593c48e5cbb47b6a9dcbafd9e83e5bfb3e5e7e287b8f985f3f",
+    "MIRROR.json": "84a9358121e046a12f5020b39f06abfd3673d102577fb279635891721aa41522",
     "decoder.xml": "a183a12bb95b93742ece4dfd16754f9e51e6f4de9f9db5205d3e9f73d2312270",
     "ossec-server.conf": "f7da251a9dad89c57706cbfc521f341e177f3327982345186620199999ce0b17",
     "rules/apache_rules.xml": "b75258c15ad26c8eb52d942c676d4bc6400aa797e576e9b43d01cad85af80b9c",
@@ -239,6 +241,7 @@
    "dropped": {},
    "files": {
     "LICENSE": "4213ed7e21d9435b0aa0aa7d11016e6ab3e4664fa71738ff507306fadce79597",
+    "MIRROR.json": "fdeea28f2bd84b5e820487b28610d82667900148dabd1599b80b885ed43f02ee",
     "regression_data/rules-emerging-threats/2019/TA/Operation-Wocao/proc_creation_win_apt_wocao/1cfac73c-be78-4f9a-9b08-5bde0c3953ab.json": "a2187887c4bbb50c6a7408dfccb22c9848554ed4740cab234b90444d2a2d12e9",
     "regression_data/rules-emerging-threats/2021/Malware/BlackByte/proc_creation_win_malware_blackbyte_ransomware/999e8307-a775-4d5f-addc-4855632335be.json": "173128c2c6e7f7a525cdd20420e029b3545e2c6508f85c2e874066bb6da77835",
     "regression_data/rules-emerging-threats/2021/Malware/BlackByte/registry_set_win_malware_blackbyte_privesc_registry/83314318-052a-4c90-a1ad-660ece38d276.json": "7162e1ae8648c80caa16672b915fc8ffbdaa07d62dce56b9042e3175b71cca48",
