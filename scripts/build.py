@@ -174,6 +174,10 @@ def build(files_of=fetch) -> dict:
 
     # Contributions: checked again, MIT.
     contrib: dict[str, list[str]] = {"hids": [], "nids": [], "sast": []}
+    # One Opengrep file per SAST contribution: a rules file is one YAML
+    # document, and Opengrep and MicroHealthLLC/sast-rules (source `tueri`)
+    # read a directory of them.
+    sast_files: dict[str, str] = {}
     croot = os.path.join(ROOT, "contributions")
     for kind in checks.KINDS:
         d = os.path.join(croot, kind)
@@ -199,6 +203,9 @@ def build(files_of=fetch) -> dict:
                     continue
             else:
                 contrib[kind].append(content.strip() + "\n")
+                if kind == "sast":
+                    stem = os.path.splitext(f)[0]
+                    sast_files[f"product/sast/{stem}.yaml"] = "# License: MIT (Tueri Threat Signatures contribution " + rel + ")\n" + content.strip() + "\n"
             lock["contributions"][rel] = {"kept": True}
 
     imports = sorted({i for k in kept for i in k["imports"]})
@@ -214,7 +221,8 @@ def build(files_of=fetch) -> dict:
         "product/sha256.txt": sha,
         "product/hids.xml": "<!-- Tueri Threat Signatures HIDS rules (MIT) -->\n<group name=\"tueri-threat-signatures\">\n" + "".join(contrib["hids"]) + "</group>\n",
         "product/nids.rules": "# Tueri Threat Signatures NIDS rules (MIT)\n" + "".join(contrib["nids"]),
-        "product/sast.yaml": "# Tueri Threat Signatures SAST rules (MIT): one Opengrep file per contribution, joined\n" + "---\n".join(contrib["sast"]),
+        "product/sast/README.md": "# Tueri Threat Signatures SAST rules\n\nOne Opengrep rules file per contribution, MIT. Run them with\n`opengrep scan --config dist/product/sast/`. MicroHealthLLC/sast-rules takes\nthem in as its upstream source `tueri` (ids `mh.tueri.<id>`).\n",
+        **sast_files,
         "NOTICE.md": notice(sources, allowed),
         **{f"licenses/{sid}.txt": t for sid, t in licence_texts.items()},
     }
@@ -245,7 +253,21 @@ def notice(sources: dict, allowed: dict) -> str:
     return "\n".join(lines)
 
 
+def _extra(result: dict) -> list[str]:
+    """Files under dist/ the build no longer makes (a withdrawn contribution)."""
+    out = []
+    base = os.path.join(ROOT, "dist")
+    for dirpath, _dirs, files in os.walk(base):
+        for f in files:
+            rel = os.path.relpath(os.path.join(dirpath, f), base).replace(os.sep, "/")
+            if rel not in result["dist"]:
+                out.append(rel)
+    return sorted(out)
+
+
 def write(result: dict) -> None:
+    for rel in _extra(result):
+        os.remove(os.path.join(ROOT, "dist", rel))
     for rel, text in result["dist"].items():
         p = os.path.join(ROOT, "dist", rel)
         os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -262,6 +284,7 @@ def differs(result: dict) -> list[str]:
         p = os.path.join(ROOT, "dist", rel)
         if not os.path.exists(p) or open(p, newline="").read() != text:
             bad.append(f"dist/{rel}")
+    bad += [f"dist/{rel} is no longer built" for rel in _extra(result)]
     p = os.path.join(ROOT, "rules.lock.json")
     want = json.dumps(result["lock"], indent=1, sort_keys=True) + "\n"
     if not os.path.exists(p) or open(p, newline="").read() != want:

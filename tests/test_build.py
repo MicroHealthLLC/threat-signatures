@@ -61,6 +61,31 @@ class Build(unittest.TestCase):
         r = build.build(files_of=lambda repo, commit: files[repo])
         self.assertIn("needs p", r["lock"]["sources"]["one"]["dropped"]["needs_p"])
 
+    def test_each_sast_contribution_is_its_own_rules_file(self):
+        import shutil
+        import tempfile
+
+        sys.path.insert(0, os.path.dirname(__file__))
+        from test_checks import rule_file
+
+        good = "rules:\n  - id: t.eval\n    message: eval\n    severity: ERROR\n    languages: [python]\n    pattern: eval($X)\n"
+        rel, text = rule_file("sast", good, "yaml")
+        tmp = tempfile.mkdtemp()
+        try:
+            shutil.copy(os.path.join(build.ROOT, "licenses.json"), tmp)
+            os.makedirs(os.path.join(tmp, "contributions", "sast"))
+            with open(os.path.join(tmp, rel), "w") as fh:
+                fh.write(text)
+            with mock.patch.object(build, "ROOT", tmp):
+                r = build.build(files_of=lambda repo, commit: FILES[repo])
+        finally:
+            shutil.rmtree(tmp)
+        stem = os.path.splitext(os.path.basename(rel))[0]
+        out = r["dist"][f"product/sast/{stem}.yaml"]
+        self.assertTrue(out.startswith("# License: MIT"))
+        self.assertEqual(out.split("\n", 1)[1], good)  # one YAML document: no header JSON, no ---
+        self.assertNotIn("product/sast.yaml", r["dist"])
+
 
 if __name__ == "__main__":
     unittest.main()

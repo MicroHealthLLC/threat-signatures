@@ -13,7 +13,7 @@ them; every Tueri Core reads them by default.
 | [`dist/product/sha256.txt`](dist/product/sha256.txt) | SHA-256s of malware, one a line: `<sha256> <name>` |
 | [`dist/product/hids.xml`](dist/product/hids.xml) | HIDS rules (Wazuh/OSSEC syntax) |
 | [`dist/product/nids.rules`](dist/product/nids.rules) | Suricata rules, sids 9,000,000 and up |
-| [`dist/product/sast.yaml`](dist/product/sast.yaml) | Opengrep rules |
+| [`dist/product/sast/`](dist/product/sast/) | Opengrep rules, one file per contribution (also in MicroHealthLLC/sast-rules as `mh.tueri.*`) |
 | [`dist/NOTICE.md`](dist/NOTICE.md) | Every source, its licence and copyright |
 | [`dist/SHA256SUMS`](dist/SHA256SUMS) | Checksums of the files above |
 
