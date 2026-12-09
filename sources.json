@@ -231,5 +231,94 @@
       },
       "note": "SHA-256s from Talos' published IOC lists; IPs, domains and URLs in the same files are not taken."
     }
+  },
+  "_mirrors_comment": "Corpora Tueri Core reads whole, mirrored file by file into dist/ (scripts/mirror.py). A mirror is copied verbatim into its own area, with its upstream licence files beside it; nothing is merged and no mirror reaches dist/product/yara.yar or sha256.txt, so each corpus keeps the licence it arrived under \u2014 Emerging Threats Open is part BSD and part GPLv2, and OSSEC is GPLv2 throughout. licenses.json governs the merged bundle only. Every rule is checked before it lands and a malformed one is dropped with its reason in rules.lock.json.",
+  "mirrors": {
+    "etopen": {
+      "kind": "tarball",
+      "url": "https://rules.emergingthreats.net/open/suricata-7.0.3/emerging.rules.tar.gz",
+      "version_url": "https://rules.emergingthreats.net/open/suricata-7.0.3/version.txt",
+      "version": "11352",
+      "sha256": "de3a777b82e46b814e5cfc44fa6b17d97c8a4b9338ffc46fe9f5be953884e52f",
+      "license": "BSD-3-Clause and GPL-2.0-only",
+      "copyright": "Copyright 2003-2026 Emerging Threats / Proofpoint, Inc.",
+      "area": "nids/etopen",
+      "include": [
+        "rules/*.rules",
+        "LICENSE",
+        "BSD-License.txt",
+        "gpl-2.0.txt",
+        "classification.config"
+      ],
+      "exclude": [
+        "rules/emerging-deleted.rules",
+        "rules/emerging-retired.rules",
+        "rules/emerging-ja3.rules"
+      ],
+      "verbatim": [
+        "LICENSE",
+        "BSD-License.txt",
+        "gpl-2.0.txt",
+        "classification.config"
+      ],
+      "validate": "nids",
+      "note": "Proofpoint's Emerging Threats Open ruleset for Suricata 7, the network IDS corpus. Mixed licence, named per sid in its own LICENSE: sids 2000000-2799999 are BSD-3-Clause, sids 1-3464 and 100000000-100000908 are GPL-2.0-only. Kept whole and unmerged for exactly that reason. deleted and retired (rules ET withdrew) and ja3 (MD5 fingerprints, not FIPS-approved) are left out. The archive is pinned by sha256; upstream publishes over the same URL daily, so the pin moves by a reviewed pull request."
+    },
+    "ossec": {
+      "kind": "github",
+      "repo": "ossec/ossec-hids",
+      "branch": "main",
+      "commit": "c09e617dc43c64d7959e422e1da839ebd36e46e6",
+      "license": "GPL-2.0-only",
+      "copyright": "Copyright (C) 2003-2013 Trend Micro Inc.",
+      "area": "hids/ossec",
+      "include": [
+        "etc/decoder.xml",
+        "etc/rules/*.xml",
+        "etc/ossec-server.conf",
+        "contrib/ossec-testing/tests/*.ini",
+        "LICENSE"
+      ],
+      "verbatim": [
+        "ossec-server.conf",
+        "tests/*.ini",
+        "LICENSE"
+      ],
+      "validate": "ossec",
+      "note": "OSSEC's own decoders and rules, the host IDS corpus. GPL-2.0-only throughout, so it is mirrored whole and never merged with anything. ossec-server.conf is carried so a consumer can read the <include> order; the regression events under contrib/ossec-testing are carried so the engine can replay them.",
+      "rename": [
+        [
+          "etc/rules/",
+          "rules/"
+        ],
+        [
+          "etc/",
+          ""
+        ],
+        [
+          "contrib/ossec-testing/tests/",
+          "tests/"
+        ]
+      ]
+    },
+    "sigma": {
+      "kind": "github",
+      "repo": "SigmaHQ/sigma",
+      "branch": "master",
+      "commit": "06c6890432a01ba6112b448642308ac0e52696d9",
+      "license": "DRL-1.1",
+      "copyright": "Copyright SigmaHQ and the rule authors",
+      "area": "hids/sigma",
+      "include": [
+        "rules/**/*.yml",
+        "rules-emerging-threats/**/*.yml",
+        "LICENSE"
+      ],
+      "verbatim": [
+        "LICENSE"
+      ],
+      "validate": "sigma",
+      "note": "SigmaHQ's detection rules under the Detection Rule License 1.1. The rules are mirrored as SigmaHQ writes them; which statuses a consumer imports and how they are translated is the consumer's policy, not this repository's. rules-threat-hunting, -placeholder, -compliance, -dfir, deprecated and unsupported are not mirrored: they are not verdicts about a host."
+    }
   }
 }

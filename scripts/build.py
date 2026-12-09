@@ -32,6 +32,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import checks  # noqa: E402
+import mirror  # noqa: E402
 import purpose  # noqa: E402
 import yara_split  # noqa: E402
 
@@ -87,14 +88,39 @@ def text_of(b: bytes) -> str:
     return b.decode("utf-8", errors="replace")
 
 
-def build(files_of=fetch) -> dict:
-    sources = load("sources.json")["sources"]
+def have_dist() -> dict[str, bytes]:
+    """dist/ as it stands, path -> bytes. A mirror that has not moved is
+    reused from here rather than fetched again (mirror.build_mirrors)."""
+    out: dict[str, bytes] = {}
+    base = os.path.join(ROOT, "dist")
+    for dirpath, _dirs, files in os.walk(base):
+        for f in files:
+            full = os.path.join(dirpath, f)
+            rel = os.path.relpath(full, base).replace(os.sep, "/")
+            with open(full, "rb") as fh:
+                out[rel] = fh.read()
+    return out
+
+
+def old_lock() -> dict:
+    p = os.path.join(ROOT, "rules.lock.json")
+    try:
+        with open(p) as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return {}
+
+
+def build(files_of=fetch, *, have=None, old=None) -> dict:
+    doc = load("sources.json")
+    sources = doc["sources"]
+    mirrors = doc.get("mirrors") or {}
     allowed = load("licenses.json")["allowed"]
     kept: list[dict] = []
     names: set[str] = set()
     bodies: set[str] = set()
     hashes: dict[str, str] = {}
-    lock: dict = {"sources": {}, "contributions": {}}
+    lock: dict = {"sources": {}, "contributions": {}, "mirrors": {}}
     licence_texts: dict[str, str] = {}
     excluded = load("exclusions.json")["rules"]
 
@@ -227,22 +253,36 @@ def build(files_of=fetch) -> dict:
     )
     yar = head + "".join(f'import "{i}"\n' for i in imports) + "\n" + "\n\n".join(k["text"].strip() for k in kept) + "\n"
     sha = "# Tueri Threat Signatures — SHA-256s of malware (dist/NOTICE.md)\n" + "".join(f"{h} {n}\n" for h, n in sorted(hashes.items()))
+    mirror_files, lock["mirrors"] = mirror.build_mirrors(
+        mirrors,
+        github_fetch=files_of,
+        have=have_dist() if have is None else have,
+        old=(old_lock() if old is None else old).get("mirrors") or {},
+    )
     out = {
+        **mirror_files,
         "product/yara.yar": yar,
         "product/sha256.txt": sha,
         "product/hids.xml": "<!-- Tueri Threat Signatures HIDS rules (MIT) -->\n<group name=\"tueri-threat-signatures\">\n" + "".join(contrib["hids"]) + "</group>\n",
         "product/nids.rules": "# Tueri Threat Signatures NIDS rules (MIT)\n" + "".join(contrib["nids"]),
         "product/sast/README.md": "# Tueri Threat Signatures SAST rules\n\nOne Opengrep rules file per contribution, MIT. Run them with\n`opengrep scan --config dist/product/sast/`. MicroHealthLLC/sast-rules takes\nthem in as its upstream source `tueri` (ids `mh.tueri.<id>`).\n",
         **sast_files,
-        "NOTICE.md": notice(sources, allowed),
+        "NOTICE.md": notice(sources, allowed, mirrors),
         **{f"licenses/{sid}.txt": t for sid, t in licence_texts.items()},
     }
-    lock["counts"] = {"yara_rules": len(kept), "sha256": len(hashes), "hids": len(contrib["hids"]), "nids": len(contrib["nids"]), "sast": len(contrib["sast"])}
+    lock["counts"] = {
+        "yara_rules": len(kept),
+        "sha256": len(hashes),
+        "hids": len(contrib["hids"]),
+        "nids": len(contrib["nids"]),
+        "sast": len(contrib["sast"]),
+        "mirrored": {mid: r["rules"] for mid, r in sorted(lock["mirrors"].items())},
+    }
     out["SHA256SUMS"] = "".join(f"{hashlib.sha256(v.encode()).hexdigest()}  {k}\n" for k, v in sorted(out.items()))
     return {"dist": out, "lock": lock}
 
 
-def notice(sources: dict, allowed: dict) -> str:
+def notice(sources: dict, allowed: dict, mirrors: dict | None = None) -> str:
     lines = [
         "# Notices",
         "",
@@ -261,6 +301,24 @@ def notice(sources: dict, allowed: dict) -> str:
     for sid, s in sources.items():
         lines.append(f"| [{s['repo']}](https://github.com/{s['repo']}) | [{s['license']}]({allowed.get(s['license'], '')}) | {s['copyright']} | `{s['commit'][:12]}` |")
     lines += ["", "Each source's own licence text (its LICENSE file, or the README that states it) is in dist/licenses/<source>.txt.", ""]
+    if mirrors:
+        lines += [
+            "## Mirrored corpora",
+            "",
+            "These are whole upstream rulesets, copied file by file into their own area of dist/ with",
+            "upstream's own licence files beside them. They are **not** merged with anything and are not",
+            "part of dist/product: each keeps exactly the licence it arrived under, and a consumer takes",
+            "an area on that licence's terms. Emerging Threats Open is part BSD and part GPLv2 — its own",
+            "LICENSE says which sids are which — and OSSEC is GPLv2 throughout.",
+            "",
+            "| Area | Upstream | Licence | Copyright | Pinned to |",
+            "|---|---|---|---|---|",
+        ]
+        for mid, m in mirrors.items():
+            where = f"[{m['repo']}](https://github.com/{m['repo']})" if m["kind"] == "github" else m["url"]
+            pin = f"`{m['commit'][:12]}`" if m["kind"] == "github" else f"version {m['version']}, sha256 `{m['sha256'][:12]}`"
+            lines.append(f"| `dist/{m['area']}/` | {where} | {m['license']} | {m['copyright']} | {pin} |")
+        lines.append("")
     return "\n".join(lines)
 
 
@@ -312,7 +370,9 @@ def main(argv: list[str]) -> int:
         return 1 if bad else 0
     write(result)
     c = result["lock"]["counts"]
+    mirrored = ", ".join(f"{n} {mid}" for mid, n in c["mirrored"].items())
     print(f"{c['yara_rules']} YARA rules, {c['sha256']} SHA-256s, {c['hids']} HIDS, {c['nids']} NIDS, {c['sast']} SAST")
+    print(f"mirrored: {mirrored}" if mirrored else "mirrored: nothing")
     return 0
 
 

@@ -22,7 +22,10 @@ NIDS_LOCAL_SID = 9_000_000
 PROVENANCE_KEYS = {"kind", "name", "family", "origin", "confirmed", "ai_confidence", "checks", "references", "date", "license"}
 _SHA = re.compile(r"^[0-9a-f]{64}$")
 _NIDS_HEAD = re.compile(
-    r"^(alert|drop|reject|pass)\s+(tcp|udp|icmp|ip|http|dns|tls|smb|ftp|ssh|smtp|any)\s+\S+\s+\S+\s+(->|<>)\s+\S+\s+\S+\s+\(",
+    # The protocol is any app-layer keyword the engine knows (http1, http2,
+    # quic, krb5, dcerpc, …), not a fixed list: a list goes stale and refuses
+    # a rule that is perfectly good.
+    r"^(alert|drop|reject|rejectsrc|rejectdst|rejectboth|pass)\s+[a-z][a-z0-9_.-]*\s+\S+\s+\S+\s+(->|<>|<-)\s+\S+\s+\S+\s+\(",
     re.I,
 )
 _YARA_STRING = re.compile(r'(?:^|[\s:])\$\w*\s*=\s*(?:"((?:[^"\\]|\\.)*)"|\{([0-9A-Fa-f?\s\[\]\-|()~]+)\})', re.M)

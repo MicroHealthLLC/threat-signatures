@@ -30,3 +30,21 @@
    is fixed there and in Tueri Core together.
 6. **integration, then main.** Every change goes to `integration`; `main` is
    moved by CI from integration only.
+
+## 8. A mirror is upstream's files, not ours
+
+`dist/product/` is merged content and only permissive licences may enter it
+(rule 1). `dist/nids/` and `dist/hids/` are **mirrors**: one upstream ruleset
+each, copied file by file with upstream's own licence beside it, never merged
+with anything and never folded into the bundle. That separation is the only
+reason this repository can hold GPLv2 content (OSSEC, Emerging Threats' GPL
+sids) and still promise that `dist/product/` is permissive. Never merge a
+mirror into the bundle, never move a file between areas, and never add a
+mirror without reading its licence and writing it into `sources.json` and
+`dist/NOTICE.md`.
+
+Every mirrored rule is checked as it lands and again, from `dist/` itself, by
+`scripts/validate_dist.py` before `main` moves. Write a check to upstream's
+real files: when a check starts dropping content upstream genuinely ships, the
+check is wrong, not upstream. Fix the check, never the corpus — and never let
+a mirror land empty, because nothing measured is not a pass.
