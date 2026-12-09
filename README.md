@@ -1,9 +1,20 @@
 # Tueri Threat Signatures
 
-Free, open malware signatures — YARA rules and SHA-256 hashes, plus HIDS, NIDS
-(Suricata) and SAST (Opengrep) rules — built from open-licence sources and from
-the signatures Tueri Core deployments confirm and contribute. Anyone can use
-them; every Tueri Core reads them by default.
+Free, open detection content — YARA rules and SHA-256 hashes, host IDS and
+network IDS rules, and SAST (Opengrep) rules — built from open-licence sources
+and from the signatures Tueri Core deployments confirm and contribute. Anyone
+can use them; every Tueri Core reads them by default. This is the one home for
+every rule Tueri Core ships.
+
+Two shapes, on purpose:
+
+- **`dist/product/`** — the **merged bundle**. Rules from many sources, taken
+  apart, checked and written into one file each. Only permissive licences may
+  enter it (`licenses.json`), because merging content is where licences mix.
+- **`dist/nids/`, `dist/hids/`** — **mirrors**. A whole upstream ruleset copied
+  file by file into its own area, with upstream's own licence beside it.
+  Nothing is merged, so each corpus keeps exactly the licence it arrived under
+  — including GPLv2, which the merged bundle can never carry.
 
 ## Subscribe
 
@@ -14,7 +25,10 @@ them; every Tueri Core reads them by default.
 | [`dist/product/hids.xml`](dist/product/hids.xml) | HIDS rules (Wazuh/OSSEC syntax) |
 | [`dist/product/nids.rules`](dist/product/nids.rules) | Suricata rules, sids 9,000,000 and up |
 | [`dist/product/sast/`](dist/product/sast/) | Opengrep rules, one file per contribution (also in MicroHealthLLC/sast-rules as `mh.tueri.*`) |
-| [`dist/NOTICE.md`](dist/NOTICE.md) | Every source, its licence and copyright |
+| [`dist/nids/etopen/`](dist/nids/etopen/) | Emerging Threats Open for Suricata, mirrored whole (part BSD, part GPLv2 — `dist/nids/etopen/LICENSE` says which sids) |
+| [`dist/hids/ossec/`](dist/hids/ossec/) | OSSEC's decoders and rules, mirrored whole (GPLv2) |
+| [`dist/hids/sigma/`](dist/hids/sigma/) | SigmaHQ's rules, mirrored whole (DRL-1.1) |
+| [`dist/NOTICE.md`](dist/NOTICE.md) | Every source and mirror, its licence and copyright |
 | [`dist/SHA256SUMS`](dist/SHA256SUMS) | Checksums of the files above |
 
 Read them from `main`, e.g.
@@ -38,17 +52,30 @@ before you let anything act on a match by itself.
 
 ## Licensing
 
-You may use, copy and redistribute everything in `dist/`, including inside a
-commercial product, as long as you keep the notices: **`dist/NOTICE.md` and
-`dist/licenses/` go with any copy**. Every YARA rule also carries its own
-`license`, `author` and source in its meta; keep them.
+**`dist/NOTICE.md` and `dist/licenses/` go with any copy.** Every YARA rule
+also carries its own `license`, `author` and source in its meta; keep them.
+
+Everything in **`dist/product/`** you may use, copy and redistribute, including
+inside a commercial product, on the permissive terms below. The **mirrored
+areas** (`dist/nids/`, `dist/hids/`) are redistributable too, each on its own
+upstream licence and not on these terms: `dist/hids/ossec/` is GPLv2
+throughout, `dist/nids/etopen/` is BSD for sids 2000000–2799999 and GPLv2 for
+sids 1–3464 and 100000000–100000908 (its own `LICENSE` is the statement), and
+`dist/hids/sigma/` is DRL-1.1. They are copied verbatim and never merged with
+anything, so taking one area carries that area's licence and no other. Read the
+licence file in the area you take.
 
 | Content | Licence | What it asks |
 |---|---|---|
 | This repository's scripts, workflows and docs, and every contribution under `contributions/` (and what is built from them) | [MIT](LICENSE), MicroHealth, LLC | Keep the copyright and licence notice |
 | Rules and hashes from the upstream sources below | each source's own: MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, CC0-1.0, or the Detection Rule License 1.1 (DRL) | Keep the notice; Apache-2.0 also asks you to say what changed (every rule's meta names its source); the **DRL** asks that a rule's author be credited where the rule is used and, where practicable, in what a match shows |
+| `dist/nids/etopen/` | BSD-3-Clause and GPL-2.0-only, per sid | Keep the notice; the GPLv2 sids carry GPLv2's conditions on anything you redistribute them in |
+| `dist/hids/ossec/` | GPL-2.0-only, Trend Micro Inc. | GPLv2's conditions on anything you redistribute it in |
+| `dist/hids/sigma/` | DRL-1.1, SigmaHQ and the rule authors | Credit the rule's author where the rule is used |
 
-Only those licences are let in (`licenses.json`, enforced by the build). A
+Only the permissive licences above are let into the **merged bundle**
+(`licenses.json`, enforced by the build) — a mirror is a separate area under
+its own licence and is never merged into it. A
 rule whose own meta names another licence — non-commercial (CC BY-NC), GPL —
 is dropped even when its repository is open, and so are GPL rule sets,
 Elastic's rules (Elastic License 2.0) and abuse.ch's exports whose
@@ -112,8 +139,28 @@ the licence ones, and the ones that are not a verdict about a file.
   evidence. This is why: on 2026-12-09 one fleet raised 2,350 quarantine
   proposals in a day and every one was a person's own file, raised by 51
   community rules of exactly those two kinds.
-- `scripts/build.py` builds `dist/` from the pinned sources and the
-  contributions; CI fails when the committed `dist/` is not what they build.
+- **Every rule in `dist/` is read again before anything ships.**
+  `scripts/validate_dist.py` runs in CI on every pull request, and again
+  before `main` moves: it reads `dist/` itself and puts every rule back
+  through its own corpus's check — the YARA bundle through the purpose and
+  common-string checks, every Suricata rule through its syntax and sid
+  check, every OSSEC file through its rule-id check, every Sigma rule through
+  its structure check. So a rule cannot reach a deployment because somebody
+  edited `dist/` by hand, because a pin moved without the build running, or
+  because a check was added after the content was. An area that reads as
+  empty fails too: nothing measured is never a pass.
+- **A mirror is checked rule by rule as it lands**, and anything that does not
+  read as a rule is dropped with its reason in `rules.lock.json` — never
+  passed through, and never thinned without saying so. The checks are written
+  to upstream's real files, not to an idea of them: OSSEC's own `decoder.xml`
+  is not well-formed XML (a `<pcre2>` body carries raw `<` and `>`) and its
+  parser reads it anyway, so the check reads its shape instead of parsing it.
+- `scripts/build.py` builds `dist/` from the pinned sources, the mirrors and
+  the contributions; CI fails when the committed `dist/` is not what they
+  build. A mirror whose pin has not moved and whose files still carry the
+  digests `rules.lock.json` recorded is reused as it stands, so an upstream
+  that republishes over one URL every day (Emerging Threats) is never
+  re-fetched to prove what is already pinned.
   The same two checks run on every contribution before it is merged, so a
   rule that is not a verdict cannot come in that way either.
 - Rules are deduplicated by name and by body: the same rule from two sources
@@ -127,7 +174,9 @@ the licence ones, and the ones that are not a verdict about a file.
 - In Tueri Core, a match from a contributed rule or hash (as against a
   curated source) is a proposal a person decides, never an automatic
   quarantine.
-- Upstream sources move by a daily pull request a person reviews.
+- Upstream sources and mirrors move by a daily pull request a person reviews:
+  a GitHub upstream by commit, an archive by its published version with the
+  archive's sha256 recorded, so every pin is a digest somebody can check.
 
 ## Develop
 

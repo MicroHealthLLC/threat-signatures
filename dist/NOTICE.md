@@ -31,3 +31,17 @@ including in a match where reasonably practicable: the rule's `author` meta is k
 | [Cisco-Talos/IOCs](https://github.com/Cisco-Talos/IOCs) | [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Cisco Talos (CC0 1.0) | `b95464c1c0fb` |
 
 Each source's own licence text (its LICENSE file, or the README that states it) is in dist/licenses/<source>.txt.
+
+## Mirrored corpora
+
+These are whole upstream rulesets, copied file by file into their own area of dist/ with
+upstream's own licence files beside them. They are **not** merged with anything and are not
+part of dist/product: each keeps exactly the licence it arrived under, and a consumer takes
+an area on that licence's terms. Emerging Threats Open is part BSD and part GPLv2 — its own
+LICENSE says which sids are which — and OSSEC is GPLv2 throughout.
+
+| Area | Upstream | Licence | Copyright | Pinned to |
+|---|---|---|---|---|
+| `dist/nids/etopen/` | https://rules.emergingthreats.net/open/suricata-7.0.3/emerging.rules.tar.gz | BSD-3-Clause and GPL-2.0-only | Copyright 2003-2026 Emerging Threats / Proofpoint, Inc. | version 11352, sha256 `de3a777b82e4` |
+| `dist/hids/ossec/` | [ossec/ossec-hids](https://github.com/ossec/ossec-hids) | GPL-2.0-only | Copyright (C) 2003-2013 Trend Micro Inc. | `c09e617dc43c` |
+| `dist/hids/sigma/` | [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) | DRL-1.1 | Copyright SigmaHQ and the rule authors | `06c6890432a0` |
