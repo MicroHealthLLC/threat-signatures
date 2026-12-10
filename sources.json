@@ -350,6 +350,44 @@
       "license_files": [
         "LICENSE"
       ]
+    },
+    "sastrules": {
+      "kind": "github",
+      "repo": "MicroHealthLLC/sast-rules",
+      "branch": "main",
+      "commit": "25edbe039411adf20e0c661fa5a5e1bcf44b5add",
+      "license": "MIT and Apache-2.0",
+      "copyright": "Copyright (c) 2026 MicroHealth, LLC; Copyright (c) 2011-present GitLab Inc.; Copyright (c) the gosec authors",
+      "area": "sast/microhealth",
+      "include": [
+        "dist/product.yaml",
+        "dist/NOTICE.md",
+        "dist/SHA256SUMS",
+        "dist/licenses/*",
+        "engine.json"
+      ],
+      "exclude": [
+        "dist/internal.yaml"
+      ],
+      "verbatim": [
+        "NOTICE.md",
+        "SHA256SUMS",
+        "licenses/*",
+        "engine.json"
+      ],
+      "validate": "opengrep",
+      "note": "MicroHealth's built SAST bundle, the static-analysis corpus: Opengrep rules in Semgrep format, one YAML document, each rule carrying its own licence as metadata.mh_license. Only the `product` bundle is mirrored. `internal.yaml` is left out on purpose and named in `exclude`: it also holds the Opengrep registry's rules, LGPL-2.1 with the Commons Clause, which may not be redistributed in a product and so may not be published here either. Every rule's licence is checked against licenses.json as it lands, so a copyleft or Commons Clause rule cannot reach this mirror even if the bundle ever carried one. engine.json is carried so a consumer can read the Opengrep version and digest the bundle was built against; the engine binary itself is not mirrored here.",
+      "rename": [
+        [
+          "dist/",
+          ""
+        ]
+      ],
+      "license_files": [
+        "licenses/MIT.txt",
+        "licenses/Apache-2.0.txt",
+        "NOTICE.md"
+      ]
     }
   }
 }

@@ -28,6 +28,7 @@ Two shapes, on purpose:
 | [`dist/nids/etopen/`](dist/nids/etopen/) | Emerging Threats Open for Suricata, mirrored whole (part BSD, part GPLv2 — `dist/nids/etopen/LICENSE` says which sids) |
 | [`dist/hids/ossec/`](dist/hids/ossec/) | OSSEC's decoders and rules, mirrored whole (GPLv2) |
 | [`dist/hids/sigma/`](dist/hids/sigma/) | SigmaHQ's rules, mirrored whole (DRL-1.1) |
+| [`dist/sast/microhealth/`](dist/sast/microhealth/) | MicroHealth's built SAST bundle for Opengrep/Semgrep, mirrored whole (`product.yaml`: MIT and Apache-2.0 rules only) |
 | [`dist/NOTICE.md`](dist/NOTICE.md) | Every source and mirror, its licence and copyright |
 | [`dist/SHA256SUMS`](dist/SHA256SUMS) | Checksums of the files above |
 
@@ -45,6 +46,7 @@ Signatures (malware SHA-256s)**, on by default.
 | Alert on a host's logs | `dist/product/hids.xml` | Wazuh or OSSEC (as a local rules file), Tueri Core's HIDS |
 | Alert on network traffic | `dist/product/nids.rules` | Suricata (`rule-files:`), Tueri Core's NIDS |
 | Find vulnerable or malicious code in a repository | `dist/product/sast/` | Opengrep or Semgrep (`opengrep scan --config dist/product/sast/ .`) |
+| Run the whole static-analysis corpus Tueri Core's code scanner runs | `dist/sast/microhealth/product.yaml` | Opengrep or Semgrep (`opengrep scan --config dist/sast/microhealth/product.yaml .`) |
 
 They are detection content: they tell you a thing matches. None of them is
 an instruction to delete anything. Test new rules on your own clean files
@@ -57,11 +59,12 @@ also carries its own `license`, `author` and source in its meta; keep them.
 
 Everything in **`dist/product/`** you may use, copy and redistribute, including
 inside a commercial product, on the permissive terms below. The **mirrored
-areas** (`dist/nids/`, `dist/hids/`) are redistributable too, each on its own
-upstream licence and not on these terms: `dist/hids/ossec/` is GPLv2
+areas** (`dist/nids/`, `dist/hids/`, `dist/sast/`) are redistributable too, each
+on its own upstream licence and not on these terms: `dist/hids/ossec/` is GPLv2
 throughout, `dist/nids/etopen/` is BSD for sids 2000000–2799999 and GPLv2 for
-sids 1–3464 and 100000000–100000908 (its own `LICENSE` is the statement), and
-`dist/hids/sigma/` is DRL-1.1. They are copied verbatim and never merged with
+sids 1–3464 and 100000000–100000908 (its own `LICENSE` is the statement),
+`dist/hids/sigma/` is DRL-1.1, and `dist/sast/microhealth/` is MIT and
+Apache-2.0 per rule (each rule's `metadata.mh_license` is the statement). They are copied verbatim and never merged with
 anything, so taking one area carries that area's licence and no other. Read the
 licence file in the area you take.
 
@@ -72,6 +75,7 @@ licence file in the area you take.
 | `dist/nids/etopen/` | BSD-3-Clause and GPL-2.0-only, per sid | Keep the notice; the GPLv2 sids carry GPLv2's conditions on anything you redistribute them in |
 | `dist/hids/ossec/` | GPL-2.0-only, Trend Micro Inc. | GPLv2's conditions on anything you redistribute it in |
 | `dist/hids/sigma/` | DRL-1.1, SigmaHQ and the rule authors | Credit the rule's author where the rule is used |
+| `dist/sast/microhealth/` | MIT and Apache-2.0, per rule (`metadata.mh_license`); MicroHealth, LLC and GitLab Inc. | Keep the notice (`NOTICE.md` and `licenses/` are mirrored beside the bundle); Apache-2.0 also asks you to say what changed, which the bundle's own header does |
 
 Only the permissive licences above are let into the **merged bundle**
 (`licenses.json`, enforced by the build) — a mirror is a separate area under

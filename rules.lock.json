@@ -5,6 +5,7 @@
   "mirrored": {
    "etopen": 52690,
    "ossec": 1439,
+   "sastrules": 296,
    "sigma": 3637
   },
   "nids": 0,
@@ -236,6 +237,32 @@
    "license": "GPL-2.0-only",
    "pin": "c09e617dc43c64d7959e422e1da839ebd36e46e6",
    "rules": 1439
+  },
+  "sastrules": {
+   "dropped": {},
+   "files": {
+    "MIRROR.json": "7a5ccd189dd5118abd5ec8ea5da1c7a6cb7c1dac4e973bbb80e519fbc0dacc47",
+    "NOTICE.md": "29f617eb217049dd201095e1c3acc256e4cb3b4848fbde121045af13597ad934",
+    "SHA256SUMS": "26c7b5607755a2aa51b861ec19aac36f92e71d9c9b0d2881a63d92824848fc5f",
+    "engine.json": "73e14749936fbcbc7d0d9c4c3e6367f465e49a7de3507ca8193c3e4cab329887",
+    "licenses/Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/GPL-2.0-only.txt": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3",
+    "licenses/GPL-3.0-only.txt": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0",
+    "licenses/LGPL-2.1-only.txt": "5749785c8bdefafcb5d798270ed0a967036fe2ca63dcedade1627565dfef81d2",
+    "licenses/LGPL-3.0-only.txt": "996af0513df21f7496288951c41428a03c174e9e4a9d63665c57d670f845ccb1",
+    "licenses/MIT.txt": "e89773e0adf5bfe9799cb60f92ca2505771367f7cee4784c6c6af07a22691331",
+    "licenses/upstream-gitlab-LICENSE.txt": "33acf42afdd03163d75fe856cb431e70710e0b5deede3362e6d1c4697cfe1c6a",
+    "licenses/upstream-gitlab-rules-gitlab-LICENSE.txt": "59662312a402088c34208a95a49ed7fbac09fc1d2d466a48f0e7ffdf56e7006e",
+    "licenses/upstream-gitlab-rules-lgpl-LICENSE.txt": "a5681bf9b05db14d86776930017c647ad9e6e56ff6bbcfdf21e5848288dfaf1b",
+    "licenses/upstream-gitlab-rules-lgpl-cc-LICENSE.txt": "c99a349e6d8aa6c5c33106fcdbb240589ae4b7aec3dd1c48eec7c4f7b1260a31",
+    "licenses/upstream-opengrep-LICENSE.txt": "9600f388f17cb800a7a0ba8b55bc15c5b0ed047de8517f2d5e533becee9d0a18",
+    "licenses/upstream-tueri-LICENSE.txt": "5b883766790a75a70b2af2099cf23eb5602d55428b2cde1ecaec172d39595080",
+    "product.yaml": "b393de4ffff0b96d4d07e9f0e0641c9eee6263970e6a96d7be98a4ee52dfd80a"
+   },
+   "kept": 16,
+   "license": "MIT and Apache-2.0",
+   "pin": "25edbe039411adf20e0c661fa5a5e1bcf44b5add",
+   "rules": 296
   },
   "sigma": {
    "dropped": {},

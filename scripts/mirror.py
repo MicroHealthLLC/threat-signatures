@@ -5,7 +5,8 @@ A *source* (build.py) is merged: its YARA rules are taken apart, checked and
 written into one `dist/product/yara.yar`, so only the permissive licences of
 licenses.json may enter it. A *mirror* is the other shape: a whole upstream
 ruleset — Emerging Threats Open for the network IDS, OSSEC and SigmaHQ for
-the host IDS — copied **verbatim**, each into its own area of dist/ with its
+the host IDS, MicroHealth's built SAST bundle for the code scanner — copied
+**verbatim**, each into its own area of dist/ with its
 own upstream licence files beside it. Nothing is merged, nothing is combined
 with content under another licence, and no mirror reaches yara.yar or
 sha256.txt. That is what lets this repository be the one home for every rule
@@ -231,7 +232,97 @@ def validate_sigma(text: str) -> tuple[str, dict[str, str]]:
     return text, {}
 
 
-VALIDATORS = {"nids": validate_nids, "ossec": validate_ossec, "sigma": validate_sigma, "none": lambda t: (t, {})}
+_SAST_SPLIT = re.compile(r"^(?=- id: )", re.M)
+_SAST_ID = re.compile(r"^- id: (\S+)\s*$", re.M)
+_SAST_LICENSE = re.compile(r"^\s+mh_license: (\S+)\s*$", re.M)
+_SAST_PATTERN_KEYS = ("pattern", "patterns", "pattern-either", "pattern-regex", "pattern-sources")
+_SAST_SEVERITY = re.compile(r"^  severity: (INFO|WARNING|ERROR)\s*$", re.M)
+
+
+def _allowed_licenses() -> set[str]:
+    """The licences a rule may carry into dist/, from licenses.json.
+
+    The same allow-list the merged bundle is held to. A SAST bundle is
+    built from several upstreams at once — GitLab's MIT and Apache-2.0
+    rules, and the LGPL-2.1-with-Commons-Clause Opengrep registry — so the
+    licence is read from each rule rather than from the corpus, and a rule
+    whose licence is not listed is dropped with that reason. This is what
+    stops an internal-only rule reaching a public mirror.
+    """
+    with open(os.path.join(ROOT, "licenses.json")) as fh:
+        return set(json.load(fh)["allowed"])
+
+
+def validate_opengrep(text: str) -> tuple[str, dict[str, str]]:
+    """Keep the Opengrep rules that read as rules; say why the rest went.
+
+    A built SAST bundle is one YAML document: a comment header, `rules:`,
+    then one top-level `- id:` item per rule, as the builder's YAML writer
+    emits them. It is split on those lines and checked rule by rule, so one
+    malformed rule never costs the whole bundle — and, like the other
+    corpora, a bundle nothing was dropped from is returned exactly as
+    upstream wrote it.
+
+    Standard library only, so this is the shape of the document and not a
+    YAML parse: the keys Opengrep requires of every rule, each rule's own
+    licence, and no duplicate id. The engine that runs them (Opengrep in
+    Tueri Core's code scanner) parses them properly.
+    """
+    parts = _SAST_SPLIT.split(text)
+    header, blocks = parts[0], parts[1:]
+    if not blocks:
+        return "", {"file": "no rule: nothing in it begins `- id:`"}
+    if not re.search(r"^rules:\s*$", header, re.M):
+        return "", {"file": "no top-level `rules:`"}
+    allowed = _allowed_licenses()
+    kept: list[str] = []
+    dropped: dict[str, str] = {}
+    seen: set[str] = set()
+    for block in blocks:
+        m = _SAST_ID.match(block)
+        rid = m.group(1) if m else block.splitlines()[0][:60]
+        why = _sast_problem(block, m, allowed, seen)
+        if why:
+            dropped[rid] = why
+            continue
+        seen.add(rid)
+        kept.append(block)
+    if not dropped:
+        return text, {}
+    return header + "".join(kept), dropped
+
+
+def _sast_problem(block: str, m: re.Match[str] | None, allowed: set[str], seen: set[str]) -> str:
+    if m is None:
+        return "its first line is not `- id: <id>`"
+    cred = credential_like(block)
+    if cred:
+        return cred
+    rid = m.group(1)
+    if rid in seen:
+        return f"the id {rid} is already in this corpus"
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", rid):
+        return "its id is not a plain rule id"
+    if any(ln.startswith("\t") or re.match(r"^ *\t", ln) for ln in block.splitlines()):
+        return "a tab where YAML indents"
+    for key in ("message", "languages"):
+        if not re.search(rf"^  {key}:", block, re.M):
+            return f"no `{key}`"
+    if not _SAST_SEVERITY.search(block):
+        return "no `severity` of INFO, WARNING or ERROR"
+    if not any(re.search(rf"^  {re.escape(k)}:", block, re.M) for k in _SAST_PATTERN_KEYS):
+        return "nothing to match on: no pattern, patterns, pattern-either, pattern-regex or pattern-sources"
+    lic = _SAST_LICENSE.search(block)
+    if not lic:
+        # Rule 1: a rule that names no licence has not been cleared, which
+        # is not the same as being clear. It does not travel.
+        return "no `mh_license` in its metadata — it does not say what it may be redistributed under"
+    if lic.group(1) not in allowed:
+        return f"its licence {lic.group(1)} is not one licenses.json allows into dist/"
+    return ""
+
+
+VALIDATORS = {"nids": validate_nids, "ossec": validate_ossec, "sigma": validate_sigma, "opengrep": validate_opengrep, "none": lambda t: (t, {})}
 
 
 # ---- assembling a mirror ----------------------------------------------------
@@ -341,4 +432,6 @@ def _count(kind: str, text: str) -> int:
         return len(re.findall(r"<rule\b", text))
     if kind == "sigma":
         return 1
+    if kind == "opengrep":
+        return len(_SAST_ID.findall(text))
     return 0

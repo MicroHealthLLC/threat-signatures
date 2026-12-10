@@ -14,6 +14,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 
 import mirror  # noqa: E402
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
 # Real lines from Emerging Threats Open.
 ET_HTTP1 = (
     'alert http1 $HOME_NET any -> $EXTERNAL_NET any (msg:"ET ADWARE_PUP PUP/PUA OSSProxy HTTP Header"; '
@@ -169,6 +171,87 @@ class Sigma(unittest.TestCase):
         ):
             _kept, dropped = mirror.validate_sigma(text)
             self.assertEqual(dropped["file"], why)
+
+
+class Opengrep(unittest.TestCase):
+    """MicroHealth's built SAST bundle: a Semgrep-format YAML document."""
+
+    HEADER = "# sast-rules bundle `product` — built by scripts/build.py; do not edit.\nrules:\n"
+    RULE = (
+        "- id: mh.gitlab.python_flask_rule-FlaskDebug\n"
+        "  languages:\n"
+        "  - python\n"
+        "  pattern: $APP.run(..., debug=True, ...)\n"
+        "  message: Running a Flask application in debug mode exposes the Werkzeug debugger.\n"
+        "  severity: WARNING\n"
+        "  metadata:\n"
+        "    mh_source: gitlab\n"
+        "    mh_license: MIT\n"
+    )
+
+    def bundle(self, *rules: str) -> str:
+        return self.HEADER + "".join(rules)
+
+    def test_a_bundle_nothing_was_dropped_from_is_byte_for_byte_upstreams(self):
+        """"Copied unmodified" has to be literally true here too: the code
+        scanner checks the bundle against the sha256 upstream recorded."""
+        text = self.bundle(self.RULE)
+        kept, dropped = mirror.validate_opengrep(text)
+        self.assertEqual(dropped, {})
+        self.assertEqual(kept, text)
+
+    def test_the_real_bundle_shipped_in_dist_is_kept_whole(self):
+        """A check that quietly thins the corpus is the failure mode."""
+        path = os.path.join(ROOT, "dist", "sast", "microhealth", "product.yaml")
+        if not os.path.exists(path):
+            self.skipTest("the sast mirror has not been built here")
+        with open(path, encoding="utf-8") as fh:
+            text = fh.read()
+        kept, dropped = mirror.validate_opengrep(text)
+        self.assertEqual(dropped, {})
+        self.assertEqual(kept, text)
+        self.assertGreater(mirror._count("opengrep", text), 100)
+
+    def test_a_rule_missing_what_opengrep_needs_is_dropped_with_its_reason(self):
+        for gone, why in (
+            ("  message: Running a Flask application in debug mode exposes the Werkzeug debugger.\n", "no `message`"),
+            ("  languages:\n  - python\n", "no `languages`"),
+            ("  severity: WARNING\n", "no `severity` of INFO, WARNING or ERROR"),
+            ("  pattern: $APP.run(..., debug=True, ...)\n", "nothing to match on"),
+        ):
+            bad = self.RULE.replace(gone, "")
+            self.assertNotEqual(bad, self.RULE, gone)
+            kept, dropped = mirror.validate_opengrep(self.bundle(bad))
+            self.assertIn(why, dropped["mh.gitlab.python_flask_rule-FlaskDebug"])
+            self.assertNotIn("FlaskDebug", kept)
+
+    def test_a_rule_under_a_licence_dist_does_not_allow_never_lands(self):
+        """The Opengrep registry's rules are LGPL-2.1 with the Commons
+        Clause: internal-only, and never republished from here."""
+        bad = self.RULE.replace("mh_license: MIT", "mh_license: LGPL-2.1-only+Commons-Clause")
+        kept, dropped = mirror.validate_opengrep(self.bundle(bad, self.RULE.replace("FlaskDebug", "Other")))
+        self.assertIn("is not one licenses.json allows", dropped["mh.gitlab.python_flask_rule-FlaskDebug"])
+        self.assertIn("Other", kept)
+
+    def test_a_rule_that_names_no_licence_never_lands(self):
+        """Rule 1: no licence read is not the same as a licence that is fine."""
+        bad = self.RULE.replace("    mh_license: MIT\n", "")
+        _kept, dropped = mirror.validate_opengrep(self.bundle(bad))
+        self.assertIn("no `mh_license`", dropped["mh.gitlab.python_flask_rule-FlaskDebug"])
+
+    def test_one_id_lands_once(self):
+        kept, dropped = mirror.validate_opengrep(self.bundle(self.RULE, self.RULE))
+        self.assertIn("is already in this corpus", dropped["mh.gitlab.python_flask_rule-FlaskDebug"])
+        self.assertEqual(mirror._count("opengrep", kept), 1)
+
+    def test_a_document_that_holds_no_rule_is_refused(self):
+        for text, why in (
+            ("# just a header\nrules:\n", "no rule"),
+            (self.RULE, "no top-level `rules:`"),
+        ):
+            kept, dropped = mirror.validate_opengrep(text)
+            self.assertIn(why, dropped["file"])
+            self.assertEqual(kept, "")
 
 
 class Pins(unittest.TestCase):
