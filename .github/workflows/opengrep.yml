@@ -1,0 +1,303 @@
+name: SAST (Opengrep)
+# The one SAST workflow every MicroHealth repository runs. A repository calls
+# it, pinned by commit, with a few lines (README "Use it in a repository"):
+#
+#   jobs:
+#     sast:
+#       permissions: {contents: read, actions: read, security-events: write, id-token: write}
+#       uses: MicroHealthLLC/threat-signatures/.github/workflows/opengrep.yml@main # the newest release
+#       with:
+#         aws_region: ${{ vars.AWS_REGION_EAST_1 }}
+#       secrets: inherit
+#
+# What a run does, and why:
+#   * The rules come from THIS repository at the commit the caller pinned —
+#     read from the job's OIDC token (`job_workflow_sha`), since a reusable
+#     workflow's `github` context describes the caller. Pinning the workflow
+#     pins the rules; nothing is fetched from a rule registry at scan time.
+#   * The bundle's sha256 must match dist/sast/microhealth/SHA256SUMS, and the Opengrep binary's
+#     must match engine.json, or the run stops before scanning.
+#   * The scan runs in a container built FROM the MicroHealth FIPS Python image
+#     (pinned tag@digest in fips-images.json, read and checked by
+#     scripts/fips-image.sh; scripts/fips_bump.py moves it), with `--network none`:
+#     Opengrep's binary can make HTTPS calls of its own, outside the system
+#     OpenSSL, and a scan with every rule local has no reason to.
+#   * The JSON report is stamped with the ruleset and engine
+#     (scripts/annotate_report.py) and kept as the run's `sast-reports`
+#     artifact. NOTHING IS UPLOADED TO S3: Tueri Core scans natively now and no
+#     longer ingests CI reports, so there is no bucket input and no upload step.
+#   * SARIF goes to GitHub code scanning (category `sast`) when the repository
+#     has it; its publication outcome is recorded separately from the scan's.
+
+on:
+  workflow_call:
+    inputs:
+      bundle:
+        description: "internal (every rule we may run on our own code) or product (permissive licenses only)"
+        type: string
+        default: internal
+      project:
+        description: "Tueri Core project the report belongs to (default: the repository name)"
+        type: string
+        default: ""
+      aws_region:
+        type: string
+        required: true
+      exclude:
+        description: "Extra paths to skip, one glob per line (a .sastignore file at the root is read too)"
+        type: string
+        default: ""
+      fail_on_findings:
+        description: "Fail the job when the scan reports a finding not suppressed inline"
+        type: boolean
+        default: false
+      timeout_minutes:
+        description: "How long the scan may take (a large repository on the internal bundle needs more than an hour)"
+        type: number
+        default: 120
+      ref:
+        description: "Branch, tag or commit to scan (default: the ref that triggered the run)"
+        type: string
+        default: ""
+      baseline_ref:
+        description: "Report only findings introduced since this ref (a pull request's base)"
+        type: string
+        default: ""
+      aws_role:
+        description: "OIDC role ARN that pulls the FIPS images from ECR (not a secret). Takes precedence over the AWS_ROLE secret; one of the two is needed"
+        type: string
+        default: ""
+    secrets:
+      AWS_ROLE:
+        description: "OIDC role: pulls the FIPS image from ECR"
+        required: false
+    outputs:
+      findings:
+        description: "Findings reported (inline suppressions excluded)"
+        value: ${{ jobs.sast.outputs.findings }}
+      rules_commit:
+        description: "The threat-signatures commit whose rules ran"
+        value: ${{ jobs.sast.outputs.rules_commit }}
+
+permissions:
+  contents: read
+
+jobs:
+  sast:
+    name: SAST (Opengrep)
+    runs-on: ubuntu-latest
+    timeout-minutes: ${{ inputs.timeout_minutes }}
+    permissions:
+      contents: read
+      # upload-sarif reads this workflow run (GET /actions/runs/{id}); without
+      # it a private repository's upload fails "Resource not accessible by
+      # integration" and the SARIF is never published.
+      actions: read
+      security-events: write
+      id-token: write # job_workflow_sha and the ECR pull
+    outputs:
+      findings: ${{ steps.annotate.outputs.findings }}
+      rules_commit: ${{ steps.self.outputs.sha }}
+    env:
+      AWS_REGION: ${{ inputs.aws_region }}
+      BUNDLE: ${{ inputs.bundle }}
+    steps:
+      - name: Which threat-signatures commit is running
+        id: self
+        run: |
+          if [ -z "${ACTIONS_ID_TOKEN_REQUEST_URL:-}" ]; then
+            echo "::error::The calling job must grant 'id-token: write' (see the README)."
+            exit 1
+          fi
+          token="$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=threat-signatures" | jq -r .value)"
+          payload="$(printf '%s' "$token" | cut -d. -f2 | tr '_-' '/+')"
+          while [ $(( ${#payload} % 4 )) -ne 0 ]; do payload="$payload="; done
+          claims="$(printf '%s' "$payload" | base64 -d)"
+          sha="$(printf '%s' "$claims" | jq -r '.job_workflow_sha // empty')"
+          ref="$(printf '%s' "$claims" | jq -r .job_workflow_ref)"
+          # Tueri Code's token has no job_workflow_sha; its job_workflow_ref ends in @<commit>.
+          [ -n "$sha" ] || sha="${ref##*@}"
+          repo="${ref%%/.github/workflows/*}"
+          case "$sha" in (*[!0-9a-f]*|"") echo "::error::No job_workflow_sha in the OIDC token"; exit 1;; esac
+          case "$BUNDLE" in (internal|product) ;; (*) echo "::error::bundle must be internal or product, not '$BUNDLE'"; exit 1;; esac
+          echo "repo=$repo" >> "$GITHUB_OUTPUT"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "Rules: $repo@$sha, bundle $BUNDLE" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # actions/checkout v7.0.1
+        with:
+          path: src
+          ref: ${{ inputs.ref }}
+          # A diff scan needs the baseline's history.
+          fetch-depth: ${{ inputs.baseline_ref != '' && '0' || '1' }}
+
+      - name: Checkout the rules (the commit this workflow runs at)
+        # Fetched by commit from GitHub, threat-signatures' public home, not with
+        # actions/checkout: on Tueri Code that resolves the repository on Code's
+        # own server, which runs this workflow from its mirror of GitHub but holds
+        # no threat-signatures repository ("Repository not found"), with Code's token.
+        env:
+          RULES_REPO: ${{ steps.self.outputs.repo }}
+          RULES_SHA: ${{ steps.self.outputs.sha }}
+        run: |
+          set -euo pipefail
+          rm -rf .rules
+          git init -q .rules
+          git -C .rules fetch -q --depth 1 --no-tags "https://github.com/${RULES_REPO}.git" "$RULES_SHA"
+          git -C .rules -c advice.detachedHead=false checkout -q FETCH_HEAD
+          test "$(git -C .rules rev-parse HEAD)" = "$RULES_SHA"
+
+      - name: Verify the bundle and fetch the engine
+        id: engine
+        run: |
+          # A here-string, not a pipe into grep -q: grep exits at the first
+          # match and sha256sum dies of SIGPIPE on its next line, which fails
+          # the step wherever run steps get pipefail (Tueri Code's default).
+          grep -qx "${BUNDLE}.yaml: OK" <<<"$(cd .rules/dist/sast/microhealth && sha256sum -c --ignore-missing SHA256SUMS)" \
+            || { echo "::error::dist/sast/microhealth/${BUNDLE}.yaml does not match its SHA256SUMS"; exit 1; }
+          case "$(uname -m)" in (x86_64) arch=x86_64;; (aarch64|arm64) arch=aarch64;; (*) echo "::error::unsupported runner $(uname -m)"; exit 1;; esac
+          version="$(jq -r .version .rules/engine.json)"
+          file="$(jq -r ".assets.${arch}.file" .rules/engine.json)"
+          want="$(jq -r ".assets.${arch}.sha256" .rules/engine.json)"
+          mkdir -p "$RUNNER_TEMP/image"
+          curl -fsSL --retry 5 -o "$RUNNER_TEMP/image/opengrep" \
+            "https://github.com/opengrep/opengrep/releases/download/v${version}/${file}"
+          echo "${want}  $RUNNER_TEMP/image/opengrep" | sha256sum -c -
+          chmod 0755 "$RUNNER_TEMP/image/opengrep"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # aws-actions/configure-aws-credentials v6.3.0
+        with:
+          role-to-assume: ${{ inputs.aws_role || secrets.AWS_ROLE }}
+          role-session-name: GitHubActionsSast
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Log in to the FIPS base registry (ECR)
+        uses: aws-actions/amazon-ecr-login@03f1aad4c6c7ffd436567f42f9384779290529bd # aws-actions/amazon-ecr-login v2
+        with:
+          registries: "295669632222"
+
+      - name: Build the scanner image (FIPS)
+        run: |
+          base="$(.rules/scripts/fips-image.sh python)"
+          docker build --build-arg BASE="$base" --build-arg APK_REFRESH=${{ github.run_id }} \
+            -t sast-scan:fips -f - "$RUNNER_TEMP/image" <<'DOCKERFILE'
+          ARG BASE
+          FROM ${BASE}
+          # Per-run package refresh: a new value re-runs the layer below.
+          ARG APK_REFRESH
+          # git: Opengrep takes its targets from `git ls-files`, which keeps
+          # .gitignore'd files out of the scan; the checkout belongs to the
+          # runner user, so git trusts the mounted tree. py3-yaml (Alpine's, on the
+          # image's Python and so the system OpenSSL with only the FIPS
+          # provider) stamps the report. Root: the
+          # scan writes into mounted runner directories; nothing here ships.
+          USER root
+          RUN apk upgrade --no-cache && apk add --no-cache git py3-yaml \
+              && git config --system --add safe.directory '*'
+          # The Opengrep musl build, verified against engine.json before this
+          # build. It is statically linked except for musl libc and loads no
+          # OpenSSL; it runs with --network none below.
+          COPY opengrep /usr/local/bin/opengrep
+          RUN opengrep --version
+          DOCKERFILE
+
+      - name: Run Opengrep
+        id: scan
+        env:
+          EXCLUDE: ${{ inputs.exclude }}
+          BASELINE: ${{ inputs.baseline_ref }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          args=()
+          if [ -n "$BASELINE" ]; then
+            git -C src fetch -q origin "$BASELINE" 2>/dev/null || true
+            args+=("--baseline-commit=$(git -C src rev-parse "origin/$BASELINE" 2>/dev/null || git -C src rev-parse "$BASELINE")")
+          fi
+          while IFS= read -r line; do
+            line="${line%%#*}"; line="$(printf '%s' "$line" | xargs)"
+            [ -n "$line" ] && args+=("--exclude=$line")
+          done < <(printf '%s\n' "$EXCLUDE"; [ -f src/.sastignore ] && cat src/.sastignore)
+          docker run --rm --network none \
+            -v "$PWD/src:/src" -v "$PWD/.rules/dist/sast/microhealth:/rules:ro" -v "$RUNNER_TEMP/out:/out" \
+            -w /src -e HOME=/tmp sast-scan:fips \
+            opengrep scan --config "/rules/${BUNDLE}.yaml" --no-rewrite-rule-ids \
+              --json-output=/out/sast.json --sarif-output=/out/sast.sarif --quiet \
+              "${args[@]}" . >/dev/null
+          # Only the reports carry results: the text output (matched source
+          # lines) is discarded rather than printed into the Actions log.
+
+      - name: Stamp the report with its ruleset
+        id: annotate
+        run: |
+          out="$(docker run --rm --network none \
+            -v "$PWD/.rules:/r:ro" -v "$RUNNER_TEMP/out:/out" sast-scan:fips \
+            python3 /r/scripts/annotate_report.py /out/sast.json "/r/dist/sast/microhealth/${BUNDLE}.yaml" \
+              "$BUNDLE" "${{ steps.self.outputs.sha }}" "${{ steps.engine.outputs.version }}")"
+          echo "$out" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "findings=${out%% *}" >> "$GITHUB_OUTPUT"
+
+      # GitHub opens an alert for a result Opengrep marks as suppressed in
+      # source, so a reviewed `noopengrep` failed the pull request that added
+      # it. Code scanning gets the copy without them; sast.sarif (the artifact)
+      # and sast.json keep every result (scripts/sarif_for_code_scanning.py).
+      - name: Leave inline suppressions out of the code scanning upload
+        id: sarif_for_github
+        if: always() && steps.scan.outcome != 'skipped'
+        run: |
+          [ -s "$RUNNER_TEMP/out/sast.sarif" ] || { echo "::error::sast.sarif was not created"; exit 1; }
+          read -r kept dropped < <(docker run --rm --network none \
+            -v "$PWD/.rules:/r:ro" -v "$RUNNER_TEMP/out:/out" sast-scan:fips \
+            python3 /r/scripts/sarif_for_code_scanning.py /out/sast.sarif /out/sast.github.sarif)
+          echo "Code scanning upload: ${kept} result(s); ${dropped} suppressed in source left out (kept in sast.sarif)" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload SARIF to GitHub code scanning
+        id: sarif_publication
+        # GitHub code scanning exists only on github.com. On Tueri Code the
+        # upload answers "Not found" and codeql-action's post step then fails
+        # the job despite continue-on-error; Tueri Core scans Code natively.
+        if: always() && steps.sarif_for_github.outcome == 'success' && github.server_url == 'https://github.com'
+        continue-on-error: true
+        uses: github/codeql-action/upload-sarif@2892aa5e19bbd11bc0cff5427e3b750a04d9e3c2 # github/codeql-action/upload-sarif v4
+        with:
+          sarif_file: ${{ runner.temp }}/out/sast.github.sarif
+          category: sast
+          checkout_path: ${{ github.workspace }}/src
+
+      - name: Record scan and SARIF publication status
+        id: publication_status
+        if: always()
+        env:
+          # A skipped step's outcome is "skipped" on GitHub but empty on Tueri
+          # Code, where the upload is always skipped (github.com only).
+          SCAN_OUTCOME: ${{ steps.scan.outcome || 'skipped' }}
+          SARIF_UPLOAD_OUTCOME: ${{ steps.sarif_publication.outcome || 'skipped' }}
+        run: |
+          docker run --rm --network none \
+            -v "$PWD/.rules:/r:ro" -v "$RUNNER_TEMP:$RUNNER_TEMP" -w "$RUNNER_TEMP/out" \
+            -e SCAN_OUTCOME -e SARIF_UPLOAD_OUTCOME \
+            -e GITHUB_REPOSITORY -e GITHUB_SHA -e GITHUB_REF -e GITHUB_RUN_ID \
+            -e GITHUB_RUN_ATTEMPT -e GITHUB_SERVER_URL \
+            -e GITHUB_OUTPUT -e GITHUB_STEP_SUMMARY \
+            sast-scan:fips python3 /r/scripts/publication_status.py
+
+      - name: Upload report artifacts
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # actions/upload-artifact v7.0.1
+        with:
+          name: sast-reports
+          path: |
+            ${{ runner.temp }}/out/sast.json
+            ${{ runner.temp }}/out/sast.sarif
+            ${{ runner.temp }}/out/publication-status.json
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Fail on findings
+        if: inputs.fail_on_findings && steps.annotate.outputs.findings != '0'
+        run: |
+          echo "::error::${{ steps.annotate.outputs.findings }} SAST findings (inputs.fail_on_findings is on)"
+          exit 1

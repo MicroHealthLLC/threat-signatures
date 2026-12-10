@@ -1,8 +1,12 @@
 # Working rules
 
-1. **Licences first.** A source or a rule enters `dist/` only under a licence in
-   `licenses.json`. Adding a licence or a source is a reviewed change with the
-   reasoning in `sources.json` `note`. Never relax a check to let a rule in.
+1. **Licences first.** A source or a rule enters a bundle of `dist/` only
+   under a licence `licenses.json` allows **in that bundle**
+   (`scripts/licenses.py` is the one answer; `product` is what a product may
+   ship, `internal` is what MicroHealth may run on its own code). Adding a
+   licence, widening a licence's bundles, or adding a source is a reviewed
+   change with the reasoning in `sources.json` `note`. Never relax a check to
+   let a rule in.
 2. **Nothing about a deployment.** A contribution is the signature, its family,
    why, its public https references, and how it was confirmed. `scripts/checks.py`
    `PROVENANCE_KEYS` is the whole list; never widen it to a host, path, address,
@@ -48,3 +52,49 @@ Every mirrored rule is checked as it lands and again, from `dist/` itself, by
 real files: when a check starts dropping content upstream genuinely ships, the
 check is wrong, not upstream. Fix the check, never the corpus — and never let
 a mirror land empty, because nothing measured is not a pass.
+
+
+## 9. The SAST corpus is built here, and the scan workflow lives here
+
+Since December 2026 this repository also produces MicroHealth's static-analysis
+rules and runs the security scan every MicroHealth repository calls
+(`MicroHealthLLC/threat-signatures/.github/workflows/security-scan.yml@main`).
+It came from MicroHealthLLC/sast-rules, which is archived. A change merged to
+`main` is a release every caller runs on its next scan.
+
+- **Never edit `upstream/`.** It is the verbatim source of every bundle;
+  `scripts/sync_upstream.py sast <source>` is the only thing that writes it.
+  A false positive is fixed by narrowing, in this order: a `refine:` in
+  `overrides.yaml` with a fixture in `tests/refine/`; an `allow:` for a known
+  text shape; a changed copy in `rules/microhealth/<language>/` with
+  `mh_replaces`, its own `# ruleid:` / `# ok:` fixture (listed in
+  `.sastignore`) and the old id disabled with a reason naming the copy; and
+  only then `disable` with a reason. Every narrowing says which repository
+  tripped it, how many hits, the shape it now skips and what it STILL reports.
+  Never narrow a rule until its real finding stops being reported to make a
+  consumer's scan green.
+- **A rule's id never moves.** `mh.<source>.<upstream id>`, and a rule that
+  leaves its source stays in `rules.lock.json` as `retired`. Tueri Core
+  resolves findings on that distinction; losing it resolves findings that were
+  never fixed.
+- **`internal` is not for a product.** `product.yaml` is permissive only; the
+  copyleft and Commons Clause rules live in `internal.yaml`, which MicroHealth
+  runs on its own code and never sells. Tueri Core's code scanner ships
+  `product.yaml`. The bundle a rule may enter is decided once, in
+  `licenses.json`, and checked twice: by the build, and from `dist/` itself by
+  `scripts/validate_dist.py`.
+- **Keep `security-scan.yml`'s interface.** Its inputs, secrets and the
+  `sast` / `trivy` / `zap` / `report` jobs are a contract with every repository
+  that calls it; renaming an input breaks them silently and nothing here fails.
+  Add inputs, never rename or remove one, and keep every scanner on by default.
+- **No new outbound destination.** GitHub, GitLab (the vendored rules), the
+  pinned downloads the workflows already make, and MicroHealth's AWS account
+  for ECR. Never a notification, webhook or messaging call, in a workflow, a
+  script or a rule. Rules never execute anything and never reach the network:
+  the engine runs with `--network none`.
+- **No release ships a stale FIPS image.** `fips-base-images.yml` alone moves
+  the pins in `fips-images.json`; `ci.yml` and `release.yml` refuse a stale or
+  unresolvable one (`scripts/fips_bump.py --check`). Never hand-type a digest.
+- **Secrets never reach a fork.** Every job that uses one is limited to
+  `MicroHealthLLC/threat-signatures`. A pull request from a fork runs without
+  them, and must keep doing so.

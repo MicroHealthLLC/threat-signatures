@@ -1,0 +1,19 @@
+# Repositories that run this one. They call it `@main` and take every change
+# on their next run. On a release (at most one a day), .github/workflows/
+# release.yml moves the pins of any of them that pins a commit instead with
+# ONE commit on the branch named here (scripts/bump_consumers.sh); one on
+# `@main` has no pin and is skipped.
+consumers:
+  - {repo: MicroHealthLLC/TueriCore, branch: integration}
+  - {repo: MicroHealthLLC/TueriCXO, branch: integration}
+  - {repo: MicroHealthLLC/e-aar, branch: Integration}
+  - {repo: MicroHealthLLC/fips-container, branch: integration}
+  - {repo: MicroHealthLLC/fluenta, branch: integration}
+  - {repo: MicroHealthLLC/gnosis, branch: integration}
+  - {repo: MicroHealthLLC/simplr-ehr, branch: Integration}
+  - {repo: MicroHealthLLC/TueriDev, branch: Integration}
+  - {repo: MicroHealthLLC/TueriTerm, branch: integration}
+  - {repo: MicroHealthLLC/mh-vllm, branch: integration}
+  - {repo: MicroHealthLLC/SimplrSSH, branch: integration}
+  - {repo: MicroHealthLLC/SimplrRadio, branch: integration}
+  - {repo: MicroHealthLLC/kb-saas, branch: integration}

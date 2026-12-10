@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build dist/ from the pinned sources and the contributions.
+"""Build dist/ from the pinned sources, the mirrors and the contributions.
 
     python3 scripts/build.py            write dist/ and rules.lock.json
     python3 scripts/build.py --check    fail when they differ from what the sources build
@@ -14,8 +14,13 @@ a rule that needs a rule which was dropped is dropped too, and global rules,
 `include`, rules that need a scanner's external variables, hunting rules and
 rules every string of which is a word ordinary files contain (purpose.py) are
 dropped.
-Every dropped rule is in rules.lock.json with its reason. Standard library
-only."""
+Every dropped rule is in rules.lock.json with its reason.
+
+The mirrored corpora (mirror.py) and the SAST bundles (sast.py) are built in
+the same run and land in their own areas of dist/, so one command builds
+everything this repository ships and one lock file says what happened to every
+rule. Standard library only, except that sast.py needs PyYAML: a SAST rule is
+a YAML document."""
 
 from __future__ import annotations
 
@@ -32,8 +37,10 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import checks  # noqa: E402
+import licenses as licences  # noqa: E402
 import mirror  # noqa: E402
 import purpose  # noqa: E402
+import sast  # noqa: E402
 import yara_split  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
@@ -115,12 +122,13 @@ def build(files_of=fetch, *, have=None, old=None) -> dict:
     doc = load("sources.json")
     sources = doc["sources"]
     mirrors = doc.get("mirrors") or {}
-    allowed = load("licenses.json")["allowed"]
+    # Only what a product may ship may enter the merged bundle (licenses.json).
+    allowed = licences.allowed("product")
     kept: list[dict] = []
     names: set[str] = set()
     bodies: set[str] = set()
     hashes: dict[str, str] = {}
-    lock: dict = {"sources": {}, "contributions": {}, "mirrors": {}}
+    lock: dict = {"sources": {}, "contributions": {}, "mirrors": {}, "sast": {}}
     licence_texts: dict[str, str] = {}
     excluded = load("exclusions.json")["rules"]
 
@@ -212,9 +220,9 @@ def build(files_of=fetch, *, have=None, old=None) -> dict:
     # Contributions: checked again, MIT.
     contrib: dict[str, list[str]] = {"hids": [], "nids": [], "sast": []}
     # One Opengrep file per SAST contribution: a rules file is one YAML
-    # document, and Opengrep and MicroHealthLLC/sast-rules (source `tueri`)
-    # read a directory of them.
-    sast_files: dict[str, str] = {}
+    # document, and both Opengrep and this repository's own SAST build
+    # (sast.py, source `tueri`) read a directory of them.
+    contributed_sast: dict[str, str] = {}
     croot = os.path.join(ROOT, "contributions")
     for kind in checks.KINDS:
         d = os.path.join(croot, kind)
@@ -242,7 +250,7 @@ def build(files_of=fetch, *, have=None, old=None) -> dict:
                 contrib[kind].append(content.strip() + "\n")
                 if kind == "sast":
                     stem = os.path.splitext(f)[0]
-                    sast_files[f"product/sast/{stem}.yaml"] = "# License: MIT (Tueri Threat Signatures contribution " + rel + ")\n" + content.strip() + "\n"
+                    contributed_sast[f"product/sast/{stem}.yaml"] = "# License: MIT (Tueri Threat Signatures contribution " + rel + ")\n" + content.strip() + "\n"
             lock["contributions"][rel] = {"kept": True}
 
     imports = sorted({i for k in kept for i in k["imports"]})
@@ -259,14 +267,21 @@ def build(files_of=fetch, *, have=None, old=None) -> dict:
         have=have_dist() if have is None else have,
         old=(old_lock() if old is None else old).get("mirrors") or {},
     )
+    # The SAST corpus (sast.py): the vendored upstreams, MicroHealth's own
+    # rules and the SAST signatures just built from contributions/sast/.
+    sast_files, lock["sast"] = sast.build_sast(
+        local={"tueri": {os.path.basename(k): v for k, v in contributed_sast.items()}},
+        old=(old_lock() if old is None else old).get("sast") or {},
+    )
     out = {
         **mirror_files,
+        **sast_files,
         "product/yara.yar": yar,
         "product/sha256.txt": sha,
         "product/hids.xml": "<!-- Tueri Threat Signatures HIDS rules (MIT) -->\n<group name=\"tueri-threat-signatures\">\n" + "".join(contrib["hids"]) + "</group>\n",
         "product/nids.rules": "# Tueri Threat Signatures NIDS rules (MIT)\n" + "".join(contrib["nids"]),
-        "product/sast/README.md": "# Tueri Threat Signatures SAST rules\n\nOne Opengrep rules file per contribution, MIT. Run them with\n`opengrep scan --config dist/product/sast/`. MicroHealthLLC/sast-rules takes\nthem in as its upstream source `tueri` (ids `mh.tueri.<id>`).\n",
-        **sast_files,
+        "product/sast/README.md": "# Tueri Threat Signatures SAST rules\n\nOne Opengrep rules file per contribution, MIT. Run them with\n`opengrep scan --config dist/product/sast/`. This repository's own SAST build\ntakes them in as the source `tueri` (ids `mh.tueri.<id>`), so they reach\ndist/sast/microhealth/ in the same run.\n",
+        **contributed_sast,
         "NOTICE.md": notice(sources, allowed, mirrors),
         **{f"licenses/{sid}.txt": t for sid, t in licence_texts.items()},
     }
@@ -277,6 +292,7 @@ def build(files_of=fetch, *, have=None, old=None) -> dict:
         "nids": len(contrib["nids"]),
         "sast": len(contrib["sast"]),
         "mirrored": {mid: r["rules"] for mid, r in sorted(lock["mirrors"].items())},
+        "sast_bundles": lock["sast"]["bundles"],
     }
     out["SHA256SUMS"] = "".join(f"{hashlib.sha256(v.encode()).hexdigest()}  {k}\n" for k, v in sorted(out.items()))
     return {"dist": out, "lock": lock}
@@ -372,6 +388,7 @@ def main(argv: list[str]) -> int:
     c = result["lock"]["counts"]
     mirrored = ", ".join(f"{n} {mid}" for mid, n in c["mirrored"].items())
     print(f"{c['yara_rules']} YARA rules, {c['sha256']} SHA-256s, {c['hids']} HIDS, {c['nids']} NIDS, {c['sast']} SAST")
+    print("SAST bundles: " + ", ".join(f"{b} {n}" for b, n in c["sast_bundles"].items()))
     print(f"mirrored: {mirrored}" if mirrored else "mirrored: nothing")
     return 0
 

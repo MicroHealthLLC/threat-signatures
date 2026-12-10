@@ -1,0 +1,328 @@
+name: Trivy and SBOM
+# Dependency vulnerabilities, secrets and misconfiguration (Trivy), and a
+# CycloneDX SBOM, of a repository and optionally of container images. Called
+# by security-scan.yml; it can be called on its own the same way.
+#
+#   * Trivy is MicroHealth's FIPS build: from source, on the FIPS Go image with
+#     the Go Cryptographic Module (GOFIPS140, CMVP #5247), once per version by
+#     engines.yml, and checked here against the sha256 engine.json records.
+#     An upstream release binary would carry Go's non-validated crypto. It
+#     runs on MicroHealth's FIPS Python image.
+#   * Its vulnerability database is downloaded on every run (that is what
+#     makes the scan current); nothing else is.
+#   * Reports are kept as run artifacts and SARIF. NOTHING IS UPLOADED TO S3:
+#     Tueri Core scans natively now and no longer ingests CI reports.
+#   * Images are read by Trivy straight from the registry (--image-src
+#     remote): one copy of the layers on disk, not a pulled image plus a
+#     saved tarball, which a large image (CUDA, for one) does not fit. The
+#     registry token reaches Trivy only through its environment, from a
+#     mode-0600 env file, never a command line or a log.
+
+on:
+  workflow_call:
+    inputs:
+      project:
+        description: "Tueri Core project (default: the repository name)"
+        type: string
+        default: ""
+      aws_region:
+        type: string
+        required: true
+      ref:
+        description: "Branch, tag or commit to scan (default: the triggering ref)"
+        type: string
+        default: ""
+      sbom:
+        description: "Also produce the CycloneDX SBOM"
+        type: boolean
+        default: true
+      repository_scan:
+        description: "Scan the repository's files (vulnerabilities, secrets, misconfiguration)"
+        type: boolean
+        default: true
+      images:
+        description: "Container images to scan too, one reference per line (e.g. <account>.dkr.ecr.<region>.amazonaws.com/app:dev-latest)"
+        type: string
+        default: ""
+      image_registries:
+        description: "ECR registry account ids the images live in, comma-separated (logged in with AWS_ROLE)"
+        type: string
+        default: ""
+      runs_on:
+        description: "Runner label for the Trivy jobs (a larger runner for very large images)"
+        type: string
+        default: ubuntu-latest
+      aws_role:
+        description: "OIDC role ARN that pulls the FIPS images from ECR (not a secret). Takes precedence over the AWS_ROLE secret; one of the two is needed"
+        type: string
+        default: ""
+    secrets:
+      AWS_ROLE:
+        required: false
+    outputs:
+      targets:
+        description: "Every target planned (JSON list of {kind, ref}); the combined report marks one that left no report as failed"
+        value: ${{ jobs.plan.outputs.matrix }}
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    name: Plan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - id: p
+        env:
+          IMAGES: ${{ inputs.images }}
+          REPO: ${{ inputs.repository_scan }}
+        run: |
+          {
+            [ "$REPO" = true ] && echo '{"kind":"repo","ref":""}'
+            printf '%s\n' "$IMAGES" | sed 's/#.*//; s/^[[:space:]]*//; s/[[:space:]]*$//' | grep -v '^$' \
+              | jq -Rc '{kind:"image", ref:.}'
+          } | jq -sc . > matrix.json || true
+          echo "matrix=$(cat matrix.json)" >> "$GITHUB_OUTPUT"
+          echo "Trivy targets: $(cat matrix.json)" >> "$GITHUB_STEP_SUMMARY"
+
+  scan:
+    name: Trivy ${{ matrix.target.kind == 'repo' && 'repository' || matrix.target.ref }}
+    needs: plan
+    runs-on: ${{ inputs.runs_on }}
+    timeout-minutes: 60
+    if: needs.plan.outputs.matrix != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        target: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    permissions:
+      contents: read
+      actions: read
+      security-events: write
+      id-token: write
+    env:
+      AWS_REGION: ${{ inputs.aws_region }}
+      KIND: ${{ matrix.target.kind }}
+      IMAGE_REF: ${{ matrix.target.ref }}
+    steps:
+      - name: Which threat-signatures commit is running
+        id: self
+        run: |
+          if [ -z "${ACTIONS_ID_TOKEN_REQUEST_URL:-}" ]; then
+            echo "::error::The calling job must grant 'id-token: write' (see the README)."
+            exit 1
+          fi
+          token="$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=threat-signatures" | jq -r .value)"
+          payload="$(printf '%s' "$token" | cut -d. -f2 | tr '_-' '/+')"
+          while [ $(( ${#payload} % 4 )) -ne 0 ]; do payload="$payload="; done
+          claims="$(printf '%s' "$payload" | base64 -d)"
+          sha="$(printf '%s' "$claims" | jq -r '.job_workflow_sha // empty')"
+          ref="$(printf '%s' "$claims" | jq -r .job_workflow_ref)"
+          # Tueri Code's token has no job_workflow_sha; its job_workflow_ref ends in @<commit>.
+          [ -n "$sha" ] || sha="${ref##*@}"
+          case "$sha" in (*[!0-9a-f]*|"") echo "::error::No job_workflow_sha in the OIDC token"; exit 1;; esac
+          echo "repo=${ref%%/.github/workflows/*}" >> "$GITHUB_OUTPUT"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # actions/checkout v7.0.1
+        with:
+          path: src
+          ref: ${{ inputs.ref }}
+
+      - name: Checkout threat-signatures (the commit this workflow runs at)
+        # Fetched by commit from GitHub, threat-signatures' public home, not with
+        # actions/checkout: on Tueri Code that resolves the repository on Code's
+        # own server, which runs this workflow from its mirror of GitHub but holds
+        # no threat-signatures repository ("Repository not found"), with Code's token.
+        env:
+          RULES_REPO: ${{ steps.self.outputs.repo }}
+          RULES_SHA: ${{ steps.self.outputs.sha }}
+        run: |
+          set -euo pipefail
+          rm -rf .rules
+          git init -q .rules
+          git -C .rules fetch -q --depth 1 --no-tags "https://github.com/${RULES_REPO}.git" "$RULES_SHA"
+          git -C .rules -c advice.detachedHead=false checkout -q FETCH_HEAD
+          test "$(git -C .rules rev-parse HEAD)" = "$RULES_SHA"
+
+      - name: Name the reports
+        id: dest
+        run: |
+          name=""
+          if [ "$KIND" = image ]; then
+            # The image's repository name keys its artifact and SARIF category.
+            name="$(printf '%s' "${IMAGE_REF##*/}" | sed 's/[:@].*//' | tr -c 'A-Za-z0-9._-' '-')"
+          fi
+          echo "artifact=trivy-${name:-repository}" >> "$GITHUB_OUTPUT"
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # aws-actions/configure-aws-credentials v6.3.0
+        with:
+          role-to-assume: ${{ inputs.aws_role || secrets.AWS_ROLE }}
+          role-session-name: GitHubActionsTrivy
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Log in to the FIPS base registry (ECR)
+        uses: aws-actions/amazon-ecr-login@03f1aad4c6c7ffd436567f42f9384779290529bd # aws-actions/amazon-ecr-login v2
+        with:
+          registries: ${{ inputs.image_registries != '' && format('295669632222,{0}', inputs.image_registries) || '295669632222' }}
+
+      # Trivy unpacks every layer of an image to scan it. A CUDA image does not
+      # fit in the root disk a hosted runner leaves free (~14 GB), and the scan
+      # failed with "no space left on device" on one run and passed on a rerun
+      # depending on the VM. So, before anything is downloaded: on a
+      # GitHub-hosted runner, an image scan deletes the preinstalled toolchains
+      # this job never uses, and every scan puts its scratch space and cache on
+      # whichever disk has the most room (a hosted runner's /mnt is ~70 GB). A
+      # self-hosted runner is never cleaned: those directories are not ours.
+      - name: Disk for the scan
+        id: disk
+        env:
+          HOSTED: ${{ runner.environment == 'github-hosted' }}
+        run: |
+          df -h / /mnt "$RUNNER_TEMP" 2>/dev/null || true
+          if [ "$HOSTED" = true ] && [ "$KIND" = image ]; then
+            sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup \
+              /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/share/swift /usr/local/share/powershell
+            docker system prune -af >/dev/null 2>&1 || true
+          fi
+          avail() { k="$(df -Pk "$1" 2>/dev/null | awk 'NR==2 {print $4}')"; echo "${k:-0}"; }
+          scratch="$RUNNER_TEMP/trivy-work"
+          if [ "$HOSTED" = true ] && [ -d /mnt ] && [ "$(avail /mnt)" -gt "$(avail "$RUNNER_TEMP")" ]; then
+            sudo mkdir -p /mnt/trivy-work && sudo chown "$(id -u):$(id -g)" /mnt/trivy-work && scratch=/mnt/trivy-work
+          fi
+          mkdir -p "$scratch/tmp" "$scratch/cache"
+          echo "scratch=$scratch" >> "$GITHUB_OUTPUT"
+          echo "Trivy scratch: $scratch ($(( $(avail "$scratch") / 1048576 )) GB free)" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Trivy (the FIPS build engine.json pins)
+        run: |
+          [ "$(uname -m)" = x86_64 ] || { echo "::error::The FIPS Trivy build is linux/amd64 only"; exit 1; }
+          url="$(jq -r .trivy.url .rules/engine.json)"; sum="$(jq -r .trivy.sha256 .rules/engine.json)"
+          case "$sum" in (*[!0-9a-f]*|"") echo "::error::engine.json records no Trivy build"; exit 1;; esac
+          mkdir -p "$RUNNER_TEMP/trivy-bin"
+          # Every matrix job fetches this asset at once; GitHub answers a burst with
+          # 429. --retry backs off (honouring Retry-After) instead of failing the scan.
+          curl -fsSL --retry 5 -o "$RUNNER_TEMP/trivy-bin/trivy" "$url"
+          echo "${sum}  $RUNNER_TEMP/trivy-bin/trivy" | sha256sum -c -
+          chmod 0755 "$RUNNER_TEMP/trivy-bin/trivy"
+          base="$(.rules/scripts/fips-image.sh python)"
+          docker build --build-arg BASE="$base" --build-arg APK_REFRESH=${{ github.run_id }} -t sast-trivy:fips -f - "$RUNNER_TEMP/trivy-bin" <<'DOCKERFILE'
+          ARG BASE
+          FROM ${BASE}
+          # Per-run package refresh: a new value re-runs the layer below.
+          ARG APK_REFRESH
+          # git: Trivy reads the checkout; aws-cli fetches the ECR token. Root:
+          # the scan writes into mounted runner directories; nothing ships.
+          USER root
+          RUN apk upgrade --no-cache && apk add --no-cache git aws-cli \
+              && git config --system --add safe.directory '*'
+          # Built from source on fips-go with GOFIPS140 by engines.yml, and
+          # checked against engine.json's sha256 before this build.
+          COPY trivy /usr/local/bin/trivy
+          RUN trivy --version
+          DOCKERFILE
+
+      - name: Registry credential for the image (environment only)
+        if: matrix.target.kind == 'image'
+        run: |
+          mkdir -p "$RUNNER_TEMP/img" && : > "$RUNNER_TEMP/img/env" && chmod 600 "$RUNNER_TEMP/img/env"
+          # Tueri Code's container engine gives a container on its default
+          # bridge network no route out of the job Pod (DNS times out); the
+          # host network is the Pod's own. GitHub runners keep their default.
+          net=(); [ "${GITHUB_SERVER_URL:-}" = https://github.com ] || net=(--network host)
+          host="${IMAGE_REF%%/*}"
+          case "$host" in
+            *.dkr.ecr.*.amazonaws.com)
+              region="$(printf '%s' "$host" | sed -E 's/.*\.dkr\.ecr\.([a-z0-9-]+)\.amazonaws\.com/\1/')"
+              pw="$(docker run --rm "${net[@]}" -e AWS_ACCESS_KEY_ID -e AWS_SECRET_ACCESS_KEY -e AWS_SESSION_TOKEN \
+                     --entrypoint aws sast-trivy:fips ecr get-login-password --region "$region")"
+              echo "::add-mask::$pw"
+              printf 'TRIVY_USERNAME=AWS\nTRIVY_PASSWORD=%s\n' "$pw" > "$RUNNER_TEMP/img/env" ;;
+            *) echo "Not an ECR image: scanned anonymously." ;;
+          esac
+
+      - name: Run Trivy
+        id: scan
+        env:
+          SBOM: ${{ inputs.sbom }}
+          SCRATCH: ${{ steps.disk.outputs.scratch }}
+        run: |
+          out="$RUNNER_TEMP/out"; mkdir -p "$out"
+          # Tueri Code's container engine gives a container on its default
+          # bridge network no route out of the job Pod (DNS times out); the
+          # host network is the Pod's own. GitHub runners keep their default.
+          net=(); [ "${GITHUB_SERVER_URL:-}" = https://github.com ] || net=(--network host)
+          envf=(); [ -s "$RUNNER_TEMP/img/env" ] && envf=(--env-file "$RUNNER_TEMP/img/env")
+          run() { docker run --rm "${net[@]}" -e HOME=/tmp -e TMPDIR=/scratch "${envf[@]}" -v "$PWD/src:/src" \
+                    -v "$SCRATCH/tmp:/scratch" \
+                    -v "$out:/out" -v "$SCRATCH/cache:/cache" -w /src sast-trivy:fips trivy "$@"; }
+          # The vulnerability databases, fetched once before any scan. Trivy's
+          # default mirror.gcr.io is shared by every runner on GitHub and
+          # answers TOOMANYREQUESTS / UNAUTHORIZED when its quota is spent. Each
+          # database is tried from every official copy in turn (Trivy's own
+          # --db-repository fallback skips an error it does not class as
+          # temporary), and the round is retried with a backoff. The scans
+          # then only read the cache.
+          fetch() { # fetch <flag> <repository flag> <tag> — mirror.gcr.io, ghcr.io, public.ecr.aws
+            local name="$3"
+            for repo in "mirror.gcr.io/aquasec/${name}" "ghcr.io/aquasecurity/${name}" "public.ecr.aws/aquasecurity/${name}"; do
+              run image --cache-dir /cache --skip-version-check --no-progress "$2" "$repo" "$1" && return 0
+              echo "::warning::Trivy could not download ${repo}"
+            done
+            return 1
+          }
+          for try in 1 2 3 4; do
+            fetch --download-db-only --db-repository trivy-db:2 \
+              && fetch --download-java-db-only --java-db-repository trivy-java-db:1 \
+              && break
+            [ "$try" = 4 ] && { echo "::error::Trivy could not download its vulnerability databases from any mirror"; exit 1; }
+            echo "::warning::Trivy database download failed (round ${try}); retrying in $((try * 30))s"
+            sleep $((try * 30))
+          done
+          common=(--cache-dir /cache --skip-version-check --no-progress --timeout 40m
+                  --skip-db-update --skip-java-db-update)
+          if [ "$KIND" = repo ]; then
+            # .trivyignore.yaml can scope an ignore to paths; .trivyignore only to ids.
+            ignore=()
+            if [ -f src/.trivyignore.yaml ]; then ignore=(--ignorefile .trivyignore.yaml)
+            elif [ -f src/.trivyignore ]; then ignore=(--ignorefile .trivyignore); fi
+            run fs "${common[@]}" "${ignore[@]}" --format json --output /out/trivy-fs.json \
+              --scanners vuln,secret,misconfig --severity UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL .
+            run convert --format sarif --output /out/trivy.sarif /out/trivy-fs.json
+            [ "$SBOM" = true ] && run fs "${common[@]}" --format cyclonedx --output /out/sbom.cdx.json .
+          else
+            run image "${common[@]}" --image-src remote --format json --output /out/trivy-image.json \
+              --scanners vuln,secret --severity UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL "$IMAGE_REF"
+            run convert --format sarif --output /out/trivy.sarif /out/trivy-image.json
+            [ "$SBOM" = true ] && run image "${common[@]}" --image-src remote --format cyclonedx --output /out/sbom.cdx.json "$IMAGE_REF"
+          fi
+          rm -f "$RUNNER_TEMP/img/env"
+          ls -la "$out"
+
+      - name: Upload SARIF to GitHub code scanning
+        # GitHub code scanning exists only on github.com. On Tueri Code the
+        # upload answers "Not found" and codeql-action's post step then fails
+        # the job despite continue-on-error; Tueri Core scans Code natively.
+        if: always() && steps.scan.outcome == 'success' && github.server_url == 'https://github.com'
+        continue-on-error: true
+        uses: github/codeql-action/upload-sarif@2892aa5e19bbd11bc0cff5427e3b750a04d9e3c2 # github/codeql-action/upload-sarif v4
+        with:
+          sarif_file: ${{ runner.temp }}/out/trivy.sarif
+          category: ${{ steps.dest.outputs.artifact }}
+          checkout_path: ${{ github.workspace }}/src
+
+      - name: Upload report artifacts
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # actions/upload-artifact v7.0.1
+        with:
+          name: ${{ steps.dest.outputs.artifact }}
+          path: ${{ runner.temp }}/out/
+          if-no-files-found: warn
+          retention-days: 30

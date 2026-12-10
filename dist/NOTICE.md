@@ -45,4 +45,3 @@ LICENSE says which sids are which — and OSSEC is GPLv2 throughout.
 | `dist/nids/etopen/` | https://rules.emergingthreats.net/open/suricata-7.0.3/emerging.rules.tar.gz | BSD-3-Clause and GPL-2.0-only | Copyright 2003-2026 Emerging Threats / Proofpoint, Inc. | version 11352, sha256 `de3a777b82e4` |
 | `dist/hids/ossec/` | [ossec/ossec-hids](https://github.com/ossec/ossec-hids) | GPL-2.0-only | Copyright (C) 2003-2013 Trend Micro Inc. | `c09e617dc43c` |
 | `dist/hids/sigma/` | [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) | DRL-1.1 | Copyright SigmaHQ and the rule authors | `06c6890432a0` |
-| `dist/sast/microhealth/` | [MicroHealthLLC/sast-rules](https://github.com/MicroHealthLLC/sast-rules) | MIT and Apache-2.0 | Copyright (c) 2026 MicroHealth, LLC; Copyright (c) 2011-present GitLab Inc.; Copyright (c) the gosec authors | `25edbe039411` |

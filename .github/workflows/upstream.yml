@@ -1,8 +1,22 @@
 name: Upstream updates
-# Daily: move every source that is not archived to its branch's newest commit,
-# rebuild, and open (or refresh) one pull request into integration listing
-# what moved; rules.lock.json shows every rule added and dropped. A person
-# reviews it: an upstream change is new content in every subscriber.
+# Daily. Each kind of update gets its own pull request into integration, so a
+# reviewer reads one thing at a time; `main` moves only from integration
+# (ci.yml).
+#   signatures  every YARA source and mirror that is not frozen, moved to its
+#               newest commit or published version (scripts/sync_upstream.py),
+#               rebuilt, with every rule added and dropped in rules.lock.json
+#   sast        GitLab's newest vX.Y.Z tag, vendored into upstream/gitlab/
+#               (scripts/sync_upstream.py sast gitlab), with the rules added,
+#               changed, retired and relicensed listed in the pull request
+#   engine      the newest Opengrep release (scripts/bump_engine.py)
+# opengrep-rules is archived and frozen; it is never synced. The SAST
+# signatures Tueri Core contributes are built here (contributions/sast/), so
+# there is nothing to pull for them.
+# FIPS image pins are NOT moved here: fips-base-images.yml owns them, and
+# merges its bump at once (a stale FIPS image may never be released).
+# No update may touch .github/workflows/: GitHub refuses a push of workflow
+# files from an Actions token, so data the bots move lives outside them
+# (fips-images.json). The job checks it before pushing.
 on:
   schedule:
     - cron: "0 11 * * *"
@@ -15,29 +29,74 @@ jobs:
   update:
     if: github.repository == 'MicroHealthLLC/threat-signatures'
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [signatures, sast, engine]
     permissions:
       contents: write
       pull-requests: write
+      id-token: write
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # actions/checkout v7.0.1
         with:
           ref: integration
+          # GH_PAT where it exists: a PR opened with GITHUB_TOKEN starts no CI.
           token: ${{ secrets.GH_PAT || github.token }}
-      - env:
+      - name: Configure AWS credentials
+        if: matrix.kind != 'signatures'
+        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # aws-actions/configure-aws-credentials v6.3.0
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE }}
+          role-session-name: ThreatSignaturesUpstream
+          aws-region: ${{ vars.AWS_REGION_EAST_1 }}
+      - name: Log in to the FIPS base registry (ECR)
+        if: matrix.kind != 'signatures'
+        uses: aws-actions/amazon-ecr-login@03f1aad4c6c7ffd436567f42f9384779290529bd # aws-actions/amazon-ecr-login v2
+        with:
+          registries: "295669632222"
+      - name: Update
+        env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/sync_upstream.py --summary "$RUNNER_TEMP/body.md"
-      - run: python3 scripts/build.py
+        run: |
+          case "${{ matrix.kind }}" in
+            signatures) python3 scripts/sync_upstream.py --summary "$RUNNER_TEMP/body.md"
+                        python3 scripts/build.py ;;
+            sast)       scripts/ci-run.sh python3 scripts/sync_upstream.py sast gitlab --summary "$RUNNER_TEMP/body.md" ;;
+            engine)     scripts/ci-run.sh python3 scripts/bump_engine.py | tee "$RUNNER_TEMP/body.md" ;;
+          esac
+          touch "$RUNNER_TEMP/body.md"
       - name: Open or refresh the pull request
         env:
           GH_TOKEN: ${{ secrets.GH_PAT || github.token }}
+          # GH_PAT is an org secret shared with each repository. Without it the
+          # job has only the Actions token, and this repository keeps "Allow
+          # GitHub Actions to create and approve pull requests" off (it would
+          # also let Actions approve one), so the token cannot open the pull
+          # request: the branch is pushed and the run says where to open it by
+          # hand.
+          HAVE_PAT: ${{ secrets.GH_PAT != '' }}
         run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "Nothing moved." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          branch="upstream/${{ matrix.kind }}"
+          title="chore(${{ matrix.kind }}): upstream update"
           git config user.name "tueri-threat-signatures"
           git config user.email "tueri-threat-signatures@users.noreply.github.com"
-          git add sources.json dist rules.lock.json
-          if git diff --cached --quiet; then echo "Nothing moved."; exit 0; fi
-          git checkout -B upstream/sources
-          git commit -m "Upstream sources: newest commits"
-          git push -f origin upstream/sources
-          gh pr view upstream/sources --json number >/dev/null 2>&1 \
-            && gh pr edit upstream/sources --body-file "$RUNNER_TEMP/body.md" \
-            || gh pr create --base integration --head upstream/sources --title "Upstream sources: newest commits" --body-file "$RUNNER_TEMP/body.md"
+          git checkout -B "$branch"
+          git add -A
+          if git diff --cached --name-only | grep -q '^\.github/workflows/'; then
+            echo "::error::This update changes workflow files, which an Actions token may not push. Move what it edits out of .github/workflows/ (as fips-images.json is for fips-base-images.yml)."
+            git diff --cached --name-only; exit 1
+          fi
+          git commit -qm "$title"
+          git push -f origin "$branch"
+          cat "$RUNNER_TEMP/body.md" >> "$GITHUB_STEP_SUMMARY"
+          if [ "$(gh pr view "$branch" --json state -q .state 2>/dev/null)" = OPEN ]; then
+            gh pr edit "$branch" --body-file "$RUNNER_TEMP/body.md"
+          elif [ "$HAVE_PAT" = true ]; then
+            gh pr create --base integration --head "$branch" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          else
+            url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/integration...${branch}?expand=1"
+            echo "::warning title=Pull request not opened::GH_PAT is not shared with this repository and the Actions token may not open a pull request. ${branch} is pushed; open it against integration: ${url}"
+            printf '\n**Pull request not opened:** GH_PAT is not shared with this repository. `%s` is pushed; [open it against integration](%s).\n' "$branch" "$url" >> "$GITHUB_STEP_SUMMARY"
+          fi

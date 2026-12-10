@@ -1,0 +1,306 @@
+name: Security scan
+# The one security workflow every MicroHealth repository runs: SAST
+# (Opengrep), Trivy (dependencies, secrets, misconfiguration; repository and
+# images), the CycloneDX SBOM and ZAP DAST, in parallel, ending in ONE report.
+# Every scanner is ON by default; a repository switches one off with its
+# input. A caller (README "Use it in a repository"):
+#
+#   jobs:
+#     security:
+#       permissions: {contents: read, actions: read, security-events: write, id-token: write}
+#       uses: MicroHealthLLC/threat-signatures/.github/workflows/security-scan.yml@main # the newest release
+#       with:
+#         aws_region: ${{ vars.AWS_REGION_EAST_1 }}
+#         zap_target: ${{ vars.ZAP_TARGET_URL }}
+#       secrets: inherit
+#
+# The scanners are this repository's own reusable workflows, called at the
+# same commit (`./`), so the commit this file runs at fixes all of them, the
+# rules and the engines. Callers use `@main`: every scan change on main is a
+# release, so every run takes the newest one. Every report — each scanner's
+# and the combined one — is kept as a run artifact (and SARIF in code
+# scanning). NOTHING IS UPLOADED TO S3: Tueri Core scans natively now and no
+# longer ingests CI reports, so there is no bucket input and no upload step.
+#
+# The combined job FAILS when a scanner that was on did not produce its
+# report — a scan that did not run never reads as a clean one — and, when
+# `fail_on` is set, when a finding at or above that severity is reported.
+# ZAP without a target is recorded as `not_run` (with the reason) and does
+# not fail the build.
+
+on:
+  workflow_call:
+    inputs:
+      sast:
+        description: "Run SAST (Opengrep with MicroHealth's rules)"
+        type: boolean
+        default: true
+      trivy:
+        description: "Run Trivy on the repository (and `images`)"
+        type: boolean
+        default: true
+      sbom:
+        description: "Produce the CycloneDX SBOM (with Trivy)"
+        type: boolean
+        default: true
+      zap:
+        description: "Run ZAP DAST against `zap_target`"
+        type: boolean
+        default: true
+      aws_region:
+        type: string
+        required: true
+      project:
+        description: "Tueri Core project (default: the repository name)"
+        type: string
+        default: ""
+      ref:
+        description: "Branch, tag or commit to scan (default: the triggering ref)"
+        type: string
+        default: ""
+      fail_on:
+        description: "Fail when a finding at or above this severity is reported: none | critical | high | medium | low"
+        type: string
+        default: none
+      # SAST
+      bundle:
+        description: "internal | product"
+        type: string
+        default: internal
+      exclude:
+        description: "Paths SAST skips, one glob per line (a .sastignore file is read too)"
+        type: string
+        default: ""
+      sast_timeout_minutes:
+        description: "How long SAST may take"
+        type: number
+        default: 120
+      baseline_ref:
+        description: "SAST reports only what is new since this ref (a pull request's base)"
+        type: string
+        default: ""
+      # Trivy
+      images:
+        description: "Container images Trivy also scans, one reference per line"
+        type: string
+        default: ""
+      image_registries:
+        description: "ECR registry account ids the images live in, comma-separated"
+        type: string
+        default: ""
+      trivy_runs_on:
+        description: "Runner for Trivy (a larger runner for very large images)"
+        type: string
+        default: ubuntu-latest
+      # ZAP
+      zap_target:
+        description: "URL ZAP scans (staging/preview). Empty: ZAP is recorded as not run."
+        type: string
+        default: ""
+      zap_scan:
+        description: "baseline (default, passive) | full | api (active: gated, see zap.yml)"
+        type: string
+        default: baseline
+      zap_openapi:
+        type: string
+        default: ""
+      zap_confirm:
+        type: string
+        default: ""
+      zap_runs_on:
+        description: "Runner for ZAP (a self-hosted runner for an internal target)"
+        type: string
+        default: ubuntu-latest
+      aws_role:
+        description: "OIDC role ARN that pulls the FIPS images from ECR (not a secret). Takes precedence over the AWS_ROLE secret; one of the two is needed"
+        type: string
+        default: ""
+    secrets:
+      AWS_ROLE:
+        required: false
+    outputs:
+      report:
+        description: "Path of the combined report inside the `security-report` artifact"
+        value: security-report.json
+
+permissions:
+  contents: read
+
+jobs:
+  sast:
+    if: inputs.sast
+    permissions: {contents: read, actions: read, security-events: write, id-token: write}
+    uses: ./.github/workflows/opengrep.yml
+    with:
+      bundle: ${{ inputs.bundle }}
+      project: ${{ inputs.project }}
+      aws_region: ${{ inputs.aws_region }}
+      exclude: ${{ inputs.exclude }}
+      ref: ${{ inputs.ref }}
+      baseline_ref: ${{ inputs.baseline_ref }}
+      timeout_minutes: ${{ inputs.sast_timeout_minutes }}
+      aws_role: ${{ inputs.aws_role }}
+    secrets:
+      AWS_ROLE: ${{ secrets.AWS_ROLE }}
+
+  trivy:
+    if: inputs.trivy
+    permissions: {contents: read, actions: read, security-events: write, id-token: write}
+    uses: ./.github/workflows/trivy.yml
+    with:
+      project: ${{ inputs.project }}
+      aws_region: ${{ inputs.aws_region }}
+      ref: ${{ inputs.ref }}
+      sbom: ${{ inputs.sbom }}
+      images: ${{ inputs.images }}
+      image_registries: ${{ inputs.image_registries }}
+      runs_on: ${{ inputs.trivy_runs_on }}
+      aws_role: ${{ inputs.aws_role }}
+    secrets:
+      AWS_ROLE: ${{ secrets.AWS_ROLE }}
+
+  zap:
+    if: inputs.zap
+    permissions: {contents: read, id-token: write}
+    uses: ./.github/workflows/zap.yml
+    with:
+      target: ${{ inputs.zap_target }}
+      scan: ${{ inputs.zap_scan }}
+      openapi: ${{ inputs.zap_openapi }}
+      confirm: ${{ inputs.zap_confirm }}
+      project: ${{ inputs.project }}
+      aws_region: ${{ inputs.aws_region }}
+      ref: ${{ inputs.ref }}
+      runs_on: ${{ inputs.zap_runs_on }}
+      aws_role: ${{ inputs.aws_role }}
+    secrets:
+      AWS_ROLE: ${{ secrets.AWS_ROLE }}
+
+  report:
+    name: Security report
+    needs: [sast, trivy, zap]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+      id-token: write
+    env:
+      AWS_REGION: ${{ inputs.aws_region }}
+    steps:
+      - name: Which threat-signatures commit is running
+        id: self
+        run: |
+          if [ -z "${ACTIONS_ID_TOKEN_REQUEST_URL:-}" ]; then
+            echo "::error::The calling job must grant 'id-token: write' (see the README)."
+            exit 1
+          fi
+          token="$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=threat-signatures" | jq -r .value)"
+          payload="$(printf '%s' "$token" | cut -d. -f2 | tr '_-' '/+')"
+          while [ $(( ${#payload} % 4 )) -ne 0 ]; do payload="$payload="; done
+          claims="$(printf '%s' "$payload" | base64 -d)"
+          sha="$(printf '%s' "$claims" | jq -r '.job_workflow_sha // empty')"
+          ref="$(printf '%s' "$claims" | jq -r .job_workflow_ref)"
+          # Tueri Code's token has no job_workflow_sha; its job_workflow_ref ends in @<commit>.
+          [ -n "$sha" ] || sha="${ref##*@}"
+          case "$sha" in (*[!0-9a-f]*|"") echo "::error::No job_workflow_sha in the OIDC token"; exit 1;; esac
+          echo "repo=${ref%%/.github/workflows/*}" >> "$GITHUB_OUTPUT"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # actions/checkout v7.0.1
+        with:
+          path: src
+          ref: ${{ inputs.ref }}
+
+      - name: Checkout threat-signatures (the commit this workflow runs at)
+        # Fetched by commit from GitHub, threat-signatures' public home, not with
+        # actions/checkout: on Tueri Code that resolves the repository on Code's
+        # own server, which runs this workflow from its mirror of GitHub but holds
+        # no threat-signatures repository ("Repository not found"), with Code's token.
+        env:
+          RULES_REPO: ${{ steps.self.outputs.repo }}
+          RULES_SHA: ${{ steps.self.outputs.sha }}
+        run: |
+          set -euo pipefail
+          rm -rf .rules
+          git init -q .rules
+          git -C .rules fetch -q --depth 1 --no-tags "https://github.com/${RULES_REPO}.git" "$RULES_SHA"
+          git -C .rules -c advice.detachedHead=false checkout -q FETCH_HEAD
+          test "$(git -C .rules rev-parse HEAD)" = "$RULES_SHA"
+
+      - name: Which commit was scanned
+        id: dest
+        run: |
+          branch="$(git -C src rev-parse --abbrev-ref HEAD)"
+          [ "$branch" = HEAD ] && branch="${GITHUB_HEAD_REF:-${GITHUB_REF_NAME}}"
+          echo "branch=$branch" >> "$GITHUB_OUTPUT"
+          echo "commit=$(git -C src rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Collect the scanners' reports
+        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # actions/download-artifact v8.0.1
+        with:
+          path: ${{ runner.temp }}/artifacts
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # aws-actions/configure-aws-credentials v6.3.0
+        with:
+          role-to-assume: ${{ inputs.aws_role || secrets.AWS_ROLE }}
+          role-session-name: GitHubActionsSecurityReport
+          aws-region: ${{ env.AWS_REGION }}
+
+      - name: Log in to the FIPS base registry (ECR)
+        uses: aws-actions/amazon-ecr-login@03f1aad4c6c7ffd436567f42f9384779290529bd # aws-actions/amazon-ecr-login v2
+        with:
+          registries: "295669632222"
+
+      - name: Build the report image (FIPS)
+        run: |
+          base="$(.rules/scripts/fips-image.sh python)"
+          docker build --build-arg BASE="$base" --build-arg APK_REFRESH=${{ github.run_id }} -t sast-report:fips - <<'DOCKERFILE'
+          ARG BASE
+          FROM ${BASE}
+          # Per-run package refresh: a new value re-runs the layer below.
+          ARG APK_REFRESH
+          USER root
+          RUN apk upgrade --no-cache
+          DOCKERFILE
+
+      - name: Combine the reports
+        id: combine
+        env:
+          ENABLED_SAST: ${{ inputs.sast }}
+          ENABLED_TRIVY: ${{ inputs.trivy }}
+          ENABLED_SBOM: ${{ inputs.trivy && inputs.sbom }}
+          ENABLED_ZAP: ${{ inputs.zap }}
+          RESULT_SAST: ${{ needs.sast.result }}
+          RESULT_TRIVY: ${{ needs.trivy.result }}
+          RESULT_ZAP: ${{ needs.zap.result }}
+          TRIVY_TARGETS: ${{ needs.trivy.outputs.targets }}
+          FAIL_ON: ${{ inputs.fail_on }}
+          RULES_COMMIT: ${{ steps.self.outputs.sha }}
+          SCAN_COMMIT: ${{ steps.dest.outputs.commit }}
+          SCAN_BRANCH: ${{ steps.dest.outputs.branch }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/report"
+          set +e
+          docker run --rm --network none -v "$PWD/.rules:/r:ro" -v "$RUNNER_TEMP:$RUNNER_TEMP" \
+            -e ENABLED_SAST -e ENABLED_TRIVY -e ENABLED_SBOM -e ENABLED_ZAP \
+            -e RESULT_SAST -e RESULT_TRIVY -e RESULT_ZAP -e TRIVY_TARGETS -e FAIL_ON -e RULES_COMMIT \
+            -e SCAN_COMMIT -e SCAN_BRANCH -e GITHUB_REPOSITORY -e GITHUB_RUN_ID -e GITHUB_SERVER_URL \
+            -e GITHUB_EVENT_NAME -e GITHUB_STEP_SUMMARY sast-report:fips \
+            python3 /r/scripts/combine_reports.py "$RUNNER_TEMP/artifacts" "$RUNNER_TEMP/report"
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Upload the combined report
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # actions/upload-artifact v7.0.1
+        with:
+          name: security-report
+          path: ${{ runner.temp }}/report/
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Verdict
+        run: exit "${{ steps.combine.outputs.rc }}"
