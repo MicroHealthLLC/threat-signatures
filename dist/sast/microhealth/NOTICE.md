@@ -1,15 +1,21 @@
-# Notices
+# Notices — the SAST bundles
 
-This file ships beside every rule bundle (`dist/NOTICE.md`), with the full
-text of every license involved (`dist/licenses/`). Each rule's own license is
-also recorded on the rule itself (`metadata.mh_license`) and in
-`rules.lock.json`. `licenses.yaml` decides which license may enter which
-bundle, and the build fails on a license it does not list.
+This file ships beside every SAST rule bundle
+(`dist/sast/microhealth/NOTICE.md`), with the full text of every license
+involved (`dist/sast/microhealth/licenses/`). Each rule's own license is also
+recorded on the rule itself (`metadata.mh_license`) and in `rules.lock.json`
+under `sast`. `licenses.json` decides which license may enter which bundle,
+and the build fails on a license it does not list.
+
+The signature corpora this repository also ships — the merged YARA bundle and
+SHA-256 list (`dist/product/`) and the mirrored NIDS and HIDS rulesets
+(`dist/nids/`, `dist/hids/`) — have their own generated notice,
+`dist/NOTICE.md`.
 
 ## Changes MicroHealth makes to upstream rules
 
 The files under `upstream/` are the upstream files, unmodified. The bundles
-in `dist/` are built from them by `scripts/build.py`, which changes each rule
+in `dist/sast/microhealth/` are built from them by `scripts/sast.py`, which changes each rule
 in exactly these ways and no others:
 
 - its `id` is prefixed `mh.<source>.` (opengrep rules are also qualified by
@@ -22,14 +28,16 @@ in exactly these ways and no others:
   reason).
 
 Changes are made by MicroHealth, LLC. The date of each change is the date of
-the commit in https://github.com/MicroHealthLLC/sast-rules that built the
-bundle; that repository is the complete corresponding source of every bundle.
+the commit in https://github.com/MicroHealthLLC/threat-signatures that built
+the bundle; that repository is the complete corresponding source of every
+bundle. (The rules were produced in MicroHealthLLC/sast-rules until December
+2026, when they moved here so that every rule Tueri Core ships has one home.)
 
 ## GitLab SAST rules
 
 https://gitlab.com/gitlab-org/security-products/sast-rules, vendored
-unmodified under `upstream/gitlab/` at the release and commit `sources.yaml`
-pins. Each file states its own license in a `# License:` header:
+unmodified under `upstream/gitlab/` at the release and commit the `sast`
+section of `sources.json` pins. Each file states its own license in a `# License:` header:
 
 | Files | License | Bundles | Text |
 |---|---|---|---|
@@ -62,7 +70,8 @@ The MIT license of GitLab's rules:
 ## Opengrep rules
 
 https://github.com/opengrep/opengrep-rules (archived 2025-11-28), vendored
-unmodified under `upstream/opengrep/` at the commit `sources.yaml` pins.
+unmodified under `upstream/opengrep/` at the commit the `sast` section of
+`sources.json` pins.
 GNU LGPL 2.1 with the Commons Clause License Condition v1.0; the licensor
 named in its LICENSE is Semgrep, Inc. Full text:
 `licenses/upstream-opengrep-LICENSE.txt` and `licenses/LGPL-2.1-only.txt`.
@@ -73,12 +82,12 @@ derives entirely or substantially from it. MicroHealth runs these rules on
 its own code and publishes them here free of charge; neither is a sale. They
 are never placed in the product bundle.
 
-## Tueri Threat Signatures
+## Tueri Core's contributed SAST signatures
 
-https://github.com/MicroHealthLLC/threat-signatures: Opengrep rules made by
-Tueri Core and confirmed before they were shared, vendored unmodified under
-`upstream/tueri/` at the commit `sources.yaml` pins. Copyright (c) MicroHealth,
-LLC; MIT. Full text: `licenses/upstream-tueri-LICENSE.txt`.
+Opengrep rules Tueri Core deployments drafted from threat reports and
+confirmed (`contributions/sast/`), built into `dist/product/sast/` in the same
+run and read from there as the source `tueri`. Copyright (c) 2026 MicroHealth,
+LLC; MIT. Full text: `licenses/MIT.txt`.
 
 ## MicroHealth rules
 

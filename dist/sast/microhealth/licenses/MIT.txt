@@ -2,11 +2,6 @@ MIT License
 
 Copyright (c) 2026 MicroHealth, LLC
 
-This license covers this repository's own files: scripts/, tests/, rules/microhealth/,
-.github/, and the configuration and documentation at the root. Vendored rules
-under upstream/ keep their own licenses (see NOTICE.md and each LICENSE file
-beside them); every rule's license is recorded in rules.lock.json.
-
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
@@ -24,3 +19,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+This licence covers this repository's scripts and the signatures in
+contributions/. The rules and hashes in dist/ that come from other sources keep
+their own licences, listed in dist/NOTICE.md and in each rule's meta.

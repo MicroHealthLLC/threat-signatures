@@ -1,5 +1,5 @@
-# sast-rules bundle `product` — built by scripts/build.py; do not edit.
-# 296 rules. Sources: gitlab@83144bd2ec7d, opengrep@f1d2b562b414, tueri@d2f41b0a1008, microhealth@local
+# Tueri Threat Signatures SAST bundle `product` — built by scripts/sast.py; do not edit.
+# 296 rules. Sources: gitlab@83144bd2ec7d, opengrep@f1d2b562b414, tueri@local, microhealth@local
 # Licenses of the rules in this bundle: Apache-2.0, MIT.
 # Each rule's own license is its metadata.mh_license.
 # MODIFIED from the upstream rules (MicroHealth, LLC): each rule's id is
@@ -8,9 +8,10 @@
 # (the original kept as mh_upstream_security_severity), and overrides.yaml
 # is applied: a `refine` entry adds narrowing clauses or path exclusions
 # to a rule, its reason recorded as the rule's `refined` in rules.lock.json.
-# Nothing else is changed. The date of each change is the date
-# of the sast-rules commit that built this file; the unmodified upstream
-# files and the build are in https://github.com/MicroHealthLLC/sast-rules.
+# Nothing else is changed. The date of each change is the date of the
+# threat-signatures commit that built this file; the unmodified upstream
+# files and the build are in
+# https://github.com/MicroHealthLLC/threat-signatures.
 # Attributions: NOTICE.md; full license texts: licenses/ (both shipped
 # beside this file).
 rules:

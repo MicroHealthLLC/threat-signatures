@@ -100,9 +100,16 @@ class Credentials(unittest.TestCase):
         for text, what in (
             ("client_secret=GOCSPX-abcdefghijklmnopqrstuvwxyz", "Google OAuth client secret"),
             ("AKIAIOSFODNN7EXAMPLE", "AWS access key id"),
-            ("-----BEGIN RSA PRIVATE KEY-----", "private key"),
+            ("-----BEGIN RSA PRIVATE KEY-----\nMIIEowIBAAKCAQEAwFfaKcVBqLPFGEnWGVuxIbhIsEZHTyzZvHfZDJQsZDEKLMNO",
+             "private key"),
         ):
             self.assertIn(what, mirror.credential_like(text), text[:30])
+
+    def test_a_detector_quoting_only_the_header_is_kept(self):
+        """A secret-detection rule's own pattern quotes `-----BEGIN PRIVATE
+        KEY-----`. Dropping those would drop the rules that find real keys,
+        and push protection asks for the key material, not the header."""
+        self.assertEqual(mirror.credential_like('pattern-regex: "-----BEGIN (RSA )?PRIVATE KEY-----"'), "")
 
     def test_an_ordinary_rule_is_not_a_credential(self):
         self.assertEqual(mirror.credential_like(ET_TCP), "")

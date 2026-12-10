@@ -1,11 +1,65 @@
 {
-  "_comment": "Licences a rule or hash list may carry into dist/. Mirrors the allow-list of Tueri Core's definitions builder (agent-go/internal/avdefs/feeds.json `licenses`). A licence not listed here is dropped with the reason in rules.lock.json; adding one is a reviewed decision, never a default. GPL, non-commercial (CC BY-NC), Elastic License and anything unidentified stay out.",
-  "allowed": {
-    "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "MIT": "https://opensource.org/license/mit",
-    "Apache-2.0": "https://www.apache.org/licenses/LICENSE-2.0",
-    "BSD-2-Clause": "https://opensource.org/license/bsd-2-clause",
-    "BSD-3-Clause": "https://opensource.org/license/bsd-3-clause",
-    "DRL-1.1": "https://github.com/SigmaHQ/Detection-Rule-License/blob/main/LICENSE.Detection.Rules.md"
+  "_comment": "Which licence a rule may carry, and which bundle it may enter. Mirrors the allow-list of Tueri Core's definitions builder (agent-go/internal/avdefs/feeds.json `licenses`) for the YARA corpus, and the bundle split this repository's SAST build uses. A licence not listed here is dropped with the reason in rules.lock.json; adding one, or widening a licence's bundles, is a reviewed decision, never a default. Non-commercial (CC BY-NC), the Elastic License and anything unidentified stay out of both.\n\n  product   everything a product customers pay for may ship: dist/product/ (the merged YARA bundle, the SHA-256 list, the contributed HIDS/NIDS/SAST rules) and the SAST `product` bundle Tueri Core's code scanner runs. Permissive licences only, whose one condition is attribution (dist/NOTICE.md and dist/sast/microhealth/NOTICE.md ship beside them).\n  internal  may be run by MicroHealth on MicroHealth's own code in CI (the SAST `internal` bundle). Running a rule on our own code is use, not sale, so the Commons Clause permits it; it is not shipped in a product.\n\nA mirror (sources.json `mirrors`) is governed by neither list: it is one upstream corpus, copied whole with its own licence beside it, never merged.",
+  "licenses": {
+    "CC0-1.0": {
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "bundles": ["internal", "product"]
+    },
+    "MIT": {
+      "url": "https://opensource.org/license/mit",
+      "bundles": ["internal", "product"]
+    },
+    "Apache-2.0": {
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "bundles": ["internal", "product"]
+    },
+    "BSD-2-Clause": {
+      "url": "https://opensource.org/license/bsd-2-clause",
+      "bundles": ["internal", "product"]
+    },
+    "BSD-3-Clause": {
+      "url": "https://opensource.org/license/bsd-3-clause",
+      "bundles": ["internal", "product"]
+    },
+    "DRL-1.1": {
+      "url": "https://github.com/SigmaHQ/Detection-Rule-License/blob/main/LICENSE.Detection.Rules.md",
+      "bundles": ["internal", "product"]
+    },
+    "GPL-2.0": {
+      "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
+      "bundles": ["internal"],
+      "note": "Copyleft: run on our own code, never shipped in a product."
+    },
+    "LGPL-2.1": {
+      "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html",
+      "bundles": ["internal"],
+      "note": "Copyleft: run on our own code, never shipped in a product."
+    },
+    "LGPL-3.0": {
+      "url": "https://www.gnu.org/licenses/lgpl-3.0.html",
+      "bundles": ["internal"],
+      "note": "Copyleft: run on our own code, never shipped in a product."
+    },
+    "LGPL-2.1-only+Commons-Clause": {
+      "url": "https://commonsclause.com/",
+      "bundles": ["internal"],
+      "note": "The archived Opengrep registry (licensor Semgrep, Inc.). The Commons Clause forbids selling the rules, so they may never reach a product bundle; LGPL-2.1 lets them be redistributed under the same terms, which is how they travel in the internal bundle, with the full LGPL-2.1 text and the Commons Clause statement beside them."
+    },
+    "GitLab-EE": {
+      "url": "https://gitlab.com/gitlab-org/gitlab/-/blob/master/ee/LICENSE",
+      "bundles": [],
+      "vendor": false,
+      "note": "GitLab's Enterprise Edition licence: proprietary, needs a GitLab subscription. Neither vendored nor bundled."
+    }
+  },
+  "_headers_comment": "A rule file's `# License:` header text (regex, first match wins) → a licence above. Read per file, because one upstream ships rules under several licences.",
+  "headers": {
+    "Commons Clause": "LGPL-2.1-only+Commons-Clause",
+    "Enterprise Edition": "GitLab-EE",
+    "^MIT": "MIT",
+    "^Apache 2\\.0": "Apache-2.0",
+    "^GPL 2\\.0": "GPL-2.0",
+    "Lesser General Public License v2\\.1": "LGPL-2.1",
+    "Lesser General Public License v3\\.0": "LGPL-3.0"
   }
 }

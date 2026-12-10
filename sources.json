@@ -350,44 +350,58 @@
       "license_files": [
         "LICENSE"
       ]
-    },
-    "sastrules": {
-      "kind": "github",
-      "repo": "MicroHealthLLC/sast-rules",
-      "branch": "main",
-      "commit": "25edbe039411adf20e0c661fa5a5e1bcf44b5add",
-      "license": "MIT and Apache-2.0",
-      "copyright": "Copyright (c) 2026 MicroHealth, LLC; Copyright (c) 2011-present GitLab Inc.; Copyright (c) the gosec authors",
-      "area": "sast/microhealth",
-      "include": [
-        "dist/product.yaml",
-        "dist/NOTICE.md",
-        "dist/SHA256SUMS",
-        "dist/licenses/*",
-        "engine.json"
-      ],
-      "exclude": [
-        "dist/internal.yaml"
-      ],
-      "verbatim": [
-        "NOTICE.md",
-        "SHA256SUMS",
-        "licenses/*",
-        "engine.json"
-      ],
-      "validate": "opengrep",
-      "note": "MicroHealth's built SAST bundle, the static-analysis corpus: Opengrep rules in Semgrep format, one YAML document, each rule carrying its own licence as metadata.mh_license. Only the `product` bundle is mirrored. `internal.yaml` is left out on purpose and named in `exclude`: it also holds the Opengrep registry's rules, LGPL-2.1 with the Commons Clause, which may not be redistributed in a product and so may not be published here either. Every rule's licence is checked against licenses.json as it lands, so a copyleft or Commons Clause rule cannot reach this mirror even if the bundle ever carried one. engine.json is carried so a consumer can read the Opengrep version and digest the bundle was built against; the engine binary itself is not mirrored here.",
-      "rename": [
-        [
-          "dist/",
-          ""
-        ]
-      ],
-      "license_files": [
-        "licenses/MIT.txt",
-        "licenses/Apache-2.0.txt",
-        "NOTICE.md"
-      ]
+    }
+  },
+  "_sast_comment": "The SAST corpus is BUILT here, not mirrored: scripts/sast.py reads the rule files vendored under upstream/<source>/ (copied verbatim by scripts/sync_upstream.py, never edited by hand), MicroHealth's own rules under rules/microhealth/, and the SAST signatures Tueri Core contributed (dist/product/sast/, built from contributions/sast/ in the same run), applies overrides.yaml, and writes one file per bundle into dist/sast/microhealth/. Every rule's id becomes `mh.<source>.<upstream id>`, so a moved upstream file or a renamed folder never changes a finding's identity, and every rule carries its own licence as metadata.mh_license. `ref`/`commit` move only through scripts/sync_upstream.py.",
+  "sast": {
+    "area": "sast/microhealth",
+    "sources": {
+      "gitlab": {
+        "url": "https://gitlab.com/gitlab-org/security-products/sast-rules.git",
+        "ref": "v2.10.2",
+        "commit": "83144bd2ec7d3200cda96347fa923f81c8ad8413",
+        "track": "tags",
+        "path": "upstream/gitlab",
+        "categories": [
+          "security"
+        ],
+        "license": "per-file",
+        "include": [
+          "c",
+          "csharp",
+          "go",
+          "java",
+          "javascript",
+          "python",
+          "scala",
+          "rules/lgpl",
+          "rules/lgpl-cc"
+        ],
+        "note": "GitLab's SAST rules. Maintained; each file states its own licence in a `# License:` header (MIT, Apache-2.0 from gosec, GPL-2.0 from flawfinder, LGPL, Commons Clause, GitLab EE), so the licence is read per file. Security rules only: style, correctness and portability are not SAST findings, and stay in the lock as `excluded`. rules/gitlab is left out: its folder LICENSE is GitLab's Enterprise Edition licence, so even the files in it headed MIT are not clearly ours to redistribute."
+      },
+      "opengrep": {
+        "url": "https://github.com/opengrep/opengrep-rules.git",
+        "ref": "main",
+        "commit": "f1d2b562b414783763fd02a6ed2736eaed622efa",
+        "track": "frozen",
+        "path": "upstream/opengrep",
+        "categories": [
+          "security"
+        ],
+        "license": "LGPL-2.1-only+Commons-Clause",
+        "qualify_by_path": true,
+        "note": "opengrep/opengrep-rules: archived read-only on 2025-11-28, so this is a one-time import and never syncs. LGPL-2.1 with the Commons Clause (licensor Semgrep, Inc.): the internal bundle only, see licenses.json. Ids are qualified by their folder, as the original registry did: folders, file stem, id (python/lang/security/use-defused-xml.yaml -> mh.opengrep.python.lang.security.use-defused-xml.use-defused-xml)."
+      },
+      "tueri": {
+        "local": "dist/product/sast",
+        "license": "MIT",
+        "note": "The SAST signatures Tueri Core deployments contributed (contributions/sast/), checked by the product, a second AI review and a person's (or the AI policy's) confirmation, then checked again here before they merged. They are built into dist/product/sast/ in the same run and read from there, so a contribution reaches the bundles without a round trip through another repository; ids stay `mh.tueri.<id>`."
+      },
+      "microhealth": {
+        "path": "rules/microhealth",
+        "license": "per-file",
+        "note": "Rules MicroHealth writes, MIT like the rest of this repository, and our modified copies of upstream rules, which keep the upstream licence (an LGPL rule changed by us is still LGPL and stays out of the product bundle). So the licence is read per file from its `# License:` header, and a file without a recognised one fails the build."
+      }
     }
   }
 }

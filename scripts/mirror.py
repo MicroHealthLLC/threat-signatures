@@ -5,8 +5,7 @@ A *source* (build.py) is merged: its YARA rules are taken apart, checked and
 written into one `dist/product/yara.yar`, so only the permissive licences of
 licenses.json may enter it. A *mirror* is the other shape: a whole upstream
 ruleset — Emerging Threats Open for the network IDS, OSSEC and SigmaHQ for
-the host IDS, MicroHealth's built SAST bundle for the code scanner — copied
-**verbatim**, each into its own area of dist/ with its
+the host IDS — copied **verbatim**, each into its own area of dist/ with its
 own upstream licence files beside it. Nothing is merged, nothing is combined
 with content under another licence, and no mirror reaches yara.yar or
 sha256.txt. That is what lets this repository be the one home for every rule
@@ -38,6 +37,7 @@ import xml.etree.ElementTree as ET
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import checks  # noqa: E402
+import licenses as licences  # noqa: E402
 
 ROOT = os.path.dirname(HERE)
 CACHE = os.path.join(ROOT, ".cache")
@@ -116,7 +116,11 @@ _CREDENTIAL = (
     (re.compile(r"\bAKIA[0-9A-Z]{16}\b"), "an AWS access key id"),
     (re.compile(r"\bxox[baprs]-[0-9A-Za-z-]{20,}"), "a Slack token"),
     (re.compile(r"\bgh[pousr]_[A-Za-z0-9]{36,}"), "a GitHub token"),
-    (re.compile(r"-----BEGIN (?:RSA |EC |DSA |OPENSSH )?PRIVATE KEY-----"), "a private key"),
+    # The header alone is not a key: a secret-detection rule's own pattern
+    # quotes it, and dropping those would drop the rules that find real keys.
+    # Push protection needs the key material, so this asks for it: the header
+    # followed by a run of base64, which only a real key has.
+    (re.compile(r"-----BEGIN (?:RSA |EC |DSA |OPENSSH )?PRIVATE KEY-----[\s\"']*[A-Za-z0-9+/]{40,}"), "a private key"),
 )
 
 
@@ -235,25 +239,26 @@ def validate_sigma(text: str) -> tuple[str, dict[str, str]]:
 _SAST_SPLIT = re.compile(r"^(?=- id: )", re.M)
 _SAST_ID = re.compile(r"^- id: (\S+)\s*$", re.M)
 _SAST_LICENSE = re.compile(r"^\s+mh_license: (\S+)\s*$", re.M)
-_SAST_PATTERN_KEYS = ("pattern", "patterns", "pattern-either", "pattern-regex", "pattern-sources")
+# What a rule may match on. `match:` is Opengrep's newer form of the same
+# thing (one `match` block instead of `patterns`); a rule using it is a rule.
+_SAST_PATTERN_KEYS = ("pattern", "patterns", "pattern-either", "pattern-regex", "pattern-sources", "match")
 _SAST_SEVERITY = re.compile(r"^  severity: (INFO|WARNING|ERROR)\s*$", re.M)
 
 
-def _allowed_licenses() -> set[str]:
-    """The licences a rule may carry into dist/, from licenses.json.
+def _allowed_licenses(bundle: str = "product") -> set[str]:
+    """The licences a rule may carry into `bundle`, from licenses.json.
 
-    The same allow-list the merged bundle is held to. A SAST bundle is
-    built from several upstreams at once — GitLab's MIT and Apache-2.0
-    rules, and the LGPL-2.1-with-Commons-Clause Opengrep registry — so the
-    licence is read from each rule rather than from the corpus, and a rule
-    whose licence is not listed is dropped with that reason. This is what
-    stops an internal-only rule reaching a public mirror.
+    The same table the merged bundle is held to (scripts/licenses.py). A
+    SAST bundle is built from several upstreams at once — GitLab's MIT and
+    Apache-2.0 rules, and the LGPL-2.1-with-Commons-Clause Opengrep registry
+    — so the licence is read from each rule rather than from the corpus, and
+    a rule whose licence `bundle` may not carry is dropped with that reason.
+    This is what stops an internal-only rule reaching the product bundle.
     """
-    with open(os.path.join(ROOT, "licenses.json")) as fh:
-        return set(json.load(fh)["allowed"])
+    return set(licences.allowed(bundle))
 
 
-def validate_opengrep(text: str) -> tuple[str, dict[str, str]]:
+def validate_opengrep(text: str, bundle: str = "product") -> tuple[str, dict[str, str]]:
     """Keep the Opengrep rules that read as rules; say why the rest went.
 
     A built SAST bundle is one YAML document: a comment header, `rules:`,
@@ -274,7 +279,12 @@ def validate_opengrep(text: str) -> tuple[str, dict[str, str]]:
         return "", {"file": "no rule: nothing in it begins `- id:`"}
     if not re.search(r"^rules:\s*$", header, re.M):
         return "", {"file": "no top-level `rules:`"}
-    allowed = _allowed_licenses()
+    # Every top-level item has to start its own block, or a rule hides inside
+    # the one before it and is never checked (rule 1: unread is not a pass).
+    items = len(re.findall(r"^- ", text, re.M))
+    if items != len(blocks):
+        return "", {"file": f"{items - len(blocks)} rule(s) do not begin `- id:`, so they cannot be checked one by one"}
+    allowed = _allowed_licenses(bundle)
     kept: list[str] = []
     dropped: dict[str, str] = {}
     seen: set[str] = set()
@@ -311,14 +321,14 @@ def _sast_problem(block: str, m: re.Match[str] | None, allowed: set[str], seen: 
     if not _SAST_SEVERITY.search(block):
         return "no `severity` of INFO, WARNING or ERROR"
     if not any(re.search(rf"^  {re.escape(k)}:", block, re.M) for k in _SAST_PATTERN_KEYS):
-        return "nothing to match on: no pattern, patterns, pattern-either, pattern-regex or pattern-sources"
+        return "nothing to match on: no pattern, patterns, pattern-either, pattern-regex, pattern-sources or match"
     lic = _SAST_LICENSE.search(block)
     if not lic:
         # Rule 1: a rule that names no licence has not been cleared, which
         # is not the same as being clear. It does not travel.
         return "no `mh_license` in its metadata — it does not say what it may be redistributed under"
     if lic.group(1) not in allowed:
-        return f"its licence {lic.group(1)} is not one licenses.json allows into dist/"
+        return f"its licence {lic.group(1)} is not one licenses.json allows into this bundle"
     return ""
 
 
