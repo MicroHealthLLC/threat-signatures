@@ -1,4 +1,4 @@
-SEKOIA-IO/Community at 23207cb6c4506932c57130dab5a5f7902c8dd741
+SEKOIA-IO/Community at 93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc
 
 # Detection Rule License (DRL) 1.1
 
