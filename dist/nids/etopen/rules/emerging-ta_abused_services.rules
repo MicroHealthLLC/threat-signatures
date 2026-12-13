@@ -288,3 +288,7 @@ alert dns $HOME_NET any -> any any (msg:"ET TA_ABUSED_SERVICES Observed DNS Quer
 
 alert tls $HOME_NET any -> $EXTERNAL_NET any (msg:"ET TA_ABUSED_SERVICES Observed Commonly Abused Online Service Domain (app .kuse .ai in TLS SNI)"; flow:established,to_server; tls.sni; dotprefix; content:".app.kuse.ai"; endswith; fast_pattern; threshold:type limit,count 1,seconds 300,track by_src; classtype:misc-activity; sid:2069441; rev:1; metadata:attack_target Client_Endpoint, created_at 2026_05_26, deployment Perimeter, confidence Medium, signature_severity Informational, updated_at 2026_05_26;)
 
+alert dns $HOME_NET any -> any any (msg:"ET TA_ABUSED_SERVICES Observed DNS Query to Dynamic DNS Domain (dtdns .org)"; dns.query; dotprefix; content:".dtdns.org"; nocase; endswith; classtype:misc-activity; sid:2072949; rev:1; metadata:attack_target Client_Endpoint, created_at 2026_12_11, deployment Perimeter, confidence High, signature_severity Informational, updated_at 2026_12_11;)
+
+alert tls $HOME_NET any -> $EXTERNAL_NET any (msg:"ET TA_ABUSED_SERVICES Observed Dynamic DNS Domain (dtdns .org in TLS SNI)"; flow:established,to_server; tls.sni; dotprefix; content:".dtdns.org"; endswith; fast_pattern; classtype:misc-activity; sid:2072950; rev:1; metadata:attack_target Client_Endpoint, created_at 2026_12_11, deployment Perimeter, confidence High, signature_severity Informational, updated_at 2026_12_11;)
+
