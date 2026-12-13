@@ -22,6 +22,7 @@ from __future__ import annotations
 import importlib.util
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -358,11 +359,56 @@ class FreshnessGateTests(unittest.TestCase):
         # A stale pin starts the bump itself.
         heal = job["steps"][-1]
         self.assertIn("failure()", heal["if"])
+        self.assertNotIn("github.event_name == 'push'", heal["if"])
         self.assertIn("gh workflow run fips-base-images.yml", heal["run"])
         self.assertIn("--ref integration", heal["run"])
         self.assertEqual(job["permissions"].get("actions"), "write")
         # Nothing is published until it has passed.
         self.assertIn("fips-fresh", ci["jobs"]["publish"]["needs"])
+
+    def test_every_trigger_that_checks_also_heals(self) -> None:
+        # 2026-12-13: the heal ran on push only, so five hours of hourly
+        # scheduled runs found the stale pins and none started the bump.
+        # Every event ci.yml runs on heals, except a pull request of any kind
+        # (a fork's token is read-only); adding a trigger means deciding here.
+        ci = load("ci.yml")
+        heal = ci["jobs"]["fips-fresh"]["steps"][-1]
+        cond = " ".join(heal["if"].split())
+        m = re.fullmatch(r"failure\(\) && steps\.check\.outcome == 'failure' && "
+                         r"contains\(fromJSON\('(\[[^']*\])'\), github\.event_name\)", cond)
+        self.assertIsNotNone(m, cond)
+        heals = set(json.loads(m[1]))
+        self.assertEqual(heals, {e for e in ci["on"] if not e.startswith("pull_request")}, cond)
+        self.assertFalse({e for e in heals if e.startswith("pull_request") or e == "merge_group"}, cond)
+        # It heals on the check's own failure, not on a broken login.
+        check = next(s for s in ci["jobs"]["fips-fresh"]["steps"] if s.get("id") == "check")
+        self.assertIn("scripts/fips_bump.py --check", check["run"])
+
+    def run_heal_step(self, active: str) -> str:
+        heal = load("ci.yml")["jobs"]["fips-fresh"]["steps"][-1]
+        tmp = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, tmp)
+        (tmp / "bin").mkdir()
+        (tmp / "bin" / "gh").write_text(f"""#!/bin/sh
+echo "$*" >> {tmp}/gh.log
+case "$1 $2" in
+  "run list") {"exit 1" if active == "error" else f"echo {active}"} ;;
+esac
+""")
+        (tmp / "bin" / "gh").chmod(0o755)
+        env = {"PATH": f"{tmp}/bin:/usr/bin:/bin", "HOME": str(tmp),
+               "GITHUB_STEP_SUMMARY": str(tmp / "summary.md"), "GITHUB_REPOSITORY": "o/r"}
+        res = subprocess.run(["bash", "-e", "-c", heal["run"]], env=env, capture_output=True, text=True)
+        self.assertEqual(res.returncode, 0, res.stdout + res.stderr)
+        return (tmp / "gh.log").read_text()
+
+    def test_heal_dispatches_the_bump_once(self) -> None:
+        dispatch = "workflow run fips-base-images.yml --repo o/r --ref integration"
+        self.assertIn(dispatch, self.run_heal_step("0"))
+        # A bump already queued or running is not dispatched again.
+        self.assertNotIn(dispatch, self.run_heal_step("1"))
+        # gh failing to list runs never stops the heal.
+        self.assertIn(dispatch, self.run_heal_step("error"))
 
     def test_release_checks_the_pins_before_tagging(self) -> None:
         rel = load("release.yml")
