@@ -1,4 +1,4 @@
-Cisco-Talos/IOCs at b95464c1c0fbda9c36a893e3b17712ed1ea69355
+Cisco-Talos/IOCs at 2d8f2e0b47c399c882ef6a94cd38154deba607e3
 
 Creative Commons Legal Code
 

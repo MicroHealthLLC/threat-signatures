@@ -1,4 +1,4 @@
-volexity/threat-intel at 683296427d8c7f08938ce6c587f618c938cf4c54
+volexity/threat-intel at 0cac0a16fff34618ee975e1dec0cf3c85741141d
 
 Copyright 2022 by Volexity, Inc.
 

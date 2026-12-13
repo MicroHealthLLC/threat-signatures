@@ -1,8 +1,8 @@
 {
  "mirror": "etopen",
  "upstream": "https://rules.emergingthreats.net/open/suricata-7.0.3/emerging.rules.tar.gz",
- "pin": "de3a777b82e46b814e5cfc44fa6b17d97c8a4b9338ffc46fe9f5be953884e52f",
- "version": "11352",
+ "pin": "85526cefc252b3d0739e7113522b7edcf57d52257dc884e2dba4a2eb6d4a6ef2",
+ "version": "11355",
  "license": "BSD-3-Clause and GPL-2.0-only",
  "copyright": "Copyright 2003-2026 Emerging Threats / Proofpoint, Inc.",
  "note": "Proofpoint's Emerging Threats Open ruleset for Suricata 7, the network IDS corpus. Mixed licence, named per sid in its own LICENSE: sids 2000000-2799999 are BSD-3-Clause, sids 1-3464 and 100000000-100000908 are GPL-2.0-only. Kept whole and unmerged for exactly that reason. deleted and retired (rules ET withdrew) and ja3 (MD5 fingerprints, not FIPS-approved) are left out. The archive is pinned by sha256; upstream publishes over the same URL daily, so the pin moves by a reviewed pull request."
