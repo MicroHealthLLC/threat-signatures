@@ -62,17 +62,37 @@ jobs:
         with:
           registries: "295669632222"
       - name: Every FIPS pin is the newest digest of its tag
+        id: check
         if: steps.scope.outputs.check == 'true'
         run: scripts/ci-run.sh python3 scripts/fips_bump.py --check
       # fips-container pushes a new dev-channel image on every build, not only
       # on the releases that dispatch fips-base-images.yml, so a stale pin
       # found here starts the bump itself: it merges into integration, whose
       # CI then passes and promotes.
+      #
+      # Every event that runs the check heals, not only a push: images go
+      # stale between pushes, so it is the hourly schedule that finds them
+      # (2026-12-13: a push-only heal left integration red for five hours of
+      # scheduled runs until a person dispatched the bump). The events are an
+      # allowlist: no pull request event ever dispatches (a fork's token is
+      # read-only, and the push that follows a merge heals). It heals only
+      # when the check itself failed, not when AWS or ECR login did, and a
+      # bump already queued or running is not dispatched again, so the
+      # hourly runs never pile up.
+      # tests/test_fips_bump.py FreshnessGateTests holds this.
       - name: Start the FIPS bump
-        if: failure() && github.event_name == 'push' && steps.scope.outputs.check == 'true'
+        if: >-
+          failure() && steps.check.outcome == 'failure' &&
+          contains(fromJSON('["push","schedule","workflow_dispatch"]'), github.event_name)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          active="$(gh run list --repo "$GITHUB_REPOSITORY" --workflow fips-base-images.yml --limit 20 \
+            --json status --jq '[.[] | select(.status != "completed")] | length' || echo 0)"
+          if [ "${active:-0}" -gt 0 ]; then
+            echo "A FIPS image pin is stale: fips-base-images.yml is already running; integration is promoted once its bump merges and CI passes." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
           gh workflow run fips-base-images.yml --repo "$GITHUB_REPOSITORY" --ref integration
           echo "A FIPS image pin is stale: fips-base-images.yml was dispatched; integration is promoted once its bump merges and CI passes." >> "$GITHUB_STEP_SUMMARY"
 
