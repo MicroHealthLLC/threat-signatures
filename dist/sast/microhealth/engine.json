@@ -32,8 +32,8 @@
     "build_note": "Raise build (and record it) to rebuild the same version: when fips-go's Go moves, or when a floor is added. Floors only ever raise a module the build already requires; drop one once the pinned version already requires it.",
     "note": "0.75.0 needs Go 1.27; fips-go ships the go1.26 line",
     "version_built": "0.74.0",
-    "url": "https://github.com/MicroHealthLLC/sast-rules/releases/download/engine-trivy-0.74.0-b7/trivy-0.74.0-linux-amd64-fips",
-    "sha256": "cc1e24b67078367f3ea5acd0a33bf203644445279bada0273885a69012e292f5",
-    "build_built": 7
+    "url": "https://github.com/MicroHealthLLC/threat-signatures/releases/download/engine-trivy-0.74.0-b8/trivy-0.74.0-linux-amd64-fips",
+    "sha256": "1f6a4b549baa9896591f56cc8d9079a9621542b7bdce2c2ae6a491571d1200f4",
+    "build_built": 8
   }
 }
