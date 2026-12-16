@@ -1,5 +1,5 @@
 {
   "comment": "MicroHealth's FIPS base images, pinned tag@digest. Every container the workflows and scripts build starts FROM one of these, read through scripts/fips-image.sh, which refuses anything but a microhealthllc/fips-* image in MicroHealth's ECR pinned by sha256. The pins live here and not in the workflows so that the bump (fips-base-images.yml, scripts/fips_bump.py) never edits .github/workflows/. CI and release.yml refuse a stale pin (fips_bump.py --check).",
-  "python": "295669632222.dkr.ecr.us-east-1.amazonaws.com/microhealthllc/fips-python:dev-202612120709-67e4eac7@sha256:823cde9b2140fa33ea3721570f1d127d5d46511d27f13b5f6f450b5df6af1566",
-  "go": "295669632222.dkr.ecr.us-east-1.amazonaws.com/microhealthllc/fips-go:dev-202612120709-67e4eac7@sha256:2e915fb80f81ea27b066c0606733cef27a7de2c20d4ad315a1a7c112e629a205"
+  "python": "295669632222.dkr.ecr.us-east-1.amazonaws.com/microhealthllc/fips-python:dev-202612160709-3949038a@sha256:05cf1c32b6438b91001192bbe6edc7b18e1336d52ecb9f43ffccd3abf1298e40",
+  "go": "295669632222.dkr.ecr.us-east-1.amazonaws.com/microhealthllc/fips-go:dev-202612160709-3949038a@sha256:42ca183089c4e3270babf2cf4d8c46a765dc903971022668d16af4213caf3a0b"
 }
