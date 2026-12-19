@@ -25,8 +25,8 @@ rules:
     security-severity: "High"
     category: "security"
   pattern-either:
-  - pattern: "strcat(...)"
-  - pattern: "strcatA(...)"
+  - pattern: "StrCat(...)"
+  - pattern: "StrCatA(...)"
   - pattern: "StrcatW(...)"
   - pattern: "lstrcatA(...)"
   - pattern: "lstrcatW(...)"

@@ -1,5 +1,5 @@
 # Tueri Threat Signatures SAST bundle `internal` — built by scripts/sast.py; do not edit.
-# 2138 rules. Sources: gitlab@83144bd2ec7d, opengrep@f1d2b562b414, tueri@local, microhealth@local
+# 2138 rules. Sources: gitlab@0b2d30816056, opengrep@f1d2b562b414, tueri@local, microhealth@local
 # Licenses of the rules in this bundle: Apache-2.0, GPL-2.0, LGPL-2.1, LGPL-2.1-only+Commons-Clause, LGPL-3.0, MIT.
 # Each rule's own license is its metadata.mh_license.
 # MODIFIED from the upstream rules (MicroHealth, LLC): each rule's id is
@@ -150,8 +150,8 @@ rules:
     mh_upstream_id: c_buffer_rule-StrCat-StrCatA
     mh_license: GPL-2.0
   pattern-either:
-  - pattern: strcat(...)
-  - pattern: strcatA(...)
+  - pattern: StrCat(...)
+  - pattern: StrCatA(...)
   - pattern: StrcatW(...)
   - pattern: lstrcatA(...)
   - pattern: lstrcatW(...)
