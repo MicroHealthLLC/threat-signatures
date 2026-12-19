@@ -1,5 +1,5 @@
 # Tueri Threat Signatures SAST bundle `product` — built by scripts/sast.py; do not edit.
-# 296 rules. Sources: gitlab@83144bd2ec7d, opengrep@f1d2b562b414, tueri@local, microhealth@local
+# 296 rules. Sources: gitlab@0b2d30816056, opengrep@f1d2b562b414, tueri@local, microhealth@local
 # Licenses of the rules in this bundle: Apache-2.0, MIT.
 # Each rule's own license is its metadata.mh_license.
 # MODIFIED from the upstream rules (MicroHealth, LLC): each rule's id is
