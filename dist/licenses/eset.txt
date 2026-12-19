@@ -1,4 +1,4 @@
-eset/malware-ioc at 1889c1d8eecdf4cf2b4e936a380d5d8ceceda281
+eset/malware-ioc at b32ec0c4fba9c45421d72749fe09ae8b703d318f
 
 Copyright (c) 2014-2018 ESET spol. s r.o.
 All rights reserved.
