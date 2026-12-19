@@ -43,7 +43,7 @@
     "eset": {
       "repo": "eset/malware-ioc",
       "branch": "master",
-      "commit": "1889c1d8eecdf4cf2b4e936a380d5d8ceceda281",
+      "commit": "b32ec0c4fba9c45421d72749fe09ae8b703d318f",
       "license": "BSD-2-Clause",
       "copyright": "Copyright (c) ESET spol. s r.o.",
       "include": {
@@ -146,7 +146,7 @@
     "sekoia": {
       "repo": "SEKOIA-IO/Community",
       "branch": "main",
-      "commit": "93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc",
+      "commit": "890f65b1af4a23657d1af844b4eaa8422c39f258",
       "license": "DRL-1.1",
       "copyright": "SEKOIA.IO",
       "include": {
@@ -238,8 +238,8 @@
       "kind": "tarball",
       "url": "https://rules.emergingthreats.net/open/suricata-7.0.3/emerging.rules.tar.gz",
       "version_url": "https://rules.emergingthreats.net/open/suricata-7.0.3/version.txt",
-      "version": "11355",
-      "sha256": "85526cefc252b3d0739e7113522b7edcf57d52257dc884e2dba4a2eb6d4a6ef2",
+      "version": "11360",
+      "sha256": "33d926aadf1409dbc8f22eb3348ad41690953bc64b7ef1cbe5d9bb8a50454521",
       "license": "BSD-3-Clause and GPL-2.0-only",
       "copyright": "Copyright 2003-2026 Emerging Threats / Proofpoint, Inc.",
       "area": "nids/etopen",
@@ -291,7 +291,7 @@
       "kind": "github",
       "repo": "ossec/ossec-hids",
       "branch": "main",
-      "commit": "cf3d937419c2b19aa8309371c8d99949f10fe70a",
+      "commit": "3ecdd9248227f81768d4a78b31ebafbcee497991",
       "license": "GPL-2.0-only",
       "copyright": "Copyright (C) 2003-2013 Trend Micro Inc.",
       "area": "hids/ossec",
@@ -331,7 +331,7 @@
       "kind": "github",
       "repo": "SigmaHQ/sigma",
       "branch": "master",
-      "commit": "97a340da810a1dc0a0f937caf462c912a9923528",
+      "commit": "9860d0e7c7dff5cb1bc465b3fb4f0c9a781a1072",
       "license": "DRL-1.1",
       "copyright": "Copyright SigmaHQ and the rule authors",
       "area": "hids/sigma",

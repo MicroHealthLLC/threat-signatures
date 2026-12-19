@@ -92378,7 +92378,7 @@ rule ramFS
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/animalfarm/animalfarm.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/animalfarm/animalfarm.yar"
         Author      = "Joan Calvet"
         Date        = "2015/07/14"
         Description = "RamFS -- custom file system used by Animal Farm malware"
@@ -92419,7 +92419,7 @@ rule ramFS
 private rule IIS_Native_Module {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Signature to match an IIS native module (clean or malicious)"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92482,7 +92482,7 @@ rule IIS_Group01_IISRaid {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 1 native IIS malware family (IIS-Raid derivates)"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92524,7 +92524,7 @@ rule IIS_Group02 {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 2 native IIS malware family"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92549,7 +92549,7 @@ rule IIS_Group03 {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 3 native IIS malware family"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92572,7 +92572,7 @@ rule IIS_Group04_RGDoor {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 4 native IIS malware family (RGDoor)"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92597,7 +92597,7 @@ rule IIS_Group05_IIStealer {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 5 native IIS malware family (IIStealer)"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92632,7 +92632,7 @@ rule IIS_Group06_ISN {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 6 native IIS malware family (ISN)"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92661,7 +92661,7 @@ rule IIS_Group07_IISpy {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 7 native IIS malware family (IISpy)"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92700,7 +92700,7 @@ rule IIS_Group08 {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 8 native IIS malware family"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92743,7 +92743,7 @@ rule IIS_Group09 {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 9 native IIS malware family"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92795,7 +92795,7 @@ rule IIS_Group10 {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 10 native IIS malware family"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92833,7 +92833,7 @@ rule IIS_Group11 {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 11 native IIS malware family"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92867,7 +92867,7 @@ rule IIS_Group12 {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 12 native IIS malware family"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92909,7 +92909,7 @@ rule IIS_Group13_IISerpent {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 13 native IIS malware family (IISerpent)"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92939,7 +92939,7 @@ rule IIS_Group14 {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/badiis/badiis.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/badiis/badiis.yar"
         description = "Detects Group 14 native IIS malware family"
         author = "ESET Research"
         date = "2021-08-04"
@@ -92971,7 +92971,7 @@ private rule PrikormkaDropper
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/groundbait/prikormka.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/groundbait/prikormka.yar"
     strings:
         $mz = { 4D 5A }
 
@@ -92995,7 +92995,7 @@ private rule PrikormkaModule
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/groundbait/prikormka.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/groundbait/prikormka.yar"
     strings:
         $mz = { 4D 5A }
 
@@ -93058,7 +93058,7 @@ private rule PrikormkaEarlyVersion
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/groundbait/prikormka.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/groundbait/prikormka.yar"
     strings:
         $mz = { 4D 5A }
 
@@ -93079,7 +93079,7 @@ rule Prikormka
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/groundbait/prikormka.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/groundbait/prikormka.yar"
         Author      = "Anton Cherepanov"
         Date        = "2016/05/10"
         Description = "Operation Groundbait"
@@ -93093,7 +93093,7 @@ rule Prikormka
 private rule InvisiMole_Blob {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/invisimole/invisimole.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/invisimole/invisimole.yar"
         description = "Detects InvisiMole blobs by magic values"
         author = "ESET Research"
         date = "2021-05-17"
@@ -93116,7 +93116,7 @@ rule apt_Windows_InvisiMole_SFX_Dropper {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/invisimole/invisimole.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/invisimole/invisimole.yar"
         description = "Detects trojanized InvisiMole files: patched RAR SFX droppers with added InvisiMole blobs (config encrypted XOR 2A at the end of a file)"
         author = "ESET Research"
         date = "2021-05-17"
@@ -93135,7 +93135,7 @@ rule apt_Windows_InvisiMole_SFX_Dropper {
 rule apt_Windows_InvisiMole_CPL_Loader {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/invisimole/invisimole.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/invisimole/invisimole.yar"
         description = "CPL loader"
         author = "ESET Research"
         date = "2021-05-17"
@@ -93160,7 +93160,7 @@ rule apt_Windows_InvisiMole_CPL_Loader {
 rule apt_Windows_InvisiMole_Wrapper_DLL {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/invisimole/invisimole.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/invisimole/invisimole.yar"
         description = "Detects InvisiMole wrapper DLL with embedded RC2CL and RC2FM backdoors, by export and resource names"
         author = "ESET Research"
         date = "2021-05-17"
@@ -93183,7 +93183,7 @@ rule apt_Windows_InvisiMole_DNS_Downloader {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/invisimole/invisimole.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/invisimole/invisimole.yar"
         description = "InvisiMole DNS downloader"
         author = "ESET Research"
         date = "2021-05-17"
@@ -93217,7 +93217,7 @@ rule apt_Windows_InvisiMole_RC2CL_Backdoor {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/invisimole/invisimole.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/invisimole/invisimole.yar"
         description = "InvisiMole RC2CL backdoor"
         author = "ESET Research"
         date = "2021-05-17"
@@ -93262,7 +93262,7 @@ rule apt_Windows_InvisiMole {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/invisimole/invisimole.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/invisimole/invisimole.yar"
         description = "InvisiMole magic values, keys and strings"
         author = "ESET Research"
         date = "2021-05-17"
@@ -93306,7 +93306,7 @@ rule apt_Windows_InvisiMole_C2 {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/invisimole/invisimole.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/invisimole/invisimole.yar"
         description = "InvisiMole C&C servers"
         author = "ESET Research"
         date = "2021-05-17"
@@ -93351,7 +93351,7 @@ rule keydnap_downloader
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/keydnap/keydnap.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/keydnap/keydnap.yar"
         description = "OSX/Keydnap Downloader"
         author = "Marc-Etienne M.Léveillé"
         date = "2016-07-06"
@@ -93372,7 +93372,7 @@ rule keydnap_backdoor_packer
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/keydnap/keydnap.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/keydnap/keydnap.yar"
         description = "OSX/Keydnap packed backdoor"
         author = "Marc-Etienne M.Léveillé"
         date = "2016-07-06"
@@ -93393,7 +93393,7 @@ rule keydnap_backdoor
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/keydnap/keydnap.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/keydnap/keydnap.yar"
         description = "Unpacked OSX/Keydnap backdoor"
         author = "Marc-Etienne M.Léveillé"
         date = "2016-07-06"
@@ -93414,7 +93414,7 @@ rule kobalos
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/kobalos/kobalos.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/kobalos/kobalos.yar"
         description = "Kobalos malware"
         author = "Marc-Etienne M.Léveillé"
         date = "2020-11-02"
@@ -93441,7 +93441,7 @@ rule kobalos
 rule kobalos_ssh_credential_stealer {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/kobalos/kobalos.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/kobalos/kobalos.yar"
         description = "Kobalos SSH credential stealer seen in OpenSSH client"
         author = "Marc-Etienne M.Léveillé"
         date = "2020-11-02"
@@ -93462,7 +93462,7 @@ private rule is_elf
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/moose/linux-moose.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/moose/linux-moose.yar"
     strings:
         $header = { 7F 45 4C 46 }
 
@@ -93474,7 +93474,7 @@ rule moose_1
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/moose/linux-moose.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/moose/linux-moose.yar"
         Author      = "Thomas Dupuy"
         Date        = "2015/04/21"
         Description = "Linux/Moose malware"
@@ -93513,7 +93513,7 @@ rule moose_2
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/moose/linux-moose.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/moose/linux-moose.yar"
         Author      = "Thomas Dupuy"
         Date        = "2016/10/02"
         Description = "Linux/Moose malware active since September 2015"
@@ -93549,7 +93549,7 @@ rule mozi_killswitch
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/mozi/mozi.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/mozi/mozi.yar"
         description = "Mozi botnet kill switch"
         author = "Ivan Besina"
         date = "2023-09-29"
@@ -93573,7 +93573,7 @@ rule mumblehard_packer
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/mumblehard/mumblehard_packer.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/mumblehard/mumblehard_packer.yar"
         description = "Mumblehard i386 assembly code responsible for decrypting Perl code"
         author = "Marc-Etienne M.Léveillé"
         date = "2015-04-07"
@@ -93593,7 +93593,7 @@ private rule PotaoDecoy
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/potao/PotaoNew.yara"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/potao/PotaoNew.yara"
     strings:
         $mz = { 4d 5a }
         $str1 = "eroqw11"
@@ -93612,7 +93612,7 @@ private rule PotaoDll
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/potao/PotaoNew.yara"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/potao/PotaoNew.yara"
     strings:
         $mz = { 4d 5a }
         
@@ -93642,7 +93642,7 @@ private rule PotaoUSB
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/potao/PotaoNew.yara"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/potao/PotaoNew.yara"
     strings:
         $mz = { 4d 5a }
         
@@ -93657,7 +93657,7 @@ private rule PotaoSecondStage
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/potao/PotaoNew.yara"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/potao/PotaoNew.yara"
     strings:
         $mz = { 4d 5a }
         // hash of CryptBinaryToStringA and CryptStringToBinaryA
@@ -93676,7 +93676,7 @@ rule Potao
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/potao/PotaoNew.yara"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/potao/PotaoNew.yara"
         Author      = "Anton Cherepanov"
         Date        = "2015/07/29"
         Description = "Operation Potao"
@@ -93692,7 +93692,7 @@ rule linux_rakos
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/rakos/rakos.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/rakos/rakos.yar"
         description = "Linux/Rakos.A executable"
         author = "Peter Kálnai"
         date = "2016-12-13"
@@ -93716,7 +93716,7 @@ rule cw_Windows_Redline_panel_tab_headers
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/redline/redline.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/redline/redline.yar"
         description = "Matches view headers in Redline Panel"
         author = "ESET Research"
         date = "2022-10-11"
@@ -93743,7 +93743,7 @@ rule cw_Windows_Redline_panel_distinctive_strings
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/redline/redline.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/redline/redline.yar"
         description = "Matches rare strings found in Redline panel"
         author = "ESET Research"
         date = "2022-10-11"
@@ -93767,7 +93767,7 @@ rule cw_Windows_Redline_panel_prompts
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/redline/redline.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/redline/redline.yar"
         description = "Matches prompt messages in Redline panel"
         author = "ESET Research"
         date = "2022-10-11"
@@ -93805,7 +93805,7 @@ rule cw_Windows_Redline_panel_status_message_strings
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/redline/redline.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/redline/redline.yar"
         description = "Matches error/success messages in Redline panel"
         author = "ESET Research"
         date = "2022-10-11"
@@ -93836,7 +93836,7 @@ rule cw_Windows_Redline_panel_commands
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/redline/redline.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/redline/redline.yar"
         description = "Matches commands and functionalities in Redline panel"
         author = "ESET Research"
         date = "2022-10-11"
@@ -93868,7 +93868,7 @@ rule SparklingGoblin_ChaCha20
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sparklinggoblin/SparklingGoblin.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sparklinggoblin/SparklingGoblin.yar"
         author = "ESET Research"
         copyright = "ESET Research"
         description = "SparklingGoblin ChaCha20 implementations"
@@ -94181,7 +94181,7 @@ rule SparklingGoblin_EtwEventWrite
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sparklinggoblin/SparklingGoblin.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sparklinggoblin/SparklingGoblin.yar"
         author = "ESET Research"
         copyright = "ESET Research"
         description = "SparklingGoblin EtwEventWrite patching"
@@ -94278,7 +94278,7 @@ rule SparklingGoblin_Mutex
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sparklinggoblin/SparklingGoblin.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sparklinggoblin/SparklingGoblin.yar"
         author = "ESET Research"
         copyright = "ESET Research"
         description = "SparklingGoblin ChaCha20 loaders mutexes"
@@ -94305,7 +94305,7 @@ rule SparklingGoblin_Mutex
 private rule ssh_client : sshdoor {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Signature to match the clean (or not) OpenSSH client (ssh)"
         author = "Marc-Etienne M.Leveille"
         email  = "leveille@eset.com"
@@ -94324,7 +94324,7 @@ private rule ssh_client : sshdoor {
 private rule ssh_daemon : sshdoor {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Signature to match the clean (or not) OpenSSH daemon (sshd)"
         author = "Marc-Etienne M.Leveille"
         email  = "leveille@eset.com"
@@ -94343,7 +94343,7 @@ private rule ssh_daemon : sshdoor {
 private rule ssh_add : sshdoor {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Signature to match the clean (or not) OpenSSH add (ssh-add)"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94362,7 +94362,7 @@ private rule ssh_add : sshdoor {
 private rule ssh_agent : sshdoor {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Signature to match the clean (or not) OpenSSH agent (ssh-agent)"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94380,7 +94380,7 @@ private rule ssh_agent : sshdoor {
 private rule ssh_askpass : sshdoor {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Signature to match the clean (or not) OpenSSH daemon (sshd)"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94399,7 +94399,7 @@ private rule ssh_askpass : sshdoor {
 private rule ssh_keygen : sshdoor {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Signature to match the clean (or not) OpenSSH keygen (ssh-keygen)"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94418,7 +94418,7 @@ private rule ssh_keygen : sshdoor {
 private rule ssh_keyscan : sshdoor {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Signature to match the clean (or not) OpenSSH keyscan (ssh-keyscan)"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94437,7 +94437,7 @@ private rule ssh_binary : sshdoor {
     meta:
         license = "BSD-2-Clause"
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Signature to match any clean (or not) SSH binary"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94449,7 +94449,7 @@ private rule ssh_binary : sshdoor {
 rule abafar {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Abafar family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94468,7 +94468,7 @@ rule abafar {
 rule akiva {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Akiva family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94486,7 +94486,7 @@ rule akiva {
 rule alderaan {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Alderaan family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94504,7 +94504,7 @@ rule alderaan {
 rule ando {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Ando family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94526,7 +94526,7 @@ rule ando {
 rule anoat {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Anoat family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94544,7 +94544,7 @@ rule anoat {
 rule batuu {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Batuu family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94563,7 +94563,7 @@ rule batuu {
 rule bespin {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Bespin family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94583,7 +94583,7 @@ rule bespin {
 rule bonadan {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Bonadan family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94606,7 +94606,7 @@ rule bonadan {
 rule borleias {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Borleias family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94624,7 +94624,7 @@ rule borleias {
 rule chandrila {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Chandrila family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94643,7 +94643,7 @@ rule chandrila {
 rule coruscant {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Coruscant family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94663,7 +94663,7 @@ rule coruscant {
 rule endor {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Endor family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94682,7 +94682,7 @@ rule endor {
 rule jakuu {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Jakuu family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94706,7 +94706,7 @@ rule jakuu {
 rule kamino {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Kamino family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94735,7 +94735,7 @@ rule kamino {
 rule kessel {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Kessel family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94762,7 +94762,7 @@ rule kessel {
 rule mimban {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Mimban family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94785,7 +94785,7 @@ rule mimban {
 rule ondaron {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Ondaron family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94804,7 +94804,7 @@ rule ondaron {
 rule polis_massa {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Polis Massa family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94822,7 +94822,7 @@ rule polis_massa {
 rule quarren {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/sshdoor/sshdoor.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/sshdoor/sshdoor.yar"
         description = "Rule to detect Quarren family"
         author = "Hugo Porcher"
         email  = "hugo.porcher@eset.com"
@@ -94841,7 +94841,7 @@ rule beds_plugin {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/stantinko/stantinko.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/stantinko/stantinko.yar"
         Author      = "Frédéric Vachon"
         Date        = "2017-07-17"
         Description = "Stantinko BEDS' plugins"
@@ -94862,7 +94862,7 @@ rule beds_dropper {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/stantinko/stantinko.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/stantinko/stantinko.yar"
         Author      = "Frédéric Vachon"
         Date        = "2017-07-17"
         Description = "BEDS dropper"
@@ -94880,7 +94880,7 @@ rule facebook_bot {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/stantinko/stantinko.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/stantinko/stantinko.yar"
         Author      = "Frédéric Vachon"
         Date        = "2017-07-17"
         Description = "Stantinko's Facebook bot"
@@ -94915,7 +94915,7 @@ rule pds_plugins {
  
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/stantinko/stantinko.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/stantinko/stantinko.yar"
         Author      = "Frédéric Vachon"
         Date        = "2017-07-17"
         Description = "Stantinko PDS' plugins"
@@ -94947,7 +94947,7 @@ rule stantinko_pdb {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/stantinko/stantinko.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/stantinko/stantinko.yar"
         Author      = "Frédéric Vachon"
         Date        = "2017-07-17"
         Description = "Stantinko malware family PDB path"
@@ -94967,7 +94967,7 @@ rule stantinko_droppers {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/stantinko/stantinko.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/stantinko/stantinko.yar"
         Author      = "Marc-Etienne M.Léveillé"
         Date        = "2017-07-17"
         Description = "Stantinko droppers"
@@ -94991,7 +94991,7 @@ rule stantinko_d3d {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/stantinko/stantinko.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/stantinko/stantinko.yar"
         Author      = "Marc-Etienne M.Léveillé"
         Date        = "2017-07-17"
         Description = "Stantinko d3dadapter component"
@@ -95010,7 +95010,7 @@ rule stantinko_ihctrl32 {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/stantinko/stantinko.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/stantinko/stantinko.yar"
         Author      = "Marc-Etienne M.Léveillé"
         Date        = "2017-07-17"
         Description = "Stantinko ihctrl32 component"
@@ -95034,7 +95034,7 @@ rule stantinko_wsaudio {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/stantinko/stantinko.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/stantinko/stantinko.yar"
         Author      = "Marc-Etienne M.Léveillé"
         Date        = "2017-07-17"
         Description = "Stantinko wsaudio component"
@@ -95060,7 +95060,7 @@ rule stantinko_ghstore {
 
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/stantinko/stantinko.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/stantinko/stantinko.yar"
         Author      = "Marc-Etienne M.Léveillé"
         Date        = "2017-07-17"
         Description = "Stantinko ghstore component"
@@ -95084,7 +95084,7 @@ rule apt_Windows_TA410_Tendyron_dropper
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "TA410 Tendyron Dropper"
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95107,7 +95107,7 @@ rule apt_Windows_TA410_Tendyron_installer
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "TA410 Tendyron Installer"
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95129,7 +95129,7 @@ rule apt_Windows_TA410_Tendyron_Downloader
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "TA410 Tendyron Downloader"
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95165,7 +95165,7 @@ rule apt_Windows_TA410_X4_strings
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches various strings found in TA410 X4"
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95185,7 +95185,7 @@ rule apt_Windows_TA410_X4_hash_values
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches X4 hash function found in TA410 X4"
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95211,7 +95211,7 @@ rule apt_Windows_TA410_X4_hash_fct
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches X4 hash function found in TA410 X4"
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95251,7 +95251,7 @@ rule apt_Windows_TA410_LookBack_decryption
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches encryption/decryption function used by LookBack."
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95320,7 +95320,7 @@ rule apt_Windows_TA410_LookBack_loader
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches the modified function in LookBack libcurl loader."
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95377,7 +95377,7 @@ rule apt_Windows_TA410_LookBack_strings
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches multiple strings and export names in TA410 LookBack."
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95401,7 +95401,7 @@ rule apt_Windows_TA410_LookBack_HTTP
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches LookBack's hardcoded HTTP request"
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95421,7 +95421,7 @@ rule apt_Windows_TA410_LookBack_magic
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches message header creation in LookBack."
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95451,7 +95451,7 @@ rule apt_Windows_TA410_FlowCloud_loader_strings
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches various strings found in TA410 FlowCloud first stage."
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95491,7 +95491,7 @@ rule apt_Windows_TA410_FlowCloud_header_decryption
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches the function used to decrypt resources headers in TA410 FlowCloud"
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95574,7 +95574,7 @@ rule apt_Windows_TA410_FlowCloud_dll_hijacking_strings
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches filenames inside TA410 FlowCloud malicious DLL."
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95597,7 +95597,7 @@ rule apt_Windows_TA410_FlowCloud_malicious_dll_antianalysis
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches anti-analysis techniques used in TA410 FlowCloud hijacking DLL."
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95634,7 +95634,7 @@ rule apt_Windows_TA410_FlowCloud_pdb
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches PDB paths found in TA410 FlowCloud."
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95651,7 +95651,7 @@ rule apt_Windows_TA410_FlowCloud_shellcode_decryption
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches the decryption function used in TA410 FlowCloud self-decrypting DLL"
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95701,7 +95701,7 @@ rule apt_Windows_TA410_FlowCloud_fcClient_strings
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Strings found in fcClient/rescure.dat module."
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95727,7 +95727,7 @@ rule apt_Windows_TA410_FlowCloud_fcClientDll_strings
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Strings found in fcClientDll/responsor.dat module."
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95759,7 +95759,7 @@ rule apt_Windows_TA410_Rootkit_strings
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Strings found in TA410's Rootkit"
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95789,7 +95789,7 @@ rule apt_Windows_TA410_FlowCloud_v5_resources
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches sequence of PE resource IDs found in TA410 FlowCloud version 5.0.2"
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95814,7 +95814,7 @@ rule apt_Windows_TA410_FlowCloud_v4_resources
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/ta410/ta410.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/ta410/ta410.yar"
         description = "Matches sequence of PE resource IDs found in TA410 FlowCloud version 4.1.3"
         reference = "https://www.welivesecurity.com/"
         source = "https://github.com/eset/malware-ioc/"
@@ -95837,7 +95837,7 @@ rule carbon_metadata
 {
   meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/turla/carbon.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/turla/carbon.yar"
     author      = "ESET Research"
     date        = "2017-03-30"
     description = "Turla Carbon malware"
@@ -95856,7 +95856,7 @@ rule carbon_metadata
 rule Gazer_certificate_subject {
   meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/turla/gazer.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/turla/gazer.yar"
     author      = "ESET Research"
     date        = "2017-08-30"
     description = "Turla Gazer malware"
@@ -95874,7 +95874,7 @@ rule Gazer_certificate
 {
   meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/turla/gazer.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/turla/gazer.yar"
     author      = "ESET Research"
     date        = "2017-08-30"
     description = "Turla Gazer malware"
@@ -95895,7 +95895,7 @@ rule Gazer_logfile_name
 {
   meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/turla/gazer.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/turla/gazer.yar"
     author      = "ESET Research"
     date        = "2017-08-30"
     description = "Turla Gazer malware"
@@ -95916,7 +95916,7 @@ rule Gazer_logfile_name
 rule turla_outlook_filenames {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/turla/turla-outlook.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/turla/turla-outlook.yar"
         author      = "ESET Research"
         date        = "22-08-2018"
         description = "Turla Outlook filenames"
@@ -95935,7 +95935,7 @@ rule turla_outlook_filenames {
 rule turla_outlook_log {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/turla/turla-outlook.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/turla/turla-outlook.yar"
         author      = "ESET Research"
         date        = "22-08-2018"
         description = "First bytes of the encrypted Turla Outlook logs"
@@ -95953,7 +95953,7 @@ rule turla_outlook_log {
 rule turla_outlook_exports {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/turla/turla-outlook.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/turla/turla-outlook.yar"
         author      = "ESET Research"
         date        = "22-08-2018"
         description = "Export names of Turla Outlook Malware"
@@ -95973,7 +95973,7 @@ rule turla_outlook_exports {
 rule turla_outlook_pdf {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/turla/turla-outlook.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/turla/turla-outlook.yar"
         author      = "ESET Research"
         date        = "22-08-2018"
         description = "Detect PDF documents generated by Turla Outlook malware"
@@ -95995,7 +95995,7 @@ rule turla_outlook_pdf {
 rule outlook_misty1 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/turla/turla-outlook.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/turla/turla-outlook.yar"
         author      = "ESET Research"
         date        = "22-08-2018"
         description = "Detects the Turla MISTY1 implementation"             
@@ -96022,7 +96022,7 @@ rule Ebury_v1_7_crypto
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/windigo/ebury.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/windigo/ebury.yar"
         description = "This rule detects the strings decryption routine in Ebury v1.7 and v1.8"
         author = "Marc-Etienne M.Léveillé <leveille@eset.com>"
         copyright = "ESET, spol. s r.o."
@@ -96067,7 +96067,7 @@ rule onimiki
 {
   meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/windigo/windigo-onimiki.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/windigo/windigo-onimiki.yar"
     description = "Linux/Onimiki malicious DNS server"
     malware = "Linux/Onimiki"
     operation = "Windigo"
@@ -96098,7 +96098,7 @@ rule skip20_sqllang_hook
 {
     meta:
         tueri_source = "eset"
-        tueri_source_url = "https://github.com/eset/malware-ioc/blob/1889c1d8eecdf4cf2b4e936a380d5d8ceceda281/winnti_group/skip20_sqllang_hook.yar"
+        tueri_source_url = "https://github.com/eset/malware-ioc/blob/b32ec0c4fba9c45421d72749fe09ae8b703d318f/winnti_group/skip20_sqllang_hook.yar"
     author      = "Mathieu Tartare <mathieu.tartare@eset.com>"
     date        = "21-10-2019"
     description = "YARA rule to detect if a sqllang.dll version is targeted by skip-2.0. Each byte pattern corresponds to a function hooked by skip-2.0. If $1_0 or $1_1 match, it is probably targeted as it corresponds to the hook responsible for bypassing the authentication."
@@ -192539,7 +192539,7 @@ rule backdoor_win_interlock_powershell_backdoor {
 	meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/Interlock/interlock.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/Interlock/interlock.yar"
     	id = "678827c2-9416-417b-98c3-6e22010bb541"
     	version = "1.0"
     	malware = "Interlock RAT"
@@ -192561,7 +192561,7 @@ rule crypter_win_InterLock_resources {
 	meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/Interlock/interlock.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/Interlock/interlock.yar"
     	id = "9b9fdb90-4227-4bd1-a7a8-6b4cef71ee44"
     	version = "1.0"
     	malware = "InterLock"
@@ -192582,7 +192582,7 @@ rule Interlock_ClickFix_PowerShell_loader {
 	meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/Interlock/interlock.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/Interlock/interlock.yar"
     	id = "78e02729-d926-4600-affc-6e249e90ce19"
     	version = "1.0"
     	intrusion_set = "Interlock"
@@ -192604,7 +192604,7 @@ rule crypter_win_interlock_keywords_nov24 {
 	meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/Interlock/interlock.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/Interlock/interlock.yar"
 		id = "ae3905ee-046b-415e-b83c-9e5d07d6b443"
 		version = "1.0"
         intrusion_set = "Interlock ransomware operators"
@@ -192655,7 +192655,7 @@ rule apt_MuddyWater_MuddyRot_strings {
   meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/MuddyWater/yara/apt_MuddyWater_MuddyRot_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/MuddyWater/yara/apt_MuddyWater_MuddyRot_strings.yar"
         id = "f7bc195a-0e60-4495-b78a-78f101543700"
         version = "1.0"
         malware = "MuddyRot"
@@ -192696,7 +192696,7 @@ rule apt_MuddyWater_malicious_pdf {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/MuddyWater/yara/apt_MuddyWater_malicious_pdf.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/MuddyWater/yara/apt_MuddyWater_malicious_pdf.yar"
         id = "77983aea-47cb-4436-b773-faf7be430339"
         version = "1.0"
         intrusion_set = "MuddyWater"
@@ -192717,7 +192717,7 @@ rule infostealer_win_acrstealer_str {
 	meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/acrstealer/infostealer_acrstealer_apr24.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/acrstealer/infostealer_acrstealer_apr24.yar"
 		malware = "ACR Stealer"
 		description = "Finds ACR Stealer standalone samples based on specific strings."
 		source = "Sekoia.io"
@@ -192748,7 +192748,7 @@ rule apt_misp_apt31_orb_2021 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/apt31/yara_rules/apt_misp_apt31_orb_2021.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/apt31/yara_rules/apt_misp_apt31_orb_2021.yar"
         description = "Detects APT31 ORB implant"
         version = "1.0"
         creation_date = "2021-10-11"
@@ -192774,7 +192774,7 @@ rule unk_apt31_tsh_2021 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/apt31/yara_rules/unk_apt31_tsh_2021.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/apt31/yara_rules/unk_apt31_tsh_2021.yar"
         description = "Detect APT31-linked TSH sample. This rule is quite specific with the $s3 string. We would advise removing this string to cover other TSH samples."
         version = "1.0"
         creation_date = "2021-10-11"
@@ -192804,7 +192804,7 @@ rule infostealer_win_aurora {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/aurora/yara_rules/infostealer_aurora.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/aurora/yara_rules/infostealer_aurora.yar"
         malware = "Aurora"
         description = "Finds Aurora samples based on characteristic strings"
         source = "SEKOIA.IO"
@@ -192842,7 +192842,7 @@ rule infostealer_win_bluefox {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/bluefox/yara_rules/infostealer_bluefox.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/bluefox/yara_rules/infostealer_bluefox.yar"
         malware = "BlueFox"
         description = "Find BlueFox Stealer v2 samples based on the specific strings embed in the executable files"
         source = "SEKOIA.IO"
@@ -192869,7 +192869,7 @@ rule phishing_errtraffic_compromised_wordpress_javascript {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/errtraffic/yara_rules/infrastructure_errtraffic_compromised_wordpress_javascript.yara"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/errtraffic/yara_rules/infrastructure_errtraffic_compromised_wordpress_javascript.yara"
         description = "Compromised WordPress HTML embedding ErrTraffic initial script"
         source = "Sekoia.io"
         creation_date = "2026-04-24"
@@ -192897,7 +192897,7 @@ rule phishing_eviltokens_phishing_page {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/eviltokens/yara_rules/phishing_eviltokens_phishing_pages.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/eviltokens/yara_rules/phishing_eviltokens_phishing_pages.yar"
         malware = "EvilTokens"
         description = "Find EvilTokens device code phishing pages based on characteristic strings"
         source = "Sekoia.io"
@@ -192929,7 +192929,7 @@ rule loader_fakebat_initial_powershell_may24 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/fakebat/loader_fakebat_initial_powershell_may24.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/fakebat/loader_fakebat_initial_powershell_may24.yar"
         malware = "FakeBat"
         description = "Finds FakeBat initial PowerShell script downloading and executing the next-stage payload."
         source = "Sekoia.io"
@@ -192949,7 +192949,7 @@ rule loader_fakebat_powershell_fingerprint_may24 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/fakebat/loader_fakebat_powershell_fingerprint_may24.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/fakebat/loader_fakebat_powershell_fingerprint_may24.yar"
         malware = "FakeBat"
         description = "Finds FakeBat PowerShell script fingerprinting the infected host."
         source = "Sekoia.io"
@@ -192976,7 +192976,7 @@ rule apt_GAMAREDON_HTMLSmuggling_Attachment {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/gamaredon/yara.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/gamaredon/yara.yar"
         id = "a39b6e67-9327-4c5b-902a-b9853cfefc8e"
         version = "1.0"
         intrusion_set = "Gamaredon"
@@ -192998,7 +192998,7 @@ rule apt_GAMAREDON_HTMLSmuggling_Attachment_stage2 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/gamaredon/yara.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/gamaredon/yara.yar"
         id = "e82335ea-48d5-409c-a270-cfd5a2197c44"
         version = "1.0"
         intrusion_set = "Gamaredon"
@@ -193020,7 +193020,7 @@ rule apt_Gamaredon_GammaLoad_MaliciousLNK {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/gamaredon/yara.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/gamaredon/yara.yar"
         id = "2612e6c6-0bda-4bfa-a840-aa0a0b4c945b"
         version = "1.0"
         malware = "GammaLoad"
@@ -193042,7 +193042,7 @@ rule apt_Gamaredon_LNKs_farl139_hostname {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/gamaredon/yara.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/gamaredon/yara.yar"
         id = "f8bb2e6b-e544-46b0-b61b-048fe84e1100"
         version = "1.0"
         intrusion_set = "Gamaredon"
@@ -193062,7 +193062,7 @@ rule infrastructure_iclickfix_cluster_ic_tracker_html_lure {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/iclickfix/yara_rules/infrastructure_iclickfix_cluster_ic_tracker_html_lure.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/iclickfix/yara_rules/infrastructure_iclickfix_cluster_ic_tracker_html_lure.yar"
         description = "Find the HTML lure used by the IClickFix cluster, impersonating Cloudflare Turnstile CAPTCHA"
         source = "Sekoia.io"
         reference = "https://blog.sekoia.io/meet-iclickfix-a-widespread-wordpress-targeting-framework-using-the-clickfix-tactic/"
@@ -193096,7 +193096,7 @@ rule infrastructure_iclickfix_cluster_ic_tracker_js_javascript1 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/iclickfix/yara_rules/infrastructure_iclickfix_cluster_ic_tracker_js_javascript1.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/iclickfix/yara_rules/infrastructure_iclickfix_cluster_ic_tracker_js_javascript1.yar"
         description = "Find the first obfuscated JavaScript of the IClickFix cluster, that contacts the .php?data= URL to download the second JavaScript"
         source = "Sekoia.io"
         reference = "https://blog.sekoia.io/meet-iclickfix-a-widespread-wordpress-targeting-framework-using-the-clickfix-tactic/" 
@@ -193122,7 +193122,7 @@ rule infrastructure_iclickfix_cluster_ic_tracker_js_javascript2 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/iclickfix/yara_rules/infrastructure_iclickfix_cluster_ic_tracker_js_javascript2.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/iclickfix/yara_rules/infrastructure_iclickfix_cluster_ic_tracker_js_javascript2.yar"
         description = "Find the second JavaScript of the IClickFix cluster, that contacts the .php?page= URL to download the ClickFix lure"
         source = "Sekoia.io"
         reference = "https://blog.sekoia.io/meet-iclickfix-a-widespread-wordpress-targeting-framework-using-the-clickfix-tactic/" 
@@ -193149,7 +193149,7 @@ rule infrastructure_iclickfix_cluster_ic_tracker_js_wordpress {
    meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/iclickfix/yara_rules/infrastructure_iclickfix_cluster_ic_tracker_js_wordpress.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/iclickfix/yara_rules/infrastructure_iclickfix_cluster_ic_tracker_js_wordpress.yar"
        description = "Find WordPress HTML compromised by the IClickFix cluster, that injects the ic-tracker-js HTML tag"
        source = "Sekoia.io"
        reference = "https://blog.sekoia.io/meet-iclickfix-a-widespread-wordpress-targeting-framework-using-the-clickfix-tactic/" 
@@ -193168,7 +193168,7 @@ rule infostealer_win_mars_stealer_early_version {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/marsstealer/yara_rules/infostealer_marsstealer_early_version.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/marsstealer/yara_rules/infostealer_marsstealer_early_version.yar"
         description = "Identifies samples of Mars Stealer early version based on opcodes of the function loading obfuscated strings."
         source = "SEKOIA.IO"
         reference = "https://blog.sekoia.io/mars-a-red-hot-information-stealer/"
@@ -193206,7 +193206,7 @@ rule infostealer_win_mars_stealer_llcppc {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/marsstealer/yara_rules/infostealer_marsstealer_llcppc.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/marsstealer/yara_rules/infostealer_marsstealer_llcppc.yar"
         description = "Identifies samples of Mars Stealer based on the PE section name LLCPPC."
         source = "SEKOIA.IO"
         reference = "https://blog.sekoia.io/mars-a-red-hot-information-stealer/"
@@ -193223,7 +193223,7 @@ rule infostealer_win_mars_stealer_xor_routine {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/marsstealer/yara_rules/infostealer_marsstealer_xor_routine.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/marsstealer/yara_rules/infostealer_marsstealer_xor_routine.yar"
         description = "Identifies samples of Mars Stealer based on the XOR deobfuscation routine."
         source = "SEKOIA.IO"
         reference = "https://blog.sekoia.io/mars-a-red-hot-information-stealer/"
@@ -193241,7 +193241,7 @@ rule apt_nobelium_b64_to_Uint8Array {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/nobelium/yara_rules/apt_nobelium_b64_to_Uint8Array.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/nobelium/yara_rules/apt_nobelium_b64_to_Uint8Array.yar"
         id = "66c9b00b-f021-4115-b9ec-d1e1f491ce72"
         description = "Detect Base64 decode to Uint8Array used in NOBELIUM HTML files"
         hash = "3d18bc4bfe1ec7b6b73a3fb39d490b64"
@@ -193265,7 +193265,7 @@ rule apt_nobelium_cs_loader_obfuscation {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/nobelium/yara_rules/apt_nobelium_cs_loader_obfuscation.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/nobelium/yara_rules/apt_nobelium_cs_loader_obfuscation.yar"
         id = "5f21b031-3dc1-4dad-b775-6099bfcb0472"
         version = "1.0"
         description = "Detect obfuscated CobaltStrike loaders used by NOBELIUM"
@@ -193290,7 +193290,7 @@ rule apt_nobelium_hta_in_iso {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/nobelium/yara_rules/apt_nobelium_hta_in_iso.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/nobelium/yara_rules/apt_nobelium_hta_in_iso.yar"
         id = "874ab41b-5c60-4303-8776-e1c10313a401"
         description = "Matches ISO file embedding HTA"
         hash = "d4fdf63d88da2d59569bb621b18bf5e4"
@@ -193313,7 +193313,7 @@ rule apt_nobelium_html_smuggling_iso {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/nobelium/yara_rules/apt_nobelium_html_smuggling_iso.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/nobelium/yara_rules/apt_nobelium_html_smuggling_iso.yar"
         id = "9bd5b626-8ea3-4607-a858-58deff18396c"
         version = "1.0"
         description = "Detect HTML smuggling with ISO"
@@ -193339,7 +193339,7 @@ rule apt_nobelium_powsershell_reg_loader_decoded {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/nobelium/yara_rules/apt_nobelium_powsershell_reg_loader_decoded.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/nobelium/yara_rules/apt_nobelium_powsershell_reg_loader_decoded.yar"
         id = "c8ee9c40-fa28-4b9a-98e8-88ccc4a16091"
         description = "Matches the decoded version of the Powershell loader stored in the registry"
         version = "1.0"
@@ -193361,7 +193361,7 @@ rule apt_nobelium_hta_reg_dropper {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/nobelium/yara_rules/rule apt_nobelium_hta_reg_dropper.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/nobelium/yara_rules/rule apt_nobelium_hta_reg_dropper.yar"
         id = "9f6a2154-c33a-4c38-9667-7479bf49c310"
         description = "Matches HTA dropper file used by NOBELIUM and ISO files containing it"
         hash = "054940ba8908b9e11f57ee081d1140cb"
@@ -193392,7 +193392,7 @@ rule infostealer_win_stealc_behaviour {
 	meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/stealc/yara_rules/infostealer_stealc_behavior.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/stealc/yara_rules/infostealer_stealc_behavior.yar"
 		malware = "Stealc"
 		description = "Find Stealc sample based characteristic behaviors"
 		source = "SEKOIA.IO"
@@ -193416,7 +193416,7 @@ rule infostealer_win_stealc_standalone {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/IOCs/stealc/yara_rules/infostealer_stealc_standalone.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/IOCs/stealc/yara_rules/infostealer_stealc_standalone.yar"
         malware = "Stealc"
         description = "Find standalone Stealc sample based on decryption routine or characteristic strings"
         source = "SEKOIA.IO"
@@ -193443,7 +193443,7 @@ rule apt37_rokrat_macho {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt37_rokrat_macho.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt37_rokrat_macho.yar"
         id = "c54fb9ae-85fa-4c36-bab9-6c6d989262ba"
         version = "1.0"
         description = "Detects Public key of Macho samples of RokRAT"
@@ -193468,7 +193468,7 @@ rule apt_37_chinotto {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_37_chinotto.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_37_chinotto.yar"
         id = "eff8fd11-dc7a-4011-b083-181d0cca8790"
         version = "1.0"
         description = "Detects obfuscation and string of APT37 stealer"
@@ -193522,7 +193522,7 @@ rule apt_3cx_payload_stealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_3cx_payload_stealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_3cx_payload_stealer.yar"
         id = "1ca0605d-101f-4d1d-a476-9dfd93e74b4c"
         version = "1.0"
         description = "Detects stealer used in 3CX campaign"
@@ -193546,7 +193546,7 @@ rule apt_agent_racoon_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_agent_racoon_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_agent_racoon_strings.yar"
         id = "ec89f1db-0ba8-48c8-8c1a-c38c410f3e39"
         version = "1.0"
         description = "Detects Agent Racoon used by CL-STA-0002"
@@ -193574,7 +193574,7 @@ rule apt_andariel_dorarat_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_andariel_dorarat_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_andariel_dorarat_strings.yar"
         id = "30388291-a287-489f-a060-c90a16cda217"
         version = "1.0"
         description = "Detects Dora RAT based on strings"
@@ -193597,7 +193597,7 @@ rule apt_andariel_keylogger_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_andariel_keylogger_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_andariel_keylogger_strings.yar"
         id = "59e94bee-9bd4-4f72-9358-858956bb4787"
         version = "1.0"
         description = "Detects one of the Andariel keylogger"
@@ -193620,7 +193620,7 @@ rule apt_andariel_nestdoor_variants_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_andariel_nestdoor_variants_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_andariel_nestdoor_variants_strings.yar"
         id = "dcfc48ad-f17b-4224-912b-b01740080fea"
         version = "1.0"
         description = "Detects Nestdoor based on (weak) strings"
@@ -193645,7 +193645,7 @@ rule apt_andariel_siennablue {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_andariel_siennablue.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_andariel_siennablue.yar"
         id = "ab3f8b49-0851-47a8-ac77-98d4e26f448e"
         version = "1.0"
         description = "Detects SiennaBlue based routine names"
@@ -193669,7 +193669,7 @@ rule apt_apt10_hui_loader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt10_hui_loader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt10_hui_loader.yar"
         id = "97d17052-80d0-4f8e-8b3a-2e0d622522a9"
         version = "1.0"
         description = "Specific string for HUI Loader"
@@ -193690,7 +193690,7 @@ rule apt_apt28_document_phishing_webpage {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt28_document_phishing_webpage.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt28_document_phishing_webpage.yar"
         id = "585a8e23-c302-41d3-938f-eda60c82ef28"
         version = "1.0"
         description = "Detects APT28 document phishing webpage"
@@ -193716,7 +193716,7 @@ rule apt_apt28_htmlsmuggling {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt28_htmlsmuggling.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt28_htmlsmuggling.yar"
         id = "2e20c992-d971-4c0f-99b3-a7d528c7055a"
         version = "1.0"
         reference = "https://www.zscaler.com/blogs/security-research/steal-it-campaign"
@@ -193737,7 +193737,7 @@ rule apt_apt28_htmlsmuggling_disclosing_ip {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt28_htmlsmuggling_disclosing_ip.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt28_htmlsmuggling_disclosing_ip.yar"
         id = "57adc227-2b72-457e-a786-97ca1a7300d8"
         version = "1.0"
         reference = "https://www.zscaler.com/blogs/security-research/steal-it-campaign"
@@ -193759,7 +193759,7 @@ rule apt_apt28_powershell_ntlm_stealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt28_powershell_ntlm_stealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt28_powershell_ntlm_stealer.yar"
         id = "3fb5c472-6b1c-490e-b38f-4d4f1c472f43"
         version = "1.0"
         description = "Detects the NTLM Stealer used by APT28 against UA energy sector"
@@ -193782,7 +193782,7 @@ rule apt_apt28_ukrnet_phishing_page {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt28_ukrnet_phishing_page.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt28_ukrnet_phishing_page.yar"
         id = "053158d8-aac0-486f-8432-834a06f41ed2"
         version = "1.0"
         description = "Detects APT28 Phishing page"
@@ -193810,7 +193810,7 @@ rule apt_apt28_wayzgoose_exploit_string {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt28_wayzgoose_exploit_string.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt28_wayzgoose_exploit_string.yar"
         id = "23d9e09e-202c-47f5-abf7-6b5085e44400"
         version = "1.0"
         description = "Detects APT28's Wayzgoose exploit strings"
@@ -193834,7 +193834,7 @@ rule apt_apt29_malicious_rdp_file {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt29_malicious_rdp_file.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt29_malicious_rdp_file.yar"
         id = "a7b092b5-53a1-4638-a6c1-733d3f063139"
         version = "1.0"
         description = "Detects malicious RDP files"
@@ -193864,7 +193864,7 @@ rule apt_apt29_quarterrig {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt29_quarterrig.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt29_quarterrig.yar"
         id = "e370ed7e-5e12-4add-95f3-3773ea8e2d03"
         version = "1.0"
         description = "Detects QUARTERRIG"
@@ -193886,7 +193886,7 @@ rule apt_apt29_wineloader_malicious_hta {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt29_wineloader_malicious_hta.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt29_wineloader_malicious_hta.yar"
         id = "5a17d854-0564-4830-a0e5-7867b99716c2"
         version = "1.0"
         description = "Detects malicious HTA used by APT29 to drop Wineloader"
@@ -193908,7 +193908,7 @@ rule apt_apt29_wineloader_malicious_pdf {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt29_wineloader_malicious_pdf.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt29_wineloader_malicious_pdf.yar"
         id = "b1db731e-471e-493a-b76c-38d2808ccac9"
         version = "1.0"
         description = "Detects malicious PDF used by APT29 to drop Wineloader"
@@ -193933,7 +193933,7 @@ rule apt_apt31_rekoobe {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt31_rekoobe.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt31_rekoobe.yar"
         id = "b1461a72-76ce-4cc5-ac84-3cc87454d288"
         version = "1.0"
         description = "Find Rekoobe sample via Trend Elf Hash (telfhash)"
@@ -193950,7 +193950,7 @@ rule apt_apt33_falsefont {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt33_falsefont.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt33_falsefont.yar"
         id = "d77c1f5b-9898-456f-954a-ac1f0907a2ba"
         version = "1.0"
         description = "FalseFont backdoor"
@@ -193992,7 +193992,7 @@ rule apt_apt33_tickler {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt33_tickler.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt33_tickler.yar"
         id = "e9ecf678-350c-47d2-ab4c-522974c70a45"
         version = "1.0"
         description = "Detects APT33 Tickler malware"
@@ -194012,7 +194012,7 @@ rule apt_apt35_iisraid_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt35_iisraid_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt35_iisraid_strings.yar"
         id = "ee42f406-0c7e-4385-9098-409611dbe0a5"
         version = "1.0"
         description = "Detects APT35s ISSRaid implant"
@@ -194035,7 +194035,7 @@ rule apt_apt37_chinotto_powershell_variant {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt37_chinotto_powershell_variant.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt37_chinotto_powershell_variant.yar"
         id = "fa42b225-58fe-4e00-b84b-df37491d8fdd"
         version = "1.0"
         description = "Detects APT37 Chinotto Powershell Variant"
@@ -194059,7 +194059,7 @@ rule apt_apt37_malicious_hta_file {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt37_malicious_hta_file.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt37_malicious_hta_file.yar"
         id = "22a98c27-8ff4-4760-b505-f8eacf4dabda"
         version = "1.0"
         description = "Detects malicious APT37 files"
@@ -194083,7 +194083,7 @@ rule apt_apt41_javascript_dropper {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt41_javascript_dropper.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt41_javascript_dropper.yar"
         id = "fde70806-af50-4706-9daf-d39ad0564fc7"
         version = "1.0"
         description = "Detects Earth Lusca JS dropper"
@@ -194108,7 +194108,7 @@ rule apt_apt41_keyplug_dropper {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt41_keyplug_dropper.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt41_keyplug_dropper.yar"
         id = "b6740371-c4c3-437e-8235-0bd4f7b9c3f5"
         version = "1.0"
         description = "Detects a dropper used by keyplug"
@@ -194132,7 +194132,7 @@ rule apt_apt41_powershell_collection_script {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt41_powershell_collection_script.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt41_powershell_collection_script.yar"
         id = "55b6cc3e-24b2-4faa-a7fb-b4203a8e6d83"
         version = "1.0"
         description = "Detects PowerShell collection script"
@@ -194155,7 +194155,7 @@ rule apt_apt41_powershell_exfiltration_script {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt41_powershell_exfiltration_script.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt41_powershell_exfiltration_script.yar"
         id = "9a15f845-c0af-4f1c-a033-b4f40232dc0d"
         version = "1.0"
         description = "Detects PowerShell exfiltration script"
@@ -194177,7 +194177,7 @@ rule apt_apt_k_47_orpcbackdoor {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt_k_47_orpcbackdoor.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt_k_47_orpcbackdoor.yar"
         id = "9768371d-763f-45df-b727-ccda97501aaa"
         version = "1.0"
         description = "Detects ORPCBackdoor used by APT-K-47"
@@ -194201,7 +194201,7 @@ rule apt_apt_k_47_walkershell {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_apt_k_47_walkershell.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_apt_k_47_walkershell.yar"
         id = "201f8415-32d4-4af1-ba80-734554ced728"
         version = "1.0"
         description = "Detects WalkerShell used by APT-K-47"
@@ -194225,7 +194225,7 @@ rule apt_aptc36_vbs_maldoc {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_aptc36_vbs_maldoc.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_aptc36_vbs_maldoc.yar"
         id = "f0ca061f-e94b-4f70-bbd1-8a15193652d3"
         version = "1.0"
         description = "Find VBS file used by the threat actor APT-C-36"
@@ -194252,7 +194252,7 @@ rule apt_aptc60_downloader_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_aptc60_downloader_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_aptc60_downloader_strings.yar"
         id = "02fd6d5b-7211-46cc-bcff-ab5d78e459c0"
         version = "1.0"
         description = "Detects a simple downloader abusing wlrmdr.exe and used by APT-C-60"
@@ -194276,7 +194276,7 @@ rule apt_aptk47_asyncshell {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_aptk47_asyncshell.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_aptk47_asyncshell.yar"
         id = "2d009cf4-e30e-406d-8860-03b37a396ffa"
         version = "1.0"
         description = "Detects APT-K-47's Asyncshell"
@@ -194304,7 +194304,7 @@ rule apt_aptk47_maliciouslnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_aptk47_maliciouslnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_aptk47_maliciouslnk.yar"
         id = "2ccc8777-26fe-4018-9646-4ea91394fe78"
         version = "1.0"
         description = "Detects APT-K-47 malicious LNK"
@@ -194326,7 +194326,7 @@ rule apt_aridviper_rustsysjoker {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_aridviper_rustsysjoker.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_aridviper_rustsysjoker.yar"
         id = "14ff3f76-0371-4b45-9864-bf69c74e60aa"
         version = "1.0"
         description = "Detects Rust Sysjoker variant via PDB path or key and Rust string"
@@ -194348,7 +194348,7 @@ rule apt_backdoordiplomaty_custommerlinagent_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_backdoordiplomaty_custommerlinagent_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_backdoordiplomaty_custommerlinagent_strings.yar"
         id = "965693ba-93b8-4c52-9292-957884411968"
         version = "1.0"
         description = "Detects custom variant of Merlin agent used by BackdoorDiplomaty"
@@ -194372,7 +194372,7 @@ rule apt_backdoordiplomaty_phantomnet {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_backdoordiplomaty_phantomnet.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_backdoordiplomaty_phantomnet.yar"
         id = "bbcc0664-ef2b-47db-a546-b5e0aa2a1e9a"
         version = "1.0"
         description = "Detects PhantomNet based on strings"
@@ -194395,7 +194395,7 @@ rule apt_badmagic_commonmagic_main {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_badmagic_commonmagic_main.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_badmagic_commonmagic_main.yar"
         id = "99983df5-89d6-4fac-81e6-16e5ab20bde3"
         version = "1.0"
         description = "Detects CommonMagic related implants"
@@ -194418,7 +194418,7 @@ rule apt_badmagic_commonmagic_screenshot_module {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_badmagic_commonmagic_screenshot_module.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_badmagic_commonmagic_screenshot_module.yar"
         id = "d1ef0bd1-37dc-405f-b82b-288b1798455c"
         version = "1.0"
         description = "Detects CommonMagic related implants"
@@ -194441,7 +194441,7 @@ rule apt_badmagic_commonmagic_usbstealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_badmagic_commonmagic_usbstealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_badmagic_commonmagic_usbstealer.yar"
         id = "37d5becc-f1c3-4400-bc10-cd6036d4dbb1"
         version = "1.0"
         description = "Detects CommonMagic related implants"
@@ -194465,7 +194465,7 @@ rule apt_badmagic_installpzz_pshscript {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_badmagic_installpzz_pshscript.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_badmagic_installpzz_pshscript.yar"
         id = "d01bc217-9e14-498b-a92a-17f6aedec269"
         version = "1.0"
         description = "Detects BadMagic InstallPZZ powershell script"
@@ -194487,7 +194487,7 @@ rule apt_badmagic_ld_dll_loader_pshscript {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_badmagic_ld_dll_loader_pshscript.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_badmagic_ld_dll_loader_pshscript.yar"
         id = "d4a23afc-693f-4fab-b2c4-15eecba047f7"
         version = "1.0"
         description = "Detects BadMagic DLL Loader powershell script"
@@ -194509,7 +194509,7 @@ rule apt_badmagic_listfiles_pshscript {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_badmagic_listfiles_pshscript.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_badmagic_listfiles_pshscript.yar"
         id = "55f1c409-234e-4feb-91a3-9bf5c41ec2b8"
         version = "1.0"
         description = "Detects BadMagic ListFiles powershell script"
@@ -194529,7 +194529,7 @@ rule apt_badmagic_malicious_lnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_badmagic_malicious_lnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_badmagic_malicious_lnk.yar"
         id = "731bd51d-c4e4-4efb-9fa8-f981a8555ed3"
         version = "1.0"
         description = "Detect LNK used by BadMagic to execute MSI payloads."
@@ -194552,7 +194552,7 @@ rule apt_badmagic_modules {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_badmagic_modules.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_badmagic_modules.yar"
         id = "e4f1f706-4a46-4a09-b598-e4e8d80f2c4b"
         version = "1.0"
         description = "Detect the modules used by the CloudWizard framework"
@@ -194574,7 +194574,7 @@ rule apt_badmagic_reco_pshscript {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_badmagic_reco_pshscript.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_badmagic_reco_pshscript.yar"
         id = "7a1b2d31-03b7-4a43-8f4e-ed38ba8e118e"
         version = "1.0"
         description = "Detects BadMagic Reco powershell script"
@@ -194596,7 +194596,7 @@ rule apt_badmagic_startngrok_pshscript {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_badmagic_startngrok_pshscript.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_badmagic_startngrok_pshscript.yar"
         id = "94d64482-3033-4531-8530-58546364ac06"
         version = "1.0"
         description = "Detects BadMagic StartNgrok powershell script"
@@ -194619,7 +194619,7 @@ rule apt_badmagic_startrevsocks_pshscript {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_badmagic_startrevsocks_pshscript.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_badmagic_startrevsocks_pshscript.yar"
         id = "a6c96aee-9e78-47d2-afe3-f3c5246a9370"
         version = "1.0"
         description = "Detects BadMagic DLL Loader powershell script"
@@ -194640,7 +194640,7 @@ rule apt_blackwood_nspx30_plugin {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_blackwood_nspx30_plugin.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_blackwood_nspx30_plugin.yar"
         id = "ef8e0d51-c78c-426b-8008-910e27546f23"
         version = "1.0"
         description = "Detects plugins of NSPX30 backdoor based on RTTI and rundll32 string"
@@ -194661,7 +194661,7 @@ rule apt_boldmove_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_boldmove_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_boldmove_strings.yar"
         id = "0458e282-f92f-4600-964a-de6b66b4a82d"
         version = "1.0"
         description = "Detects BOLDMOVE via strings"
@@ -194685,7 +194685,7 @@ rule apt_buhtrap_maldocx {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_buhtrap_maldocx.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_buhtrap_maldocx.yar"
         id = "4aaba2f1-fafd-4e3f-8b18-7beda11464d1"
         version = "1.0"
         description = "Detect the malicious DOCX used by Buhtrap"
@@ -194714,7 +194714,7 @@ rule apt_cerana_keeper_dropboxflop {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cerana_keeper_dropboxflop.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cerana_keeper_dropboxflop.yar"
         id = "e077901f-3847-45f3-82cb-d52724cd3fb5"
         version = "1.0"
         description = "Detects DropboxFlop malware"
@@ -194735,7 +194735,7 @@ rule apt_cerana_keeper_yk0130 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cerana_keeper_yk0130.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cerana_keeper_yk0130.yar"
         id = "3da898a9-68e7-472f-8478-a0243840ec0a"
         version = "1.0"
         description = "Detects YK0130 reverse shell"
@@ -194756,7 +194756,7 @@ rule apt_cloudatlas_init_module_virtualalloc {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cloudatlas_init_module_virtualalloc.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cloudatlas_init_module_virtualalloc.yar"
         id = "299ed681-9d1f-4b47-8389-ff5a608f49d4"
         version = "1.0"
         description = "Find init module of CloudAtlas with params passed to VirtualAlloc"
@@ -194785,7 +194785,7 @@ rule apt_cloudatlas_powershower_clean {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cloudatlas_powershower_clean.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cloudatlas_powershower_clean.yar"
         id = "4a7c37df-3f53-4190-a86f-94bba3df628e"
         version = "1.0"
         description = "Detects clean version of PowerShower"
@@ -194808,7 +194808,7 @@ rule apt_cloudatlas_powershower_module {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cloudatlas_powershower_module.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cloudatlas_powershower_module.yar"
         id = "dd688058-3d5d-46a7-8380-fe961c3327cd"
         version = "1.0"
         description = "Detects CloudAtlas PowerShower module"
@@ -194830,7 +194830,7 @@ rule apt_cloudatlas_powershower_obfuscated {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cloudatlas_powershower_obfuscated.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cloudatlas_powershower_obfuscated.yar"
         id = "f76ab9d8-7753-4a17-aedd-fc9c3b8cd322"
         version = "1.0"
         description = "Detects obfuscated version of PowerShower"
@@ -194852,7 +194852,7 @@ rule apt_cloudatlas_powershower_variant {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cloudatlas_powershower_variant.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cloudatlas_powershower_variant.yar"
         id = "416d0cb0-bc59-47ae-8a98-d7b39f8108ab"
         version = "1.0"
         description = "Detects PowerShower"
@@ -194873,7 +194873,7 @@ rule apt_cloudatlas_powertunnel {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cloudatlas_powertunnel.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cloudatlas_powertunnel.yar"
         id = "04981493-de8b-4662-ae81-8866c182f8b2"
         version = "1.0"
         description = "Detects PowerTunnel DLL of CloudAtlas"
@@ -194898,7 +194898,7 @@ rule apt_cloudatlas_powertunnel_loader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cloudatlas_powertunnel_loader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cloudatlas_powertunnel_loader.yar"
         id = "f2333b8a-99e9-4f28-b0d8-4f7dc4c648c5"
         version = "1.0"
         description = "Detects the Powershell loader of the PowerTunnel dll"
@@ -194920,7 +194920,7 @@ rule apt_cloudatlas_stagescalldllmainafterexec {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cloudatlas_stagescalldllmainafterexec.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cloudatlas_stagescalldllmainafterexec.yar"
         id = "a24b7887-87f6-44e3-80c5-cd117e694595"
         version = "1.0"
         description = "Detects call to dllmain after execution of exported function"
@@ -194970,7 +194970,7 @@ rule apt_cloudmensis_downloader_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cloudmensis_downloader_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cloudmensis_downloader_strings.yar"
         id = "450cfa42-7b56-4d93-afe2-9cf5c1049217"
         version = "1.0"
         description = "Detects CloudMensis downloader"
@@ -194994,7 +194994,7 @@ rule apt_cloudmensis_spyagent_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cloudmensis_spyagent_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cloudmensis_spyagent_strings.yar"
         id = "c2df8373-6698-4b23-9d77-8e7968bd69f0"
         version = "1.0"
         description = "Detects CloudMensis SpyAgent"
@@ -195019,7 +195019,7 @@ rule apt_coathanger_beacon {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_coathanger_beacon.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_coathanger_beacon.yar"
         id = "cc201479-016a-46d2-a9e2-41b4914ce618"
         version = "1.0"
         description = "Detects COATHANGER beacon"
@@ -195044,7 +195044,7 @@ rule apt_coathanger_files {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_coathanger_files.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_coathanger_files.yar"
         id = "615f5ac1-14bc-4f5b-a02e-7b13cd179917"
         version = "1.0"
         description = "Detects COATHANGER files"
@@ -195072,7 +195072,7 @@ rule apt_cottonsandstorm_win_implant {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_cottonsandstorm_win_implant.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_cottonsandstorm_win_implant.yar"
         id = "04a5255c-f9bb-4612-b0e2-ed0326867055"
         version = "1.0"
         description = "Detects a simple win implant used by Cotton Sandstorm"
@@ -195100,7 +195100,7 @@ rule apt_dark_pink_pdb_path {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_dark_pink_pdb_path.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_dark_pink_pdb_path.yar"
         id = "695586dc-66de-4f9d-814a-2d81261a7357"
         version = "1.0"
         description = "Detects PDB path of some Dark Pink sample"
@@ -195121,7 +195121,7 @@ rule apt_darkpink_kamikakabot_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_darkpink_kamikakabot_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_darkpink_kamikakabot_strings.yar"
         id = "0f5a7d72-81c8-4fdd-aefd-136bc6d48aa5"
         version = "1.0"
         description = "Detects KamiKakaBot strings (.NET sample of Dark Pink)"
@@ -195155,7 +195155,7 @@ rule apt_darkpink_loader_decryptionroutine {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_darkpink_loader_decryptionroutine.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_darkpink_loader_decryptionroutine.yar"
         id = "fefc7b2f-eecc-49dc-84bc-24c45e9ea8f0"
         version = "1.0"
         description = "Detects decryption routine of dark pink loader"
@@ -195205,7 +195205,7 @@ rule apt_darkpink_sample {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_darkpink_sample.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_darkpink_sample.yar"
         id = "91b4c64a-7622-4f03-bd3f-9fe56f01dfbe"
         version = "1.0"
         description = "Detects two parts of cmd.exe /c "
@@ -195228,7 +195228,7 @@ rule apt_emberbear_credpump_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_emberbear_credpump_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_emberbear_credpump_strings.yar"
         id = "c9898e34-4ab8-49d6-9c8a-3fce592449e2"
         version = "1.0"
         description = "Detects CredPump backdoor"
@@ -195252,7 +195252,7 @@ rule apt_emissarypanda_sysupdate_removing_tool {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_emissarypanda_sysupdate_removing_tool.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_emissarypanda_sysupdate_removing_tool.yar"
         id = "711d059c-6229-49ef-aa20-a04d505838dc"
         version = "1.0"
         description = "Detects the SysUpdate removing tool"
@@ -195274,7 +195274,7 @@ rule apt_emissarypanda_web_auto_attack_tool {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_emissarypanda_web_auto_attack_tool.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_emissarypanda_web_auto_attack_tool.yar"
         id = "c93eb792-a443-4c9a-8fcb-6015cc69f9b3"
         version = "1.0"
         description = "Detect LuckyMouse's Web auto attack tool"
@@ -195299,7 +195299,7 @@ rule apt_evasive_panda_downloader_certificate_exe {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_evasive_panda_downloader_certificate_exe.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_evasive_panda_downloader_certificate_exe.yar"
         id = "1b40fca9-04b1-46b3-b48c-5a148a1b36b9"
         version = "1.0"
         description = "Detects downloader used by Evasive Panda (certificate.exe)"
@@ -195318,7 +195318,7 @@ rule apt_evasive_panda_rphost_dll {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_evasive_panda_rphost_dll.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_evasive_panda_rphost_dll.yar"
         id = "8d70639d-b736-4823-86ad-37f0e383b5f7"
         version = "1.0"
         description = "Detects DLL used by Evasive Panda"
@@ -195342,7 +195342,7 @@ rule apt_flightnight_malicious_lnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_flightnight_malicious_lnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_flightnight_malicious_lnk.yar"
         id = "06f33ece-ac9f-4dd3-98fb-cd69305ee995"
         version = "1.0"
         description = "Detects malicious LNK used by FlightNight"
@@ -195367,7 +195367,7 @@ rule apt_gamaredon_ddrdoh_powershell_backdoor {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_ddrdoh_powershell_backdoor.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_ddrdoh_powershell_backdoor.yar"
         id = "3413dedd-e3ec-4231-8af7-c7f709ab82d7"
         version = "1.0"
         description = "Detects GAMAREDON's DDRDOH PowerShell Backdoor"
@@ -195390,7 +195390,7 @@ rule apt_gamaredon_ddrdoh_vbs_downloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_ddrdoh_vbs_downloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_ddrdoh_vbs_downloader.yar"
         id = "c934b95d-d81d-4f58-a752-1bb31ba8593d"
         version = "1.0"
         description = "Detects the core of the VBS Gamaredon's Telegram Downloader"
@@ -195420,7 +195420,7 @@ rule apt_gamaredon_ddrdoh_vbs_downloader_vbs {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_ddrdoh_vbs_downloader_vbs.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_ddrdoh_vbs_downloader_vbs.yar"
         id = "cc29d5d9-58bd-4f68-8673-daa41abfc7be"
         version = "1.0"
         description = "Detects malicious VBScript executed by LNK/mshta"
@@ -195444,7 +195444,7 @@ rule apt_gamaredon_doc_external_template {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_doc_external_template.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_doc_external_template.yar"
         id = "5f6bbf92-2fdf-428d-af49-2d3e754c29d7"
         version = "1.0"
         description = "Detects malicious templates used by Gamaredon"
@@ -195465,7 +195465,7 @@ rule apt_gamaredon_flash_infostealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_flash_infostealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_flash_infostealer.yar"
         id = "f060fe4b-74fd-4ef3-ac86-916e2113ff24"
         version = "1.0"
         description = "Detects the Gamaredon's Flash InfoStealer"
@@ -195490,7 +195490,7 @@ rule apt_gamaredon_gamaredon_lnk_usb_spreader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_gamaredon_lnk_usb_spreader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_gamaredon_lnk_usb_spreader.yar"
         id = "a0972e30-bfc5-48ff-b04b-382db8c08a54"
         version = "1.0"
         description = "Detects Gamaredon LNK USB Spreader"
@@ -195517,7 +195517,7 @@ rule apt_gamaredon_gamaredon_lnk_usb_spreader_encoded {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_gamaredon_lnk_usb_spreader_encoded.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_gamaredon_lnk_usb_spreader_encoded.yar"
         id = "e42bb654-d1aa-4219-b3da-dd4053d59a83"
         version = "1.0"
         description = "Detects encoded version of Gamaredon LNK USB Spreader"
@@ -195540,7 +195540,7 @@ rule apt_gamaredon_gammaload_malicioushta {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_gammaload_malicioushta.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_gammaload_malicioushta.yar"
         id = "e5e502db-7f37-40f2-9ba3-81e158e767db"
         version = "1.0"
         description = "Detects Gamaredon's GammaLoad HTA"
@@ -195565,7 +195565,7 @@ rule apt_gamaredon_gammaload_maliciouslnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_gammaload_maliciouslnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_gammaload_maliciouslnk.yar"
         id = "2612e6c6-0bda-4bfa-a840-aa0a0b4c945b"
         version = "1.0"
         description = "Detects Gamaredon's GammaLoad LNK"
@@ -195587,7 +195587,7 @@ rule apt_gamaredon_htmlsmuggling_2024 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_htmlsmuggling_2024.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_htmlsmuggling_2024.yar"
         id = "8fa1f80b-2261-4d63-92d8-7c360be73fe2"
         version = "1.0"
         description = "Detects HTML Smuggling webpages of Gamaredon used in 2024"
@@ -195614,7 +195614,7 @@ rule apt_gamaredon_lnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_lnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_lnk.yar"
         id = "bfa69d84-433c-4f37-93b7-5b1b11677fbb"
         version = "1.0"
         description = "Detects lnk file used by Gamaredon"
@@ -195634,7 +195634,7 @@ rule apt_gamaredon_lnk_spreader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_lnk_spreader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_lnk_spreader.yar"
         id = "2866ca1d-c094-49ba-b1de-ff9a60680e28"
         version = "1.0"
         description = "Detects LNK generated by Gamaredon LNK spreader"
@@ -195657,7 +195657,7 @@ rule apt_gamaredon_powerrevshell {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_powerrevshell.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_powerrevshell.yar"
         id = "b5161c23-c607-4096-9f4a-1be516a0a614"
         version = "1.0"
         description = "Detects Powershell reverse shell"
@@ -195680,7 +195680,7 @@ rule apt_gamaredon_stealer_obfuscation_1 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_stealer_obfuscation_1.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_stealer_obfuscation_1.yar"
         id = "a6197d16-8ed1-410b-8814-d7eff9a8096c"
         version = "1.0"
         description = "Matches the Gamaredon Stealer obfuscation"
@@ -195702,7 +195702,7 @@ rule apt_gamaredon_stealer_obfuscation_2 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_stealer_obfuscation_2.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_stealer_obfuscation_2.yar"
         id = "fd278a90-537b-4c67-9421-01c9f2416b60"
         version = "1.0"
         description = "Matches the Gamaredon Stealer obfuscation"
@@ -195723,7 +195723,7 @@ rule apt_gamaredon_subtle_paws {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_subtle_paws.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_subtle_paws.yar"
         id = "1950f886-97d2-4aa1-8f13-2947eba706e4"
         version = "1.0"
         description = "SUBTLE-PAWS powershell backdoor used by Gamaredon"
@@ -195745,7 +195745,7 @@ rule apt_gamaredon_vbs_downloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gamaredon_vbs_downloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gamaredon_vbs_downloader.yar"
         id = "13b63570-2f18-4b35-8087-9ab15c58a0d1"
         version = "1.0"
         description = "Detects small VBS loader"
@@ -195772,7 +195772,7 @@ rule apt_gelsemium_firewood_backdoor {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gelsemium_firewood_backdoor.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gelsemium_firewood_backdoor.yar"
         id = "93670c07-9edd-4ea2-b8ed-6fee625491f4"
         version = "1.0"
         description = "Detects Gelsemium's FireWood backdoor"
@@ -195797,7 +195797,7 @@ rule apt_gelsemium_wolfsbane_backdoor {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gelsemium_wolfsbane_backdoor.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gelsemium_wolfsbane_backdoor.yar"
         id = "db2ad5a4-b592-4646-a385-c668bb2ea090"
         version = "1.0"
         description = "Detects Gelsemium's WolfsBane backdoor"
@@ -195825,7 +195825,7 @@ rule apt_gelsemium_wolfsbane_launcher {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gelsemium_wolfsbane_launcher.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gelsemium_wolfsbane_launcher.yar"
         id = "26fbf4df-aa08-47b6-a73c-e8f80a408454"
         version = "1.0"
         description = "Detects Gelsemium's WolfsBane launcher"
@@ -195850,7 +195850,7 @@ rule apt_gelsemium_wolfsbane_rootkit {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gelsemium_wolfsbane_rootkit.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gelsemium_wolfsbane_rootkit.yar"
         id = "e93f4515-62f5-4057-a464-aae11cbe0639"
         version = "1.0"
         description = "Detects Gelsemium's WolfsBane rootkit"
@@ -195878,7 +195878,7 @@ rule apt_globalshadow {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_globalshadow.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_globalshadow.yar"
         id = "2fef6192-25a6-4d6a-8e19-53ad51617d90"
         version = "1.0"
         description = "Detects the GLOBALSHADOW malware"
@@ -195910,7 +195910,7 @@ rule apt_gobrat_2 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_gobrat_2.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_gobrat_2.yar"
         id = "6b7e38f5-00bc-49c8-b34d-3e878bf426d8"
         version = "1.0"
         description = "Detects GobRat related files"
@@ -195930,7 +195930,7 @@ rule apt_granitetyphoon_pingpulllinux_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_granitetyphoon_pingpulllinux_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_granitetyphoon_pingpulllinux_strings.yar"
         id = "ee213206-d9ad-47fa-bea1-61a9d2cfba58"
         version = "1.0"
         description = "Detects PingPull Linux variant"
@@ -195959,7 +195959,7 @@ rule apt_granitetyphoon_sword2023_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_granitetyphoon_sword2023_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_granitetyphoon_sword2023_strings.yar"
         id = "417b355f-9eb8-40ae-bc3b-f7f23b5ca63e"
         version = "1.0"
         description = "Detects Sword2023 malware based on strings"
@@ -195984,7 +195984,7 @@ rule apt_icepeony_icecache {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_icepeony_icecache.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_icepeony_icecache.yar"
         id = "3135c70e-c925-4d26-beed-09424fc0c153"
         version = "1.0"
         description = "Detects IceCache backdoor"
@@ -196034,7 +196034,7 @@ rule apt_icepeony_iceevent {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_icepeony_iceevent.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_icepeony_iceevent.yar"
         id = "7d1f8b90-fde4-4d5c-a8a3-375db8aa88a1"
         version = "1.0"
         description = "Detects IceEvent Backdoor"
@@ -196062,7 +196062,7 @@ rule apt_implant_xdealer_linux_variant_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_implant_xdealer_linux_variant_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_implant_xdealer_linux_variant_strings.yar"
         id = "42690513-753f-4296-b641-4d3b59a5e5e1"
         version = "1.0"
         description = "Detects XDealer linux variant"
@@ -196087,7 +196087,7 @@ rule apt_implant_xdealer_stealer_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_implant_xdealer_stealer_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_implant_xdealer_stealer_strings.yar"
         id = "6314cf6c-2c3b-4e9a-87a1-b56ee148474c"
         version = "1.0"
         description = "Detects stealer module of XDealer"
@@ -196111,7 +196111,7 @@ rule apt_implant_xdealer_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_implant_xdealer_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_implant_xdealer_strings.yar"
         id = "06ef72ca-b4e3-493b-8e01-d34b98259c6d"
         version = "1.0"
         description = "Detects XDealer based on strings"
@@ -196135,7 +196135,7 @@ rule apt_implant_xdealer_vbs_launcher_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_implant_xdealer_vbs_launcher_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_implant_xdealer_vbs_launcher_strings.yar"
         id = "ebfc8a33-70dc-44d5-bc4a-07afc56f8254"
         version = "1.0"
         description = "Detects XDealer VBS Launcher"
@@ -196156,7 +196156,7 @@ rule apt_ir_sugarush_implant {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_ir_sugarush_implant.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_ir_sugarush_implant.yar"
         id = "bcf057cc-272c-4cb6-bb76-928788675282"
         version = "1.0"
         description = "Detects the SUGARUSH implant"
@@ -196181,7 +196181,7 @@ rule apt_ivanti_krustyloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_ivanti_krustyloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_ivanti_krustyloader.yar"
         id = "617fdd5f-7555-49e8-b0ec-2199f017dc40"
         version = "1.0"
         description = "Detects KrustyLoader used in the Ivanti campaign"
@@ -196213,7 +196213,7 @@ rule apt_kimsuky_fpspy {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_fpspy.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_fpspy.yar"
         id = "75d41851-a7a6-4068-8ea5-6a3e6e62a965"
         version = "1.0"
         description = "Detects FPSpy, a backdoor used by Kimsuky"
@@ -196239,7 +196239,7 @@ rule apt_kimsuky_klogexe {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_klogexe.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_klogexe.yar"
         id = "f6e3b1a5-43b6-4dac-83c2-a365c41de38d"
         version = "1.0"
         description = "Detects KLogExe, a keylogger used by Kimsuky"
@@ -196275,7 +196275,7 @@ rule apt_kimsuky_malicious_gotopwsh_lnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_malicious_gotopwsh_lnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_malicious_gotopwsh_lnk.yar"
         id = "cfe9adf5-2c06-4d04-8006-c4eea0dab549"
         version = "1.0"
         description = "Detects malicious LNK used by Kimsuky"
@@ -196294,7 +196294,7 @@ rule apt_kimsuky_malicious_vba {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_malicious_vba.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_malicious_vba.yar"
         id = "2dbe2431-3592-4395-8164-49abae4a5a3d"
         version = "1.0"
         description = "Detects malicious VBA used by Kimsuky"
@@ -196316,7 +196316,7 @@ rule apt_kimsuky_powershell {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_powershell.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_powershell.yar"
         id = "b7f812e0-d08b-40fe-908a-dc5765d6bc66"
         version = "1.0"
         description = "Powershell scripts used by Kimsuky. If size < 3KB ok. If between 3 and 15, a check is needed"
@@ -196341,7 +196341,7 @@ rule apt_kimsuky_powershell_dropper_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_powershell_dropper_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_powershell_dropper_strings.yar"
         id = "8b346e05-215b-46c0-82bf-fce3a65440f3"
         version = "1.0"
         description = "Detects a PowerShell dropper used by Kimsuky"
@@ -196366,7 +196366,7 @@ rule apt_kimsuky_sharpext_compromised_securepreferences {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_sharpext_compromised_securepreferences.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_sharpext_compromised_securepreferences.yar"
         id = "aeda5d15-82e1-4ffc-8252-1eb4fc78d024"
         version = "1.0"
         description = "Detects compromised Chrome SecurePreferences file"
@@ -196387,7 +196387,7 @@ rule apt_kimsuky_sharpext_devps1_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_sharpext_devps1_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_sharpext_devps1_strings.yar"
         id = "f2ad32a4-bfca-40b2-964e-b8562538a6f2"
         version = "1.0"
         description = "Detects strings of Dev.ps1"
@@ -196409,7 +196409,7 @@ rule apt_kimsuky_sharpext_devtoolmodule_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_sharpext_devtoolmodule_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_sharpext_devtoolmodule_strings.yar"
         id = "6f589a9c-344a-4ddc-929e-f123a2c3c187"
         version = "1.0"
         description = "Detects the DevTool module used by SharpExt"
@@ -196430,7 +196430,7 @@ rule apt_kimsuky_sharpext_jsexfil_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_sharpext_jsexfil_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_sharpext_jsexfil_strings.yar"
         id = "c9ebd123-6450-4424-93d1-60322bd97bf6"
         version = "1.0"
         description = "Detects the exfiltration JS code of SharpExt"
@@ -196452,7 +196452,7 @@ rule apt_kimsuky_sharptongue_c2_source {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_sharptongue_c2_source.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_sharptongue_c2_source.yar"
         id = "a2ccf773-511c-4088-8bcf-b923291d024b"
         version = "1.0"
         description = "Detects the PHP code of the SharpTongue C2"
@@ -196474,7 +196474,7 @@ rule apt_kimsuky_sharptongue_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_sharptongue_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_sharptongue_strings.yar"
         id = "56027edb-4e6e-40ec-a1b9-36c52b0dd3ec"
         version = "1.0"
         description = "Detects SharpTongue variants."
@@ -196496,7 +196496,7 @@ rule apt_kimsuky_sharptongue_vbslauncher_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_sharptongue_vbslauncher_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_sharptongue_vbslauncher_strings.yar"
         id = "82bd648c-2961-4945-950e-8fb1e4650338"
         version = "1.0"
         description = "Detects VBS Launchers used by SharpTongue"
@@ -196517,7 +196517,7 @@ rule apt_kimsuky_toddlershark_obfuscated {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_toddlershark_obfuscated.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_toddlershark_obfuscated.yar"
         id = "9ab82466-4f38-4597-b75b-13252e180c70"
         version = "1.0"
         description = "Detects obfuscated version of Kimsuky TODDLERSHARK vbs malware"
@@ -196539,7 +196539,7 @@ rule apt_kimsuky_toddlershark_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_toddlershark_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_toddlershark_strings.yar"
         id = "2db1a424-9e83-4168-8ebf-d3b415b6a576"
         version = "1.0"
         description = "Detects Kimsuky TODDLERSHARK vbs malware"
@@ -196563,7 +196563,7 @@ rule apt_kimsuky_validator_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_validator_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_validator_strings.yar"
         id = "e055f2d4-8318-4342-812e-0f621d7886b4"
         version = "1.0"
         description = "Detects Kimsuky validator"
@@ -196584,7 +196584,7 @@ rule apt_kimsuky_vbs {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_vbs.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_vbs.yar"
         id = "3f92dbda-2ddb-4fa3-a587-743f65ced9e4"
         version = "1.0"
         description = "VBS files used by Kimsuky"
@@ -196611,7 +196611,7 @@ rule apt_kimsuky_vbs_powershell_downloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_kimsuky_vbs_powershell_downloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_kimsuky_vbs_powershell_downloader.yar"
         id = "4c9af11f-802b-4ffe-9783-90fc2ee53809"
         version = "1.0"
         description = "Detects VBS/Powershell Downloader used by Kimsuky"
@@ -196633,7 +196633,7 @@ rule apt_konni {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_konni.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_konni.yar"
         id = "6a20c492-e932-41bd-ac4a-01d35bfb0c49"
         version = "1.0"
         description = "Rule based on structure offsets and file extension"
@@ -196662,7 +196662,7 @@ rule apt_konni_check_bat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_konni_check_bat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_konni_check_bat.yar"
         id = "f05e6ba2-c128-4c17-8f74-f7640103c859"
         version = "1.0"
         description = "Script used to performs check before executing Konni"
@@ -196689,7 +196689,7 @@ rule apt_konni_dropper {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_konni_dropper.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_konni_dropper.yar"
         id = "0783a55e-1d1e-40ca-a661-2c5dec6d78d6"
         version = "1.0"
         description = "Detects Konni dropper used when distributed via malicious document"
@@ -196712,7 +196712,7 @@ rule apt_lazarus_backdoored_jslib {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_lazarus_backdoored_jslib.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_lazarus_backdoored_jslib.yar"
         id = "73ffd449-93c8-494e-9c14-2e933b21a200"
         version = "1.0"
         description = "Detects InvisibleFerret based on common ressource."
@@ -196733,7 +196733,7 @@ rule apt_lazarus_blindingcan_rtti {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_lazarus_blindingcan_rtti.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_lazarus_blindingcan_rtti.yar"
         id = "9a16c189-ffc1-4aa6-8582-298abaecd0ef"
         version = "1.0"
         description = "Detects BLINDINGCAN with RTTI"
@@ -196753,7 +196753,7 @@ rule apt_lazarus_dangerouspassword_lnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_lazarus_dangerouspassword_lnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_lazarus_dangerouspassword_lnk.yar"
         id = "32533880-7f75-4682-a7ae-9868d0b5174b"
         version = "1.0"
         description = "Detects Lazarus DangerousPassword LNKs"
@@ -196778,7 +196778,7 @@ rule apt_lazarus_dll_c2_comms {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_lazarus_dll_c2_comms.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_lazarus_dll_c2_comms.yar"
         id = "9b379aa8-77ce-4c76-ab13-05e35ebfbdfe"
         version = "1.0"
         description = "Detects DLL communicating with the C2"
@@ -196815,7 +196815,7 @@ rule apt_lazarus_gopuram_backdoor {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_lazarus_gopuram_backdoor.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_lazarus_gopuram_backdoor.yar"
         id = "947d4ee3-79fa-450b-8482-beafe607baae"
         version = "1.0"
         description = "Detects Gopuram Backdoor"
@@ -196841,7 +196841,7 @@ rule apt_lazarus_lambload_timecheck {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_lazarus_lambload_timecheck.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_lazarus_lambload_timecheck.yar"
         id = "8807c752-c34e-4c3b-9194-3a9bd2575a88"
         version = "1.0"
         description = "Detects timeCheck routine in LambLoad"
@@ -196912,7 +196912,7 @@ rule apt_lazarus_pondrat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_lazarus_pondrat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_lazarus_pondrat.yar"
         id = "a957c158-a79a-4d7a-8473-b6960cf02d9b"
         version = "1.0"
         description = "Detects PondRAT via mangled command names"
@@ -196940,7 +196940,7 @@ rule apt_lazarus_vhd_ransomware_downloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_lazarus_vhd_ransomware_downloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_lazarus_vhd_ransomware_downloader.yar"
         id = "edcc9df8-650c-437a-adb8-a671e8b75e64"
         version = "1.0"
         description = "Detects VHD ransomware downloader"
@@ -196964,7 +196964,7 @@ rule apt_lazarus_vhd_ransomware_loader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_lazarus_vhd_ransomware_loader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_lazarus_vhd_ransomware_loader.yar"
         id = "377f3ec5-fa2a-431e-93d2-6a1eb9e01d28"
         version = "1.0"
         description = "Detects VHD ransomware x64 loader "
@@ -196998,7 +196998,7 @@ rule apt_luckymouse_compromised_electronapp {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_luckymouse_compromised_electronapp.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_luckymouse_compromised_electronapp.yar"
         id = "7702217d-771f-47af-8eaa-d5acf1e14f4d"
         version = "1.0"
         description = "Detects compromised ElectronApp"
@@ -197017,7 +197017,7 @@ rule apt_luckymouse_rshell_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_luckymouse_rshell_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_luckymouse_rshell_strings.yar"
         id = "89f18013-ea3e-440f-821e-cef102a43b7b"
         version = "1.0"
         description = "Detects LuckyMouse RShell Mach-O implant"
@@ -197047,7 +197047,7 @@ rule apt_luckymouse_rshell_strings_all_platform {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_luckymouse_rshell_strings_all_platform.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_luckymouse_rshell_strings_all_platform.yar"
         id = "e79a5ee1-96b3-4643-ab11-0b1095e96488"
         version = "1.0"
         description = "Detects LuckyMouse RShell Mach-O implant"
@@ -197071,7 +197071,7 @@ rule apt_malware_pocoproxy {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_malware_pocoproxy.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_malware_pocoproxy.yar"
         id = "8b37e37f-339e-4f8b-b792-435096f56af0"
         version = "1.0"
         description = "Detects strings in PocoProxy"
@@ -197100,7 +197100,7 @@ rule apt_menupass_maliciouslibvlc_dll {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_menupass_maliciouslibvlc_dll.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_menupass_maliciouslibvlc_dll.yar"
         id = "8b6b56f3-33b5-41cf-8bcb-e653c98718bd"
         version = "1.0"
         description = "Detects the malicious LibVLC variants used by MenuPass"
@@ -197119,7 +197119,7 @@ rule apt_micdown_encrypted_configuration {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_micdown_encrypted_configuration.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_micdown_encrypted_configuration.yar"
         id = "9567d68b-05d1-4d41-b87f-c8691ee689cd"
         version = "1.0"
         description = "Encrypted C2 configuration of micDown"
@@ -197138,7 +197138,7 @@ rule apt_muddywater_manifestation_backdoor {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_muddywater_manifestation_backdoor.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_muddywater_manifestation_backdoor.yar"
         id = "998fb0ab-73ed-41e5-b87e-f987b8f05a8c"
         version = "1.0"
         description = "Detects Muddys manifestation JScript backdoor"
@@ -197162,7 +197162,7 @@ rule apt_muddywater_manifestation_backdoor_obfuscated {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_muddywater_manifestation_backdoor_obfuscated.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_muddywater_manifestation_backdoor_obfuscated.yar"
         id = "58df72a1-822c-4b82-904d-1c0124dc7bc1"
         version = "1.0"
         description = "Detects obfuscated Muddys manifestation JScript backdoor"
@@ -197183,7 +197183,7 @@ rule apt_muddywater_moriagent {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_muddywater_moriagent.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_muddywater_moriagent.yar"
         id = "e7a83663-6a30-416a-8f29-87a6b9445ea4"
         version = "1.0"
         description = "Detects Muddy's Mori Agent implant"
@@ -197213,7 +197213,7 @@ rule apt_muddywater_muddyc2go_dll_launcher_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_muddywater_muddyc2go_dll_launcher_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_muddywater_muddyc2go_dll_launcher_strings.yar"
         id = "59756195-d842-4038-8fbf-43d26f4353bc"
         version = "1.0"
         description = "Detects MuddyC2Go DLL launcher"
@@ -197237,7 +197237,7 @@ rule apt_muddywater_powershell_reverse_secure_proxy {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_muddywater_powershell_reverse_secure_proxy.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_muddywater_powershell_reverse_secure_proxy.yar"
         id = "b255f327-cb56-41b7-82f7-83ee23f791a5"
         version = "1.0"
         description = "Detects PowerShell Reverse Secure Proxy"
@@ -197258,7 +197258,7 @@ rule apt_muddywater_powgoop_decode_loop {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_muddywater_powgoop_decode_loop.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_muddywater_powgoop_decode_loop.yar"
         id = "644ed1c4-e0e1-496e-9efc-7d9e15565f7b"
         version = "1.0"
         description = "Detects the loop used in PowGoop and its loader"
@@ -197281,7 +197281,7 @@ rule apt_muddywater_powgoop_decoded {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_muddywater_powgoop_decoded.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_muddywater_powgoop_decoded.yar"
         id = "194cb9ef-da96-42b6-a3b5-b0aee7495f2c"
         version = "1.0"
         description = "Detects decoded PowGoop malware"
@@ -197311,7 +197311,7 @@ rule apt_muddywater_powgoop_loader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_muddywater_powgoop_loader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_muddywater_powgoop_loader.yar"
         id = "716b45e1-9f17-4546-a003-a7c78340d623"
         version = "1.0"
         description = "Detects the loader of PowGoop malware"
@@ -197334,7 +197334,7 @@ rule apt_mustang_panda_nupakage {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustang_panda_nupakage.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustang_panda_nupakage.yar"
         id = "bd62c220-addc-48e9-bd01-2eff687ac3ce"
         version = "1.0"
         description = "Detects NUPAKAGE malware (only PDB, too much false positives)"
@@ -197354,7 +197354,7 @@ rule apt_mustang_panda_toneins {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustang_panda_toneins.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustang_panda_toneins.yar"
         id = "f178217a-ff28-4dd7-9395-f19f3e2e934c"
         version = "1.0"
         description = "Detect the TONEINS implant used by Mustang Panda"
@@ -197399,7 +197399,7 @@ rule apt_mustang_panda_toneshell {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustang_panda_toneshell.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustang_panda_toneshell.yar"
         id = "bf7c68a9-dddc-494a-a603-c2311ed712a4"
         version = "1.0"
         description = "Detect the TONESHELL implant used by Mustang Panda from specific functions"
@@ -197560,7 +197560,7 @@ rule apt_mustangpanda_coolclient {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_coolclient.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_coolclient.yar"
         id = "2f8fdb66-03a2-400f-808b-56ae1b276d2f"
         version = "1.0"
         description = "Detect COOLCLIENT via obfuscation & specific string"
@@ -197583,7 +197583,7 @@ rule apt_mustangpanda_decrypt_payload {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_decrypt_payload.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_decrypt_payload.yar"
         id = "7b954007-0929-454d-8a10-05279a337f1b"
         version = "1.0"
         description = "Detects the decryption routine of DAT file"
@@ -197614,7 +197614,7 @@ rule apt_mustangpanda_downloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_downloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_downloader.yar"
         id = "54850ffd-f93b-4082-b3ca-8e1d60b35422"
         version = "1.0"
         description = "Detects the MustangPanda Downloader"
@@ -197637,7 +197637,7 @@ rule apt_mustangpanda_malicious_lnk_worm {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_malicious_lnk_worm.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_malicious_lnk_worm.yar"
         id = "e7cc5ecc-2369-49ff-9e35-c9faeb69acda"
         version = "1.0"
         description = "Detects MustangPanda infected ThumbDrive"
@@ -197657,7 +197657,7 @@ rule apt_mustangpanda_maliciousdll_loading_plugx_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_maliciousdll_loading_plugx_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_maliciousdll_loading_plugx_strings.yar"
         id = "2296ac6e-63f5-4cff-aeb7-2c5205e6f559"
         version = "1.0"
         description = "Detects MustangPanda malicious DLL"
@@ -197682,7 +197682,7 @@ rule apt_mustangpanda_mqsttang_qmagent {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_mqsttang_qmagent.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_mqsttang_qmagent.yar"
         id = "bcf6f961-0d9b-4fbc-81d2-f5d00c68d4d5"
         version = "1.0"
         description = "Detects specifics string of MQsTTang, also known as QMAGENT"
@@ -197709,7 +197709,7 @@ rule apt_mustangpanda_payload {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_payload.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_payload.yar"
         id = "ce7ddf20-e13f-4b5f-8fff-4b1387b29568"
         version = "1.0"
         description = "Decryption routine of mustang panda payload"
@@ -197755,7 +197755,7 @@ rule apt_mustangpanda_tinynote {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_tinynote.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_tinynote.yar"
         id = "a2b9bea4-a211-456f-8a3f-0f31733e8b29"
         version = "1.0"
         description = "Detects strings in TinyNote backdoor"
@@ -197780,7 +197780,7 @@ rule apt_mustangpanda_tonedrop {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_tonedrop.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_tonedrop.yar"
         id = "39df631c-5766-4804-838f-6c9b800c0cc9"
         version = "1.0"
         description = "TONEDROP strings"
@@ -197827,7 +197827,7 @@ rule apt_mustangpanda_windows_remoteshell {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_windows_remoteshell.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_windows_remoteshell.yar"
         id = "cffdd11e-9700-462e-a965-f9f51db63f0b"
         version = "1.0"
         description = "Detects Remote Shell of Mustang Panda by detecting internal structure intialization"
@@ -197952,7 +197952,7 @@ rule apt_mustangpanda_windows_shellcode_decryptionalgorithm {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_windows_shellcode_decryptionalgorithm.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_windows_shellcode_decryptionalgorithm.yar"
         id = "c9873a5f-97a6-477f-a1a0-650441c73444"
         version = "1.0"
         description = "Decryption routine for Shellcode of MustangPanda"
@@ -197984,7 +197984,7 @@ rule apt_mustangpanda_xoreddll {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_xoreddll.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_xoreddll.yar"
         id = "73d13624-01df-41ab-b449-86db43dc6c55"
         version = "1.0"
         description = "Detects xored DLL from MustangPanda embedding a document"
@@ -198008,7 +198008,7 @@ rule apt_mustangpanda_zpakage {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_mustangpanda_zpakage.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_mustangpanda_zpakage.yar"
         id = "a4767d12-5058-4a26-be62-0cec685917bd"
         version = "1.0"
         description = "Detect obfuscation seen in ZPAKAGE"
@@ -198043,7 +198043,7 @@ rule apt_nobelium_acrobox_downloader_apr2022 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_nobelium_acrobox_downloader_apr2022.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_nobelium_acrobox_downloader_apr2022.yar"
         id = "77f7f01d-72a2-4b13-b23f-d938a415dd40"
         version = "1.0"
         description = "Detects AcroBox downloader"
@@ -198071,7 +198071,7 @@ rule apt_nobelium_nativezone_gen {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_nobelium_nativezone_gen.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_nobelium_nativezone_gen.yar"
         id = "e16cac97-38dd-4145-95f5-cf641940a19b"
         version = "1.0"
         description = "Detects NativeZone used in 2022"
@@ -198104,7 +198104,7 @@ rule apt_oilrig_clipog_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_oilrig_clipog_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_oilrig_clipog_strings.yar"
         id = "0ac40fd9-f67d-41fa-a774-77a3a1b7cac3"
         version = "1.0"
         description = "Detects OilRig's Clipog stealer"
@@ -198128,7 +198128,7 @@ rule apt_oilrig_maliciousdocument_may2022 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_oilrig_maliciousdocument_may2022.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_oilrig_maliciousdocument_may2022.yar"
         id = "cb4ab310-e24c-4edc-8804-0c49c30124fb"
         version = "1.0"
         description = "Detects OilRig Malicious Document"
@@ -198154,7 +198154,7 @@ rule apt_oilrig_odagent_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_oilrig_odagent_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_oilrig_odagent_strings.yar"
         id = "1c5c0eb5-7c6f-4a34-b2e2-4a7c6d7030d6"
         version = "1.0"
         description = "Detects ODAgent malware based on strings"
@@ -198179,7 +198179,7 @@ rule apt_oilrig_oilbooster_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_oilrig_oilbooster_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_oilrig_oilbooster_strings.yar"
         id = "001d12bc-1e7e-4a6c-9172-66687d08d827"
         version = "1.0"
         description = "Detects OilBooster malware based on strings"
@@ -198203,7 +198203,7 @@ rule apt_oilrig_powerexchange {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_oilrig_powerexchange.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_oilrig_powerexchange.yar"
         id = "cb6b370f-7b05-480b-865e-ac81ded4a2a4"
         version = "1.0"
         description = "Detects OilRig's PowerExchange backdoor"
@@ -198226,7 +198226,7 @@ rule apt_oilrig_saitama_backdoor_may2022 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_oilrig_saitama_backdoor_may2022.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_oilrig_saitama_backdoor_may2022.yar"
         id = "4ea8c27f-c441-4616-a29b-2b5dfdd3bd20"
         version = "1.0"
         description = "Detects tje Saitama backdoor"
@@ -198250,7 +198250,7 @@ rule apt_oilrig_saitama_backdoor_may2022_2 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_oilrig_saitama_backdoor_may2022_2.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_oilrig_saitama_backdoor_may2022_2.yar"
         id = "f885551a-d0f0-431d-aa4f-7caa93b1db6a"
         version = "1.0"
         description = "Detects Saitama backdoor variants"
@@ -198274,7 +198274,7 @@ rule apt_oilrig_sc5kv3_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_oilrig_sc5kv3_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_oilrig_sc5kv3_strings.yar"
         id = "885ea13b-47b0-4a6d-8136-9b31abc9064a"
         version = "1.0"
         description = "Detects SC5kv3 malware based on strings"
@@ -198296,7 +198296,7 @@ rule apt_oilrig_webshell {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_oilrig_webshell.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_oilrig_webshell.yar"
         id = "53955117-5176-4682-89ad-1503faba42aa"
         version = "1.0"
         description = "Detects a webshell used by OilRig"
@@ -198318,7 +198318,7 @@ rule apt_polonium_deepcreep_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_polonium_deepcreep_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_polonium_deepcreep_strings.yar"
         id = "b04af229-2bea-4ee8-9e17-8e4befa06e3a"
         version = "1.0"
         description = "Tries to detect POLONIUM's DeepCreep implant"
@@ -198342,7 +198342,7 @@ rule apt_polonium_megacreep_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_polonium_megacreep_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_polonium_megacreep_strings.yar"
         id = "927c5fd6-0574-43bf-8db9-6ecc328estrin56c7"
         version = "1.0"
         description = "Tries to detect POLONIUM's MegaCreep implant"
@@ -198374,7 +198374,7 @@ rule apt_polonium_powershell_creepydrive_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_polonium_powershell_creepydrive_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_polonium_powershell_creepydrive_strings.yar"
         id = "0ba196bd-9cd6-4553-b7bf-69989cdb8be4"
         version = "1.0"
         description = "Detects POLONIUM CreepyDrive Powershell implant"
@@ -198402,7 +198402,7 @@ rule apt_polonium_technocreep_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_polonium_technocreep_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_polonium_technocreep_strings.yar"
         id = "dad79df3-b081-458e-9c14-1d5e2b43ba91"
         version = "1.1"
         description = "Tries to detect TechnoCreep implant"
@@ -198433,7 +198433,7 @@ rule apt_qnapworm_loader_may2022 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_qnapworm_loader_may2022.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_qnapworm_loader_may2022.yar"
         id = "c6e87a55-73ea-4df4-ab61-b5d34968d741"
         version = "1.0"
         description = "Detects the QNAPWorm loader"
@@ -198465,7 +198465,7 @@ rule apt_queueseed {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_queueseed.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_queueseed.yar"
         id = "35f7ffd5-4f6f-4b31-8d60-c713a15d14e8"
         version = "1.0"
         description = "Detects strings of Queueseed/Kapeka malware"
@@ -198497,7 +198497,7 @@ rule apt_reaper_2fa_phishing_webpage {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_reaper_2fa_phishing_webpage.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_reaper_2fa_phishing_webpage.yar"
         id = "348ca2ad-c8f9-4aed-8a27-95caa3a34f4b"
         version = "1.0"
         description = "Detects Reaper 2FA phishing webpage"
@@ -198524,7 +198524,7 @@ rule apt_reaper_malicious_lnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_reaper_malicious_lnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_reaper_malicious_lnk.yar"
         id = "8f055d1b-5727-4d77-9671-cdbb1ea69d5f"
         version = "1.0"
         author = "Sekoia.io"
@@ -198543,7 +198543,7 @@ rule apt_redhotel_maliciouslnk_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_redhotel_maliciouslnk_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_redhotel_maliciouslnk_strings.yar"
         id = "df2f0002-7921-4378-a936-ea0de5fbfa5a"
         version = "1.0"
         description = "Detects RedHotel's malicious LNKs"
@@ -198572,7 +198572,7 @@ rule apt_rusticweb_stealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_rusticweb_stealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_rusticweb_stealer.yar"
         id = "813072e0-28de-4cb7-b2cc-71d77a1e8508"
         version = "1.0"
         description = "Detects stealer used by RusticWeb"
@@ -198595,7 +198595,7 @@ rule apt_sandworm_awfulshred_obfuscation_apr2022 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sandworm_awfulshred_obfuscation_apr2022.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sandworm_awfulshred_obfuscation_apr2022.yar"
         id = "52317e6b-7f2c-4c2a-bcfc-ebb4ab4c728e"
         version = "1.0"
         description = "Detects the AWFULSHRED wiper used by Sandworm"
@@ -198615,7 +198615,7 @@ rule apt_sandworm_caddywiper_stacked_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sandworm_caddywiper_stacked_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sandworm_caddywiper_stacked_strings.yar"
         id = "7750c4b6-5781-4b1c-8200-cbce9f18aa56"
         version = "2.0"
         description = "Detects stacked strings used in the wiper."
@@ -198693,7 +198693,7 @@ rule apt_sandworm_notpetya_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sandworm_notpetya_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sandworm_notpetya_strings.yar"
         id = "c6021638-1b59-4d20-a29d-95cabf256a28"
         version = "1.0"
         description = "Detects NotPetya worm"
@@ -198718,7 +198718,7 @@ rule apt_sandworm_olympicdestroyer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sandworm_olympicdestroyer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sandworm_olympicdestroyer.yar"
         id = "6820eb32-fea2-4a00-a5a2-672ba09f8206"
         version = "1.0"
         description = "Detects OlympicDestroyer malware"
@@ -198743,7 +198743,7 @@ rule apt_sandworm_orcshred_apr2022 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sandworm_orcshred_apr2022.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sandworm_orcshred_apr2022.yar"
         id = "1a88800c-29e1-4e2c-8374-f5a93dd9fd91"
         version = "1.0"
         description = "Detects the ORCSHRED script"
@@ -198765,7 +198765,7 @@ rule apt_sandworm_powergap_apr2022 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sandworm_powergap_apr2022.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sandworm_powergap_apr2022.yar"
         id = "2a1c7f02-92b3-45b8-a710-253b1a28fe85"
         version = "1.0"
         description = "Detects the POWERGAP malware"
@@ -198789,7 +198789,7 @@ rule apt_scanbox_framework_not_obfuscated {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_scanbox_framework_not_obfuscated.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_scanbox_framework_not_obfuscated.yar"
         id = "4790f122-89de-4f7b-a25f-9ac7b1af8333"
         version = "1.0"
         description = "Detects the non obfuscated version of ScanBox"
@@ -198816,7 +198816,7 @@ rule apt_scanbox_obfuscated_versions {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_scanbox_obfuscated_versions.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_scanbox_obfuscated_versions.yar"
         id = "2866cead-7f16-4895-80ef-aad6fb66e864"
         version = "1.0"
         description = "Detects obfuscated versions of the scanbox framework"
@@ -198840,7 +198840,7 @@ rule apt_shadowpad_first_called_function {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_shadowpad_first_called_function.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_shadowpad_first_called_function.yar"
         id = "3ce1ffd3-5c30-4b36-b7cc-c9fa873ebc25"
         version = "1.0"
         description = "Detects entrypoint of shadowpad"
@@ -198880,7 +198880,7 @@ rule apt_sidecopy_actionrat_packer_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sidecopy_actionrat_packer_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sidecopy_actionrat_packer_strings.yar"
         id = "b9370bd5-12e1-448e-a5b1-2acc72adc4a7"
         version = "1.0"
         description = "Detects SideCopy's ActionRAT (packer?)"
@@ -198903,7 +198903,7 @@ rule apt_sidecopy_cheex {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sidecopy_cheex.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sidecopy_cheex.yar"
         id = "e9b57f15-e703-4367-b501-fa8a873e4455"
         version = "1.0"
         description = "Detects PDB path of Cheex"
@@ -198923,7 +198923,7 @@ rule apt_sidecopy_malicious_macro {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sidecopy_malicious_macro.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sidecopy_malicious_macro.yar"
         id = "4b90c33e-48d4-48b6-87a7-c35686e7e913"
         version = "1.0"
         description = "Detects malicious macro used by SideCopy"
@@ -198948,7 +198948,7 @@ rule apt_sidecopy_reverserat_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sidecopy_reverserat_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sidecopy_reverserat_strings.yar"
         id = "383397c9-fd4a-4255-a8f2-27683bdbb7f7"
         version = "1.0"
         description = "Detects SideCopy's ReverseRAT"
@@ -198975,7 +198975,7 @@ rule apt_spikedwine_malicious_hta {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_spikedwine_malicious_hta.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_spikedwine_malicious_hta.yar"
         id = "e4526142-d98a-bf35-9d2c-ca2e83638c4b"
         version = "1.0"
         description = "Detects malicious HTA used by SPIKEDWINE"
@@ -198996,7 +198996,7 @@ rule apt_spikedwine_wineloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_spikedwine_wineloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_spikedwine_wineloader.yar"
         id = "7a599076-cd9d-42c4-a83a-9a991ede19fb"
         version = "1.0"
         description = "Detects vineloader"
@@ -199024,7 +199024,7 @@ rule apt_spynote_android_dex_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_spynote_android_dex_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_spynote_android_dex_strings.yar"
         id = "87fb8b7a-bfac-4003-b618-50b4a7863928"
         version = "1.0"
         description = "Detects Android SpyNote DEX file"
@@ -199048,7 +199048,7 @@ rule apt_stripedfly {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_stripedfly.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_stripedfly.yar"
         id = "81968d34-3247-4965-ba44-55747370c90e"
         version = "1.0"
         description = "Detects string relative to Stripedfly malware"
@@ -199069,7 +199069,7 @@ rule apt_sugardump_credentials_stealer_http {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sugardump_credentials_stealer_http.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sugardump_credentials_stealer_http.yar"
         id = "47d01ba8-9fdd-42d5-9f10-115f982dc133"
         version = "1.0"
         author = "Sekoia.io"
@@ -199101,7 +199101,7 @@ rule apt_sugardump_credentials_stealer_smtp {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sugardump_credentials_stealer_smtp.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sugardump_credentials_stealer_smtp.yar"
         id = "bf028ebc-bfaa-45b3-9a3f-8949a5efbb73"
         version = "1.0"
         description = "Detects SUGARDUMP SMTP version"
@@ -199125,7 +199125,7 @@ rule apt_sugargh0stcampaign_malicious_lnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_sugargh0stcampaign_malicious_lnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_sugargh0stcampaign_malicious_lnk.yar"
         id = "4297c150-d125-49b9-8850-fcedf5284ae9"
         version = "1.0"
         description = "Detects malicious LNK used in SugarGh0st campaign"
@@ -199147,7 +199147,7 @@ rule apt_suspected_sandworm_sdelete_wiper {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_suspected_sandworm_sdelete_wiper.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_suspected_sandworm_sdelete_wiper.yar"
         id = "c1419b11-33e5-4280-b92a-039719cb17d3"
         version = "1.0"
         description = "Detects Sdelete wiper"
@@ -199170,7 +199170,7 @@ rule apt_ta410_driver_keylogger {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_ta410_driver_keylogger.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_ta410_driver_keylogger.yar"
         id = "0cba1b3b-b93e-41e3-a7df-afd306e6b519"
         version = "1.0"
         description = "Keylogger TA410"
@@ -199197,7 +199197,7 @@ rule apt_ta410_flowcloud_loader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_ta410_flowcloud_loader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_ta410_flowcloud_loader.yar"
         id = "0a11dfa0-5a59-477b-baf6-6a777d020860"
         version = "1.0"
         description = "Detects FlowCloud Loader"
@@ -199224,7 +199224,7 @@ rule apt_ta410_flowcloud_rtti {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_ta410_flowcloud_rtti.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_ta410_flowcloud_rtti.yar"
         id = "c6a18c08-8b98-46d7-a6c3-dc171c7791ac"
         version = "1.0"
         description = "Detects FlowCloud via RTTI"
@@ -199245,7 +199245,7 @@ rule apt_ta428_tmanger_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_ta428_tmanger_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_ta428_tmanger_strings.yar"
         id = "f600404d-3f93-4e3f-bba7-9f519f67c6cb"
         version = "1.0"
         description = "Detects Tmanger malware"
@@ -199275,7 +199275,7 @@ rule apt_tealkurma_snappytcp_reverse_shell_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_tealkurma_snappytcp_reverse_shell_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_tealkurma_snappytcp_reverse_shell_strings.yar"
         id = "e842825c-546c-475a-bc94-7e97aea4e9e0"
         version = "1.0"
         description = "Detects TealKurma SnappyTCP reverse shell"
@@ -199300,7 +199300,7 @@ rule apt_tealkurma_snappytcp_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_tealkurma_snappytcp_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_tealkurma_snappytcp_strings.yar"
         id = "6bbee6d6-f490-4550-bd61-a643f93a8788"
         version = "1.0"
         description = "Detects TealKurma SnappyTCP shell script"
@@ -199322,7 +199322,7 @@ rule apt_toddycat_toddybox_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_toddycat_toddybox_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_toddycat_toddybox_strings.yar"
         id = "fde3df24-ebd7-4327-998e-bddaa08835da"
         version = "1.0"
         description = "Detects ToddyCat's ToddyBox binary"
@@ -199350,7 +199350,7 @@ rule apt_toddycat_tomberbil_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_toddycat_tomberbil_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_toddycat_tomberbil_strings.yar"
         id = "b16f4d35-ea59-4439-8ddb-2c0415b97b9b"
         version = "1.0"
         description = "Detects TomBerBil password stealer"
@@ -199376,7 +199376,7 @@ rule apt_toddycat_waexp_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_toddycat_waexp_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_toddycat_waexp_strings.yar"
         id = "1bbb3e81-14a9-4bda-b647-b6f5255e9a16"
         version = "1.0"
         description = "Detects WAExp based on strings"
@@ -199398,7 +199398,7 @@ rule apt_toneshell_loader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_toneshell_loader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_toneshell_loader.yar"
         id = "b4bf284b-cab6-455e-a1c1-ad341d43bfdd"
         version = "1.0"
         description = "Detects loader of ToneShell (exception based)"
@@ -199442,7 +199442,7 @@ rule apt_toneshell_shellcode {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_toneshell_shellcode.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_toneshell_shellcode.yar"
         id = "5ac8d2e9-dbeb-42f9-8343-1281510d4411"
         version = "1.0"
         description = "Detects first bytes of ToneShell used to call the shellcode or the code to check the MagicNumber (0x17 0x03 0x03)"
@@ -199480,7 +199480,7 @@ rule apt_tortoiseshell_imaploader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_tortoiseshell_imaploader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_tortoiseshell_imaploader.yar"
         id = "e1706b59-5c94-4fbf-8560-0022ca631d1d"
         version = "1.0"
         description = "Detects IMAPLoader malware"
@@ -199503,7 +199503,7 @@ rule apt_tortoiseshell_wateringhole_script {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_tortoiseshell_wateringhole_script.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_tortoiseshell_wateringhole_script.yar"
         id = "58c5ae66-fe09-497c-80bf-20feee4d95e7"
         version = "1.0"
         description = "Detect's Tortoiseshell WH script"
@@ -199529,7 +199529,7 @@ rule apt_turla_comlook {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_turla_comlook.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_turla_comlook.yar"
         id = "c3bf886b-f952-47f9-aff6-3cd74c27077d"
         version = "1.0"
         description = "Detects Class and Method names used inside ComLook"
@@ -199564,7 +199564,7 @@ rule apt_turla_kazuar_variant_2023 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_turla_kazuar_variant_2023.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_turla_kazuar_variant_2023.yar"
         id = "51e9de6a-5d8a-4627-8063-b70f78e78726"
         version = "1.0"
         description = "New variant of Kazuar observed in 2023"
@@ -199585,7 +199585,7 @@ rule apt_uac0099_lonepage {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_uac0099_lonepage.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_uac0099_lonepage.yar"
         id = "007f62f5-da5c-4df7-8b5c-5ed815ce6993"
         version = "1.0"
         description = "Detects LonePage vbs malware"
@@ -199619,7 +199619,7 @@ rule apt_uac0154_malicious_html_smuggling {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_uac0154_malicious_html_smuggling.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_uac0154_malicious_html_smuggling.yar"
         id = "923d11e5-6332-456d-8aff-ae7fb76193a8"
         version = "1.0"
         description = "UAC-0154 Infection chain"
@@ -199640,7 +199640,7 @@ rule apt_uac0154_powershell_infection_chain_1 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_uac0154_powershell_infection_chain_1.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_uac0154_powershell_infection_chain_1.yar"
         id = "428eb021-b37f-4db5-8cab-ca2f6dd2e202"
         version = "1.0"
         description = "UAC-0154 Infection chain"
@@ -199662,7 +199662,7 @@ rule apt_uac0154_powershell_infection_chain_2 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_uac0154_powershell_infection_chain_2.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_uac0154_powershell_infection_chain_2.yar"
         id = "6fe37d52-9bd3-4aa8-83ba-15399bd1b66c"
         version = "1.0"
         description = "UAC-0154 Infection chain"
@@ -199685,7 +199685,7 @@ rule apt_unc3524_quietexit_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_unc3524_quietexit_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_unc3524_quietexit_strings.yar"
         id = "1bfa9baa-40a3-4ad7-83dc-f9340fbed180"
         version = "1.0"
         description = "Detect the QUIETEXIT malware used by UNC3524"
@@ -199712,7 +199712,7 @@ rule apt_unc4990_emptyspace_pyc {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_unc4990_emptyspace_pyc.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_unc4990_emptyspace_pyc.yar"
         id = "d970fd9c-1ce5-471c-96a1-146250f36b89"
         version = "1.0"
         description = "Detects Python Bytecode of EmptySpace"
@@ -199759,7 +199759,7 @@ rule apt_unc4990_explorer_ps1 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_unc4990_explorer_ps1.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_unc4990_explorer_ps1.yar"
         id = "2e1abbbf-f9b7-4147-b7da-3544cbc4a5f1"
         version = "1.0"
         description = "Detects powershell script (explorer.ps1)"
@@ -199782,7 +199782,7 @@ rule apt_unc4990_explorer_ps1_reverse_b64 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_unc4990_explorer_ps1_reverse_b64.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_unc4990_explorer_ps1_reverse_b64.yar"
         id = "35c3ffb2-2ced-426c-ac3f-a8cd0c357672"
         version = "1.0"
         description = "Detects reverse base64 files (explorer.ps1)"
@@ -199803,7 +199803,7 @@ rule apt_unk_batcopier_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_unk_batcopier_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_unk_batcopier_strings.yar"
         id = "eb76bbd0-a722-4fec-a4a7-c48c70a1880b"
         version = "1.0"
         description = "Detects BatCopier variant"
@@ -199825,7 +199825,7 @@ rule apt_unk_dex_china_freedom_trap_spyware {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_unk_dex_china_freedom_trap_spyware.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_unk_dex_china_freedom_trap_spyware.yar"
         id = "3d66b6b8-8397-441a-a337-4a282df39591"
         version = "1.0"
         description = "Detects China Freedom Trap spyware dex file"
@@ -199860,7 +199860,7 @@ rule apt_unk_hrserv_memory_commands_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_unk_hrserv_memory_commands_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_unk_hrserv_memory_commands_strings.yar"
         id = "1b5f442a-e758-4bd5-a612-8b504a542d29"
         version = "1.0"
         description = "Detects HrServ web shell memory commands"
@@ -199883,7 +199883,7 @@ rule apt_unk_hrserv_webshell_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_unk_hrserv_webshell_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_unk_hrserv_webshell_strings.yar"
         id = "684fd41c-9ea6-4f4e-8db4-82325a2ff80b"
         version = "1.0"
         description = "Detects HrServ web shell based on strings"
@@ -199910,7 +199910,7 @@ rule apt_unk_malicious_lnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_unk_malicious_lnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_unk_malicious_lnk.yar"
         id = "d2248803-7ddf-4cde-ab6a-78b20e760919"
         version = "1.0"
         description = "Detects a malicious LNK used by an APT"
@@ -199935,7 +199935,7 @@ rule apt_unknown_sessionmanageriis_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_unknown_sessionmanageriis_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_unknown_sessionmanageriis_strings.yar"
         id = "7d55dd82-509f-444d-a1ba-6417b51f392f"
         version = "1.0"
         description = "Detects the IIS SessionManager backdoor"
@@ -199962,7 +199962,7 @@ rule apt_uta0178_javascript_inclusion_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_uta0178_javascript_inclusion_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_uta0178_javascript_inclusion_strings.yar"
         id = "af816c35-1f00-47ea-86ee-c034607c625e"
         version = "1.0"
         description = "Detects UTA0178 malicious inclusion strings"
@@ -199989,7 +199989,7 @@ rule apt_uta0218_upstyle_backdoor_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_uta0218_upstyle_backdoor_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_uta0218_upstyle_backdoor_strings.yar"
         id = "098fbad7-efaf-4198-83de-208c2ae16f89"
         version = "1.0"
         description = "Detects UPSTYLE backdoor"
@@ -200020,7 +200020,7 @@ rule apt_win_disabledefender {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_win_disabledefender.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_win_disabledefender.yar"
         id = "a7b124ab-4c9d-47c0-a59e-211cc713b9b3"
         version = "1.0"
         description = "detects strings and imphash"
@@ -200042,7 +200042,7 @@ rule apt_windows_wip19_screencap {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_windows_wip19_screencap.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_windows_wip19_screencap.yar"
         id = "ebf5d2c5-81c9-45c3-aa61-05870f800f6b"
         version = "1.0"
         description = "Detects ScreenCap resource"
@@ -200061,7 +200061,7 @@ rule apt_yemen_apk_guardzoo {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/apt_yemen_apk_guardzoo.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/apt_yemen_apk_guardzoo.yar"
         id = "f4004e7c-2904-46ea-a3e6-2bdd3e704fea"
         version = "1.0"
         description = "Detects Dex files containing GuardZoo strings."
@@ -200105,7 +200105,7 @@ rule backdoor_blueshell {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_blueshell.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_blueshell.yar"
         id = "8f1cd966-c4d8-44f9-8cd5-4f5277332546"
         version = "1.0"
         description = "Detects BlueShell backdoor"
@@ -200132,7 +200132,7 @@ rule backdoor_lin_bifrost {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_lin_bifrost.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_lin_bifrost.yar"
         id = "9726b5f5-8cc3-4fad-950b-f20cac04d496"
         version = "1.0"
         description = "Detect the Bifrost backdor based on strings"
@@ -200156,7 +200156,7 @@ rule backdoor_lin_bpfdoor {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_lin_bpfdoor.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_lin_bpfdoor.yar"
         id = "1776ff6f-6fbb-4a81-bcad-c43b5117c67c"
         version = "1.0"
         description = "Detect the BPFDoor backdoor used by the Chinese TA Red Menshen"
@@ -200182,7 +200182,7 @@ rule backdoor_lin_sysupdate {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_lin_sysupdate.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_lin_sysupdate.yar"
         id = "9cb806cf-4ca1-44d8-809a-58cc5f364fb8"
         version = "1.0"
         description = "Detect the SysUpdate malware"
@@ -200206,7 +200206,7 @@ rule backdoor_mul_sparkrat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_mul_sparkrat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_mul_sparkrat.yar"
         id = "cd818207-f8ec-41fa-abef-c29d481c7897"
         version = "1.0"
         description = "Detect SparkRAT using string found in the source code"
@@ -200269,7 +200269,7 @@ rule backdoor_mul_supershell_client {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_mul_supershell_client.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_mul_supershell_client.yar"
         id = "3498ca9e-a165-4dda-bc15-2e5d6d43d9c1"
         version = "1.0"
         description = "Detect the Supershell client (unpacked) by looking for github references"
@@ -200294,7 +200294,7 @@ rule backdoor_opensource_northstar_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_opensource_northstar_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_opensource_northstar_strings.yar"
         id = "6bf2f428-ec1a-4115-9c5e-258e9176969a"
         version = "1.0"
         description = "Detects the NorthStar Backdoor strings"
@@ -200319,7 +200319,7 @@ rule backdoor_oyster {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_oyster.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_oyster.yar"
         id = "f95f98ea-1e52-45ae-8abf-a986f95d4ab2"
         version = "1.0"
         description = "Detects files related to the Oyster backdoor."
@@ -200339,7 +200339,7 @@ rule backdoor_powershellempire_batlauchers {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_powershellempire_batlauchers.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_powershellempire_batlauchers.yar"
         id = "ad371665-ec59-45c8-9d99-2a675842c384"
         version = "1.0"
         description = "Detect BAT launchers for Empire"
@@ -200360,7 +200360,7 @@ rule backdoor_powershellempire_csharp {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_powershellempire_csharp.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_powershellempire_csharp.yar"
         id = "952e8e9b-8e4d-4550-9cf4-7ffd2f9d0672"
         version = "1.0"
         description = "Detects CSharp version of Empire"
@@ -200387,7 +200387,7 @@ rule backdoor_powershellempire_gen {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_powershellempire_gen.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_powershellempire_gen.yar"
         id = "36050a5b-bdca-45cd-8e26-7129fdcbf1e8"
         version = "1.0"
         description = "Detects EmpirePowershell"
@@ -200407,7 +200407,7 @@ rule backdoor_powershellempire_python {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_powershellempire_python.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_powershellempire_python.yar"
         id = "c2913f60-46a2-42c1-8569-72568eaddaed"
         version = "1.0"
         description = "Detects Empire Python version"
@@ -200427,7 +200427,7 @@ rule backdoor_powershellempire_sharpire {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_powershellempire_sharpire.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_powershellempire_sharpire.yar"
         id = "fed21fbd-52ed-4649-a1ff-56eae57fc9ef"
         version = "1.0"
         description = "Detect Sharpire version of Empire"
@@ -200450,7 +200450,7 @@ rule backdoor_sandman_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_sandman_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_sandman_strings.yar"
         id = "7bac7a1e-7d4a-4410-9ad4-1c85beb6faaf"
         version = "1.0"
         description = "Detect the Sandman backdoor based on strings"
@@ -200477,7 +200477,7 @@ rule backdoor_win_andardoor {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_andardoor.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_andardoor.yar"
         id = "27f28f6e-b8fd-41dc-88a8-92f5a125a807"
         version = "1.0"
         description = "Detect the Andardoor backdoor used by Andariel"
@@ -200512,7 +200512,7 @@ rule backdoor_win_blackrat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_blackrat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_blackrat.yar"
         id = "3a5a6290-6344-45ce-8929-ea5a4451840f"
         version = "1.0"
         description = "Detect Andariel's Black RAT malware"
@@ -200546,7 +200546,7 @@ rule backdoor_win_feedload {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_feedload.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_feedload.yar"
         id = "29cc46c4-7ed7-4a34-9749-a8ba8d37eb4c"
         version = "1.0"
         author = "Sekoia.io"
@@ -200565,7 +200565,7 @@ rule backdoor_win_foresttiger {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_foresttiger.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_foresttiger.yar"
         id = "d3128da2-a86d-4db8-9b75-2f3048831c7e"
         version = "1.0"
         description = "Detect Lazarus' malware ForestTiger"
@@ -200590,7 +200590,7 @@ rule backdoor_win_headertip {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_headertip.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_headertip.yar"
         id = "82899406-4ec3-41d2-bcc1-bdd1ee440e77"
         version = "1.0"
         description = "Detect HeaderTip backdoor used by the Chinese threat actor Scarab. This backdoor has its hardcoded C2 in strings"
@@ -200615,7 +200615,7 @@ rule backdoor_win_ketrum2 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_ketrum2.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_ketrum2.yar"
         id = "afcc349a-d44b-4b66-b86f-c62e700fa899"
         version = "1.0"
         description = "Detect Ke3chang's Ketrum backdoor version 2"
@@ -200651,7 +200651,7 @@ rule backdoor_win_kimsuky {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_kimsuky.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_kimsuky.yar"
         id = "db927d1c-34cf-4501-a6ce-3e8ecdefc5a3"
         version = "1.0"
         description = "Detect the backdoors used by Kimsuky based on specific PE ressources"
@@ -200690,7 +200690,7 @@ rule backdoor_win_mgbot_main {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_mgbot_main.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_mgbot_main.yar"
         id = "528baa11-58d5-470a-bd6d-963d4ac75d97"
         version = "1.0"
         description = "Detect MgBot main.dll file"
@@ -200726,7 +200726,7 @@ rule backdoor_win_minibike {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_minibike.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_minibike.yar"
         id = "d758c41a-279c-4706-9cf3-87740e45f71d"
         version = "1.0"
         description = "Detect the MINIBIKE malware"
@@ -200764,7 +200764,7 @@ rule backdoor_win_minibus {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_minibus.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_minibus.yar"
         id = "f88bcf15-9a9f-4d84-adc6-db1db55fe93c"
         version = "1.0"
         description = "Detect the MINIBUS backdoor used by UNC1549 since August 2023"
@@ -200806,7 +200806,7 @@ rule backdoor_win_nukesped_andariel {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_nukesped_andariel.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_nukesped_andariel.yar"
         id = "a3601f0b-5782-4546-ac22-8a0514791f8f"
         version = "1.0"
         description = "Detect the NukeSped variant type 1 used by Andariel in October 2023"
@@ -200826,7 +200826,7 @@ rule backdoor_win_rokrat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_rokrat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_rokrat.yar"
         id = "97a3acc1-4120-4d67-a6ad-fa204f2fd7f5"
         version = "1.0"
         description = "Detect the RokRAT malware"
@@ -200861,7 +200861,7 @@ rule backdoor_win_rollsling {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_rollsling.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_rollsling.yar"
         id = "5ef23b9c-5bc5-4f02-b1b4-1af18a03241a"
         version = "1.0"
         description = "Detect Lazarus' RollSling malware (aka LazarLoader)"
@@ -200886,7 +200886,7 @@ rule backdoor_win_spacecolon {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_spacecolon.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_spacecolon.yar"
         id = "ae09f0e2-e913-44d5-abe1-715170368cc8"
         version = "1.0"
         description = "Finds Spacecolon samples based on specific strings (ScHackTool component)"
@@ -200929,7 +200929,7 @@ rule backdoor_win_sponsor {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_sponsor.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_sponsor.yar"
         id = "d410cdb7-a2a8-481e-a90a-49ef15a7a0e3"
         version = "1.0"
         description = "Detect the Sponsor backdoor"
@@ -200957,7 +200957,7 @@ rule backdoor_win_volgmer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_volgmer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_volgmer.yar"
         id = "9468a66d-787c-488f-937b-22617c7a2ded"
         version = "1.0"
         description = "Detect the NukeSped variant called Volgmer used by Andariel"
@@ -200993,7 +200993,7 @@ rule backdoor_win_winordll64 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_win_winordll64.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_win_winordll64.yar"
         id = "86a32538-bc69-47ea-9842-4af360588c27"
         version = "1.0"
         description = "Detect the WinorDLL64 backdoor"
@@ -201017,7 +201017,7 @@ rule backdoor_xploitspy_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backdoor_xploitspy_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backdoor_xploitspy_strings.yar"
         id = "0aa86c2e-dba6-4ef4-a47e-f1b43e04f1f3"
         version = "1.0"
         description = "Detects XploitSPY DEX file"
@@ -201049,7 +201049,7 @@ rule backoor_win_gobear {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backoor_win_gobear.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backoor_win_gobear.yar"
         id = "f922bf1b-652e-4a2f-91e9-76ecd2e3bf6a"
         version = "1.0"
         description = "Detect the GoBear backdoor used by Kimsuky"
@@ -201068,7 +201068,7 @@ rule backoor_win_tinyturla_ng {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/backoor_win_tinyturla_ng.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/backoor_win_tinyturla_ng.yar"
         id = "019043bb-0212-4b73-bc93-03e9a746d28d"
         version = "1.0"
         description = "Detect the TinyTurla-NG backdoor used by Turla"
@@ -201098,7 +201098,7 @@ rule bot_lin_enemybot_april22 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/bot_lin_enemybot_april22.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/bot_lin_enemybot_april22.yar"
         id = "5778c653-39ce-4f5d-b10b-1503b74e5041"
         version = "1.0"
         description = "Detect enemybot based on command line observed in strings"
@@ -201128,7 +201128,7 @@ rule bot_lin_kinsing_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/bot_lin_kinsing_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/bot_lin_kinsing_strings.yar"
         id = "ce41b6d0-bc22-4a85-a3bb-ed3234871524"
         version = "1.0"
         description = "Catch Kinsing malware based on strings"
@@ -201155,7 +201155,7 @@ rule bot_lin_lucifer_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/bot_lin_lucifer_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/bot_lin_lucifer_strings.yar"
         id = "c341b6d0-bc22-4a85-aebb-ed323487f524"
         version = "1.0"
         description = "Catch Lucifer DDoS - lin version - malware based on strings"
@@ -201179,7 +201179,7 @@ rule bot_lin_xorddos_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/bot_lin_xorddos_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/bot_lin_xorddos_strings.yar"
         id = "2f5c70a3-fe3f-4091-905d-d779bd0cb2cd"
         version = "1.0"
         description = "Catch XORDDoS strings"
@@ -201200,7 +201200,7 @@ rule bot_lin_zerobot_dec22 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/bot_lin_zerobot_dec22.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/bot_lin_zerobot_dec22.yar"
         id = "ce028297-a526-4a6a-95db-8762fb5895f6"
         version = "1.0"
         description = "Detect the linux Zerobot implant using specific strings"
@@ -201234,7 +201234,7 @@ rule bot_win_yamabot {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/bot_win_yamabot.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/bot_win_yamabot.yar"
         id = "9f5b85c4-59e3-448f-b054-5b4932ee89bb"
         version = "1.0"
         description = "Detect the Yamabot implant used by Lazarus"
@@ -201258,7 +201258,7 @@ rule botnet_lin_tsunami {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/botnet_lin_tsunami.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/botnet_lin_tsunami.yar"
         id = "65d2ff89-064f-489a-a215-33197926a62d"
         version = "1.0"
         description = "Catch tsunami botnet based on string"
@@ -201283,7 +201283,7 @@ rule builder_win_royalroad_rtf {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/builder_win_royalroad_rtf.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/builder_win_royalroad_rtf.yar"
         id = "065e798b-eadd-4aac-a444-de61b75f0273"
         description = "Detects RoyalRoad weaponized RTF documents"
         creation_date = "2022-06-23"
@@ -201302,7 +201302,7 @@ rule bumblebee_loader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/bumblebee_loader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/bumblebee_loader.yar"
         id = "8fd795c7-6896-498c-a892-de9da6427b60"
         version = "1.0"
         description = "Detect the BUMBLEBEE loader"
@@ -201324,7 +201324,7 @@ rule bumblebee_vhd {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/bumblebee_vhd.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/bumblebee_vhd.yar"
         id = "0a9d1ffa-a3ff-4b15-b660-b4c132d5a415"
         version = "1.0"
         description = "BumbleBee new infection vector via VHD file and powershell second stage"
@@ -201348,7 +201348,7 @@ rule clipper_win_atlas_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/clipper_win_atlas_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/clipper_win_atlas_strings.yar"
         id = "f08c6af6-c325-4f7d-8686-575b25550d6a"
         version = "1.0"
         description = "Detects Atlas Clipper"
@@ -201374,7 +201374,7 @@ rule clipper_win_cryptoclippy {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/clipper_win_cryptoclippy.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/clipper_win_cryptoclippy.yar"
         id = "eaa98a8e-e29e-43a4-8b2d-2137d33d4116"
         version = "1.0"
         description = "Finds CryptoClippy samples"
@@ -201403,7 +201403,7 @@ rule clwiper_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/clwiper_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/clwiper_strings.yar"
         id = "91e531e2-8548-460f-88a8-cc09abb901e0"
         version = "1.0"
         author = "Sekoia.io"
@@ -201427,7 +201427,7 @@ rule crime_sload_mainpowershellimplant {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/crime_sload_mainpowershellimplant.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/crime_sload_mainpowershellimplant.yar"
         id = "09d268e7-d688-4390-856e-9e9ed47aec04"
         version = "1.0"
         description = "Detects the main PowerShell implant"
@@ -201462,7 +201462,7 @@ rule crime_sload_powershellarchiveexfiltrator_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/crime_sload_powershellarchiveexfiltrator_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/crime_sload_powershellarchiveexfiltrator_strings.yar"
         id = "3934696a-2116-49cb-9f75-3740767ad6f3"
         version = "1.0"
         author = "Sekoia.io"
@@ -201482,7 +201482,7 @@ rule crime_sload_scheduledtask_dropper_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/crime_sload_scheduledtask_dropper_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/crime_sload_scheduledtask_dropper_strings.yar"
         id = "01c51da8-71a5-449f-a609-933c37bc2e63"
         version = "1.0"
         author = "Sekoia.io"
@@ -201502,7 +201502,7 @@ rule crime_sload_vbs_downloader_strings_1 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/crime_sload_vbs_downloader_strings_1.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/crime_sload_vbs_downloader_strings_1.yar"
         id = "77ff0d21-9249-43b2-9a6d-87988a2dec3b"
         version = "1.0"
         description = "Detects an sLoad downloader based on strings"
@@ -201523,7 +201523,7 @@ rule crime_sload_vbs_wsf_downloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/crime_sload_vbs_wsf_downloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/crime_sload_vbs_wsf_downloader.yar"
         id = "55d87205-5f8f-479a-a616-bf3fce571f03"
         version = "1.0"
         description = "Detects sLoad Downloader"
@@ -201545,7 +201545,7 @@ rule crime_sload_zip_archives {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/crime_sload_zip_archives.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/crime_sload_zip_archives.yar"
         id = "5335ad65-bca5-4937-8634-46cbd7aa1b0e"
         version = "1.0"
         description = "Detects ZIP archives used by sLOad"
@@ -201568,7 +201568,7 @@ rule crimeware_njrat_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/crimeware_njrat_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/crimeware_njrat_strings.yar"
         id = "215807ae-fbcb-478d-8941-e0787b883669"
         version = "1.0"
         description = "Detects njRAT based on some strings"
@@ -201596,7 +201596,7 @@ rule crybercrime_prophetspider_proxy {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/crybercrime_prophetspider_proxy.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/crybercrime_prophetspider_proxy.yar"
         id = "b7637fc3-bf81-40c4-869c-1c283574e0a7"
         version = "1.0"
         description = "Detects the Winntaa decryption loop or imphash"
@@ -201639,7 +201639,7 @@ rule crypter_vbs_to_exe {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/crypter_vbs_to_exe.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/crypter_vbs_to_exe.yar"
         id = "33ed286f-3055-452e-952b-abaf11a543a1"
         version = "1.0"
         description = "first stage of Crypter-VBS-to-EXE dropped on infected hosted"
@@ -201662,7 +201662,7 @@ rule crypter_win_dotrunpex {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/crypter_win_dotrunpex.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/crypter_win_dotrunpex.yar"
         id = "6fb4ffe0-3a5c-432c-8ae2-404bb5960c30"
         version = "1.0"
         description = "Detect the dotRunpeX crypter based on strings"
@@ -201681,7 +201681,7 @@ rule darkriver_encodedurl {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/darkriver_encodedurl.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/darkriver_encodedurl.yar"
         id = "60f1676f-dade-4376-9980-f510dff52ae5"
         version = "1.0"
         description = "Detects encoding URL inside docx documents"
@@ -201706,7 +201706,7 @@ rule dotnet_injector_new_payload {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/dotnet_injector_new_payload.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/dotnet_injector_new_payload.yar"
         id = "b0a1d471-5381-4fa8-8563-7e72ecd15bed"
         version = "1.0"
         description = "New dotnet injector"
@@ -201738,7 +201738,7 @@ rule downloader_kimsuky_lnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/downloader_kimsuky_lnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/downloader_kimsuky_lnk.yar"
         id = "3831d115-7874-4bc9-aeb4-d2cb9bc2b5c9"
         version = "1.0"
         description = "Detect Kimsuky LNK"
@@ -201764,7 +201764,7 @@ rule downloader_mac_rustbucket {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/downloader_mac_rustbucket.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/downloader_mac_rustbucket.yar"
         id = "5a003b68-ad9a-47f9-b157-dd898181dac2"
         version = "1.0"
         description = "RustBucket fake PDF reader"
@@ -201799,7 +201799,7 @@ rule downloader_mac_rustbucket_swiftloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/downloader_mac_rustbucket_swiftloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/downloader_mac_rustbucket_swiftloader.yar"
         id = "bdbc95db-5d58-4c96-91f9-34b653e67f50"
         version = "1.0"
         description = "Detect the file com.EdoneViewer in the new version of RustBucker 2023-10"
@@ -201822,7 +201822,7 @@ rule downloader_mac_smooth_operator {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/downloader_mac_smooth_operator.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/downloader_mac_smooth_operator.yar"
         id = "c132b3f0-f536-4a66-bcf8-2a95c258c414"
         version = "1.0"
         description = "Detect the Smooth_Operator malware"
@@ -201842,7 +201842,7 @@ rule downloader_win_andarloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/downloader_win_andarloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/downloader_win_andarloader.yar"
         id = "96dd737e-601c-4370-9fa6-4bbafafae203"
         version = "1.0"
         description = "Detect the AndarLoader downloader used by Andariel"
@@ -201863,7 +201863,7 @@ rule downloader_win_apt33_tickler {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/downloader_win_apt33_tickler.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/downloader_win_apt33_tickler.yar"
         id = "e1f704d6-d527-479a-8311-d286c06768ac"
         version = "1.0"
         description = "Detect the downloader used by APT33 to diwnload Tickler"
@@ -201893,7 +201893,7 @@ rule downloader_win_cobianrat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/downloader_win_cobianrat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/downloader_win_cobianrat.yar"
         id = "7a86c17f-bf4e-4465-9488-244b75fc36f1"
         version = "1.0"
         description = "Detect CobianRAT downloader"
@@ -201920,7 +201920,7 @@ rule downloader_win_curl_agent {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/downloader_win_curl_agent.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/downloader_win_curl_agent.yar"
         id = "ddeb2d8f-1b10-4a33-b768-d19412e8551a"
         version = "1.0"
         description = "Detect the downloader used by Bluenoroff to install it CurlAgent"
@@ -201943,7 +201943,7 @@ rule downloader_win_donot {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/downloader_win_donot.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/downloader_win_donot.yar"
         id = "31b153cc-a4b9-40a0-8bcb-ce1370645b4b"
         version = "1.0"
         description = "Detect the DoNot's downloader malware. There are big binaries in downloader strings."
@@ -201966,7 +201966,7 @@ rule downloader_win_fake_tor_browser {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/downloader_win_fake_tor_browser.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/downloader_win_fake_tor_browser.yar"
         id = "6b070ba6-490b-43c2-9a01-65812d829eeb"
         version = "1.0"
         description = "Detect fake TOR browser used to spy Chinese TOR users"
@@ -201985,7 +201985,7 @@ rule downloader_win_newsterminal {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/downloader_win_newsterminal.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/downloader_win_newsterminal.yar"
         id = "2f9aae45-e3bd-4d87-b336-5d141738952b"
         version = "1.0"
         description = "Detect the PowerShell based downloader used by APT42 called NEWSTERMINAL"
@@ -202009,7 +202009,7 @@ rule downloader_win_search {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/downloader_win_search.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/downloader_win_search.yar"
         id = "8094ddda-6294-4dee-93cb-de79aaed1ec6"
         version = "1.0"
         description = "'Search.exe' script used by APT42"
@@ -202031,7 +202031,7 @@ rule dropper_mac_lazarus_manuscrypt {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/dropper_mac_lazarus_manuscrypt.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/dropper_mac_lazarus_manuscrypt.yar"
         id = "6138bd0c-1fcf-4586-b2b6-29955c7d6266"
         version = "1.0"
         description = "MacOS Manuscrypt dropped by TraderTraitor"
@@ -202056,7 +202056,7 @@ rule dropper_win_konni_cab {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/dropper_win_konni_cab.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/dropper_win_konni_cab.yar"
         id = "87a209d5-667a-4a81-837a-660ab98c33c8"
         version = "1.0"
         description = "Detect the CAB files used to drop the KONNI malware"
@@ -202078,7 +202078,7 @@ rule dropper_win_ninerat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/dropper_win_ninerat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/dropper_win_ninerat.yar"
         id = "798e3bee-4cee-4647-abda-3c3dcc602f0a"
         version = "1.0"
         description = "NineRAT dropper"
@@ -202120,7 +202120,7 @@ rule dropper_win_romcom_dropper {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/dropper_win_romcom_dropper.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/dropper_win_romcom_dropper.yar"
         id = "ca1b7114-5a83-4620-a9e2-8228df2be7b1"
         version = "1.0"
         description = "Detect the dropper of RomCom malware"
@@ -202152,7 +202152,7 @@ rule dropper_win_selfau3 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/dropper_win_selfau3.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/dropper_win_selfau3.yar"
         id = "2d005a54-b013-40e9-b88a-30454e4b22af"
         version = "1.0"
         description = "Finds SelfAU3 Dropper samples based on specific strings"
@@ -202180,7 +202180,7 @@ rule emmenhtal_strings_hta_exe {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/emmenhtal_strings_hta_exe.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/emmenhtal_strings_hta_exe.yar"
         id = "64e08610-e8a4-4edd-8f6b-d4e8d2b47d87"
         version = "1.0"
         description = "Emmenhtal Loader string"
@@ -202205,7 +202205,7 @@ rule evilnumpayload_fmtstr {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/evilnumpayload_fmtstr.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/evilnumpayload_fmtstr.yar"
         id = "980c58e4-e04d-4076-a92e-2c04ced19ece"
         version = "1.1"
         description = "Detect payload of EvilNum"
@@ -202237,7 +202237,7 @@ rule exploit_cve20191458_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/exploit_cve20191458_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/exploit_cve20191458_strings.yar"
         id = "0be4a550-0f0a-4596-ab32-aafaececf919"
         version = "1.0"
         description = "Detects compiled exploit for CVE-2019-1458 (Generic)"
@@ -202262,7 +202262,7 @@ rule exploit_ez_pwnkit_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/exploit_ez_pwnkit_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/exploit_ez_pwnkit_strings.yar"
         id = "24301f35-8174-4e0d-b14a-fc7e45a29b26"
         version = "1.0"
         description = "Detects ez-pwnkit exploit"
@@ -202284,7 +202284,7 @@ rule exploit_linux_eop_cve20177308_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/exploit_linux_eop_cve20177308_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/exploit_linux_eop_cve20177308_strings.yar"
         id = "72d225dd-386c-47d5-afb3-c6712c0bdd9a"
         version = "1.0"
         description = "Detects CVE-2017-7308 exploit"
@@ -202306,7 +202306,7 @@ rule exploit_linux_eop_cve202121974_exploit_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/exploit_linux_eop_cve202121974_exploit_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/exploit_linux_eop_cve202121974_exploit_strings.yar"
         id = "8e1fbbe5-7d51-48b4-80d5-90abff8cab9e"
         version = "1.0"
         description = "Detects CVE-2021-21974 Local Privesc exploit"
@@ -202328,7 +202328,7 @@ rule exploit_linux_eop_dirtyc0w_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/exploit_linux_eop_dirtyc0w_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/exploit_linux_eop_dirtyc0w_strings.yar"
         id = "f0551e56-b08f-4f6f-81df-f30fbb8ee7b8"
         version = "1.0"
         description = "Detects DirtyCow exploit"
@@ -202349,7 +202349,7 @@ rule exploit_linux_eop_dirtypipe_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/exploit_linux_eop_dirtypipe_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/exploit_linux_eop_dirtypipe_strings.yar"
         id = "712d8a01-576e-4f43-a930-63dcdc535d93"
         version = "1.0"
         description = "Detects DirtyPipe Local Privesc exploit"
@@ -202371,7 +202371,7 @@ rule exploit_linux_eop_polkit_pkexec_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/exploit_linux_eop_polkit_pkexec_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/exploit_linux_eop_polkit_pkexec_strings.yar"
         id = "de45c29e-432a-4e4f-b700-a016341d56d2"
         version = "1.0"
         description = "Detects Polkit Local Privesc exploit"
@@ -202392,7 +202392,7 @@ rule exploit_linux_eop_pwnkit_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/exploit_linux_eop_pwnkit_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/exploit_linux_eop_pwnkit_strings.yar"
         id = "8637c602-62da-4983-bcb7-ba546fb2ed82"
         version = "1.0"
         description = "Detects Pwnkit Local Privesc exploit"
@@ -202417,7 +202417,7 @@ rule exploit_linux_eop_rationallove_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/exploit_linux_eop_rationallove_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/exploit_linux_eop_rationallove_strings.yar"
         id = "e71e026e-ca2c-42b7-b552-b3fd013676db"
         version = "1.0"
         description = "Detects RationalLove Local Privesc exploit"
@@ -202438,7 +202438,7 @@ rule exploit_linux_eop_ubuntu_overlayfs_local_privesc_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/exploit_linux_eop_ubuntu_overlayfs_local_privesc_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/exploit_linux_eop_ubuntu_overlayfs_local_privesc_strings.yar"
         id = "5e0e73f5-4cb3-4a79-adac-578b17ed7660"
         version = "1.0"
         description = "Detects Ubuntu OverlayFS Local Privesc exploit"
@@ -202462,7 +202462,7 @@ rule gen_empire_onedrive_stager {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/gen_empire_onedrive_stager.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/gen_empire_onedrive_stager.yar"
         id = "2053416f-1f53-491e-9c70-787a04362d16"
         version = "1.0"
         description = "Detects the Empire OneDrive stager"
@@ -202482,7 +202482,7 @@ rule guerrilla_lemongroup {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/guerrilla_lemongroup.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/guerrilla_lemongroup.yar"
         id = "df635b5a-a19a-48ab-9a3a-9723e265c71d"
         version = "1.0"
         author = "Sekoia.io"
@@ -202514,7 +202514,7 @@ rule guloader_lnk_file {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/guloader_lnk_file.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/guloader_lnk_file.yar"
         id = "ecc07753-0910-445b-bf84-911b17195894"
         version = "1.0"
         description = "LNK file delivering Guloader"
@@ -202536,7 +202536,7 @@ rule guloader_powershell_1 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/guloader_powershell_1.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/guloader_powershell_1.yar"
         id = "28c68991-db8b-4f00-b3a3-17286418a4ed"
         version = "1.0"
         description = "Powershell downloading decoy and delivering GuLoader"
@@ -202558,7 +202558,7 @@ rule guloader_unpacker {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/guloader_unpacker.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/guloader_unpacker.yar"
         id = "dee4cad4-e3b4-4a12-860b-ff750b119fa8"
         version = "1.0"
         description = "GuLoader Unpacker"
@@ -202582,7 +202582,7 @@ rule guloader_unpacker_decoded {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/guloader_unpacker_decoded.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/guloader_unpacker_decoded.yar"
         id = "ca3f4fce-b3a1-4672-a2ca-29ea347eb23d"
         version = "1.0"
         description = "GuLoader Unpacker b64 decoded"
@@ -202604,7 +202604,7 @@ rule guloader_vbscript {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/guloader_vbscript.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/guloader_vbscript.yar"
         id = "3472e403-b1e6-4fdf-9770-af42d505b556"
         version = "1.0"
         description = "visual basic script delivering GuLoader"
@@ -202625,7 +202625,7 @@ rule hacktool_credentialkatz {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_credentialkatz.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_credentialkatz.yar"
         id = "4795d131-2625-40ca-bca6-02aac5030b55"
         version = "1.0"
         description = "Finds ChromeKatz (CredentialKatz version) standalone samples based on the strings"
@@ -202663,7 +202663,7 @@ rule hacktool_defendercontrol_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_defendercontrol_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_defendercontrol_strings.yar"
         id = "c6587a46-5f9b-4bf0-9231-9d2505293557"
         version = "1.0"
         description = "Detects DefenderControl based on strings"
@@ -202686,7 +202686,7 @@ rule hacktool_dnscat2_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_dnscat2_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_dnscat2_strings.yar"
         id = "9655cdd7-c7fe-4033-bdd9-bdfcfd2bf827"
         version = "1.0"
         description = "Detects DNSCat2 based on strings"
@@ -202712,7 +202712,7 @@ rule hacktool_duplicatedump_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_duplicatedump_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_duplicatedump_strings.yar"
         id = "081d0124-4afe-418b-9767-3d987c0107ca"
         version = "1.0"
         description = "Detects Duplicate Dump"
@@ -202737,7 +202737,7 @@ rule hacktool_earthworm_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_earthworm_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_earthworm_strings.yar"
         id = "6c9b0225-8c41-49f9-9745-245bc7ef942f"
         version = "1.0"
         description = "Detects Mac/Win/Linux EarthWorm based on strings"
@@ -202763,7 +202763,7 @@ rule hacktool_fscan_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_fscan_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_fscan_strings.yar"
         id = "6bef80c3-370c-4168-9d88-3fac88f986b1"
         version = "1.0"
         description = "Detects fscan based on strings"
@@ -202790,7 +202790,7 @@ rule hacktool_gtunnel_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_gtunnel_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_gtunnel_strings.yar"
         id = "f20a4400-8ae6-4954-b643-0a8847f037f0"
         version = "1.0"
         description = "Detects Go gTunnel based on strings"
@@ -202821,7 +202821,7 @@ rule hacktool_impacket_compiled_binary {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_impacket_compiled_binary.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_impacket_compiled_binary.yar"
         id = "43936dcc-0d74-43dd-996a-c27a28cef283"
         version = "1.0"
         description = "Detects generic PE embbeding impacket"
@@ -202861,7 +202861,7 @@ rule hacktool_iox_tunneling {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_iox_tunneling.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_iox_tunneling.yar"
         id = "45b31d67-95e9-405d-88ea-3f2006ef160a"
         version = "1.0"
         description = "Detects IOX tunneling tool"
@@ -202887,7 +202887,7 @@ rule hacktool_ipmipwner_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_ipmipwner_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_ipmipwner_strings.yar"
         id = "2ac736b5-33bb-477f-a98c-57cc2744d251"
         version = "1.0"
         description = "Detects ipmiPwner script"
@@ -202907,7 +202907,7 @@ rule hacktool_lazagne_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_lazagne_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_lazagne_strings.yar"
         id = "5a5e7a07-1252-48cc-ada5-46e796c4e00e"
         version = "1.0"
         description = "Detects LaZagne hacktool based on strings"
@@ -202936,7 +202936,7 @@ rule hacktool_ligolo_relay_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_ligolo_relay_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_ligolo_relay_strings.yar"
         id = "1e32f2e5-b66b-4b55-9dd4-1402b2f627ed"
         version = "1.0"
         description = "Detects Ligolo Relay based on strings"
@@ -202960,7 +202960,7 @@ rule hacktool_ligolo_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_ligolo_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_ligolo_strings.yar"
         id = "5013256b-eda3-417e-ac72-959055b01c7e"
         version = "1.0"
         description = "Detects ligolo based on strings"
@@ -202985,7 +202985,7 @@ rule hacktool_microsocks_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_microsocks_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_microsocks_strings.yar"
         id = "20e82008-249b-47a3-885b-7c4b04b31a57"
         version = "1.0"
         description = "Detects Microsocks"
@@ -203007,7 +203007,7 @@ rule hacktool_mimikat_ssp_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_mimikat_ssp_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_mimikat_ssp_strings.yar"
         id = "33b3620f-e02d-4d29-adcc-fea3b49ab780"
         version = "1.0"
         description = "Detects mimikat_ssp"
@@ -203031,7 +203031,7 @@ rule hacktool_mimikatz_obfuscated {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_mimikatz_obfuscated.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_mimikatz_obfuscated.yar"
         id = "bac4bb61-d250-4fc3-95a5-edd4e3c7ff83"
         version = "1.0"
         description = "Detects Mimikatz on strings obfuscation"
@@ -203060,7 +203060,7 @@ rule hacktool_mimilite {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_mimilite.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_mimilite.yar"
         id = "abb92a9d-0978-4ef2-b2cc-53ce6e83e3e4"
         version = "1.0"
         description = "Detects Mimilite"
@@ -203101,7 +203101,7 @@ rule hacktool_nbtscan_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_nbtscan_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_nbtscan_strings.yar"
         id = "8883b56c-a085-459c-9ec6-a139ad5a2671"
         version = "1.0"
         description = "Detects NBTScan hacktool based on strings, ELF & PE variants"
@@ -203126,7 +203126,7 @@ rule hacktool_ntdsdumpex_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_ntdsdumpex_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_ntdsdumpex_strings.yar"
         id = "9a0fe20a-49e9-4aaf-8f0e-d51800e0a6e0"
         version = "1.0"
         description = "Detects NTDSDumpEx based on strings"
@@ -203151,7 +203151,7 @@ rule hacktool_ntospy_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_ntospy_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_ntospy_strings.yar"
         id = "c3281666-6a31-4718-a9c0-82944c6fdcb0"
         version = "1.0"
         description = "Detects Ntospy based on strings"
@@ -203174,7 +203174,7 @@ rule hacktool_pplblade_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_pplblade_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_pplblade_strings.yar"
         id = "1a443621-fc95-4a70-873e-c1389943d4ab"
         version = "1.0"
         description = "Detects PPLBlade"
@@ -203197,7 +203197,7 @@ rule hacktool_rubeus_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_rubeus_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_rubeus_strings.yar"
         id = "048cab99-c288-44c2-9dc6-74eed02ef8f5"
         version = "1.0"
         description = "Detects Rubeus based on strings"
@@ -203222,7 +203222,7 @@ rule hacktool_sharpview_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_sharpview_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_sharpview_strings.yar"
         id = "585ead98-36d0-402c-b527-4dec308cb1c9"
         version = "1.0"
         description = "Detects SharpView based on strings."
@@ -203248,7 +203248,7 @@ rule hacktool_stowaway_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_stowaway_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_stowaway_strings.yar"
         id = "a952b45a-269b-4075-bf72-16d6d863e97c"
         version = "1.0"
         description = "Detects Stowaway based on strings"
@@ -203276,7 +203276,7 @@ rule hacktool_win_cookiekatz {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_win_cookiekatz.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_win_cookiekatz.yar"
         id = "a32769bb-4ec4-46c7-9402-21afdf8d4293"
         version = "1.0"
         description = "Finds ChromeKatz (CookieKatz version) standalone samples based on the strings"
@@ -203316,7 +203316,7 @@ rule hacktool_win_gmer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_win_gmer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_win_gmer.yar"
         version = "1.0"
         description = "Dtect the GMER hacktool based string and UPX usage"
         author = "Sekoia.io"
@@ -203342,7 +203342,7 @@ rule hacktool_win_powertool {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_win_powertool.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_win_powertool.yar"
         version = "1.0"
         description = "Detect PowerTool based on strings"
         author = "Sekoia.io"
@@ -203367,7 +203367,7 @@ rule hacktool_win_processhacker {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_win_processhacker.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_win_processhacker.yar"
         version = "1.0"
         description = "Detect ProcessHacker hacktool"
         author = "Sekoia.io"
@@ -203388,7 +203388,7 @@ rule hacktool_win_uknowseckeylogger {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/hacktool_win_uknowseckeylogger.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/hacktool_win_uknowseckeylogger.yar"
         version = "1.0"
         description = "Detect the uknowsec keylogger based on strings"
         author = "Sekoia.io"
@@ -203412,7 +203412,7 @@ rule icebot_exported_function {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/icebot_exported_function.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/icebot_exported_function.yar"
         id = "1a1fb651-6ce3-4751-be23-c27a3d8dabde"
         version = "1.0"
         author = "Sekoia.io"
@@ -203437,7 +203437,7 @@ rule icedid_chm_ttp {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/icedid_chm_ttp.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/icedid_chm_ttp.yar"
         id = "cae771d4-a9cf-4325-81b3-c00090cbc05e"
         version = "1.0"
         description = "IcedID campaign delivering ISO file with CHM attack chain"
@@ -203461,7 +203461,7 @@ rule implant_any_sliver {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_any_sliver.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_any_sliver.yar"
         id = "4b16f28a-2048-4044-8620-8e7a1651f2b1"
         author = "Sekoia.io"
         creation_date = "2021-11-08"
@@ -203493,7 +203493,7 @@ rule implant_any_sliver_not_stripped {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_any_sliver_not_stripped.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_any_sliver_not_stripped.yar"
         id = "35543c7c-c39b-4f96-b37c-1d27736e40fc"
         author = "Sekoia.io"
         creation_date = "2021-11-08"
@@ -203521,7 +203521,7 @@ rule implant_lin_geacon {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_lin_geacon.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_lin_geacon.yar"
         id = "ad71522e-270b-47d0-9c01-081f05a2b72a"
         version = "1.0"
         description = "Finds Geacon samples based on specific strings"
@@ -203560,7 +203560,7 @@ rule implant_lin_lightning {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_lin_lightning.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_lin_lightning.yar"
         id = "56f53e89-3b63-4ce7-a3c8-da0ba37246f1"
         version = "1.0"
         description = "Detect the Lightning framework (Core & Downloader plugin)"
@@ -203591,7 +203591,7 @@ rule implant_mac_rustbucket {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_mac_rustbucket.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_mac_rustbucket.yar"
         id = "fcbb745d-7f56-4c51-9db5-427da22a0c68"
         version = "1.0"
         description = "Detect the RustBucket malware"
@@ -203616,7 +203616,7 @@ rule implant_mac_smoothoperator_update_agent {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_mac_smoothoperator_update_agent.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_mac_smoothoperator_update_agent.yar"
         id = "45a1d0d9-083b-4b4a-b53c-e5d86f804f01"
         version = "1.0"
         description = "UpdateAgent payload delivered by SmoothOperator during the 3CX supply chain attack"
@@ -203638,7 +203638,7 @@ rule implant_macos_geacon {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_macos_geacon.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_macos_geacon.yar"
         id = "a7784bfa-66a7-47df-b88b-d98217d8cca5"
         version = "1.0"
         description = "Finds Geacon samples based on specific strings"
@@ -203677,7 +203677,7 @@ rule implant_mul_alchimist {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_mul_alchimist.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_mul_alchimist.yar"
         version = "1.0"
         description = "Detect the Alchimist implant based on strings"
         author = "Sekoia.io"
@@ -203702,7 +203702,7 @@ rule implant_win_apt29_2022_10 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_apt29_2022_10.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_apt29_2022_10.yar"
         id = "0f270e75-f687-4fdc-a980-fde81107a4d6"
         version = "1.0"
         description = "APT29 implants from October 2022"
@@ -203723,7 +203723,7 @@ rule implant_win_flagpro {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_flagpro.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_flagpro.yar"
         id = "08dd2de4-b359-424f-af04-7f294d519363"
         version = "1.0"
         description = "Detect the Flagpro malware used by Blacktech"
@@ -203753,7 +203753,7 @@ rule implant_win_geacon {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_geacon.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_geacon.yar"
         id = "064eabe0-aee5-4e5e-9f5e-69b32b1ba0da"
         version = "1.0"
         description = "Finds Geacon samples based on specific strings"
@@ -203792,7 +203792,7 @@ rule implant_win_graphiron_downloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_graphiron_downloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_graphiron_downloader.yar"
         id = "c50c4bd2-3828-43bf-b45c-8e911c298536"
         version = "1.0"
         description = "Detect the downloader of Graphiron"
@@ -203815,7 +203815,7 @@ rule implant_win_havoc_default_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_havoc_default_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_havoc_default_strings.yar"
         version = "1.0"
         author = "Sekoia.io"
         description = "Finds Havoc implants based on the embedded default strings"
@@ -203842,7 +203842,7 @@ rule implant_win_incontroller {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_incontroller.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_incontroller.yar"
         id = "c346c6ea-c5c0-4e9f-a632-1e8ed0286fbc"
         version = "1.0"
         description = "Detect the INCONTROLLER implant "
@@ -203892,7 +203892,7 @@ rule implant_win_knotweed_jumplump {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_knotweed_jumplump.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_knotweed_jumplump.yar"
         id = "8f8cec7a-624b-4306-87f4-bde8ccc3a2d0"
         version = "1.0"
         author = "Sekoia.io"
@@ -203969,7 +203969,7 @@ rule implant_win_lyceum {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_lyceum.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_lyceum.yar"
         id = "e061562f-9c17-4ef4-b7f9-2c6708bb6570"
         version = "1.0"
         description = "Detect the DnsSystem malware used by Lyceum in March 2022"
@@ -204000,7 +204000,7 @@ rule implant_win_magicrat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_magicrat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_magicrat.yar"
         id = "74973682-b214-48ee-98c3-f4b6bef76587"
         version = "1.0"
         description = "Detect Lazarus' MagicRAT"
@@ -204025,7 +204025,7 @@ rule implant_win_mysterysnail {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_mysterysnail.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_mysterysnail.yar"
         id = "dfd2eba8-eb9c-411a-b5e0-663593453e3d"
         version = "1.0"
         description = "Detect the MysterySnail using section hashes"
@@ -204053,7 +204053,7 @@ rule implant_win_pingpull {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_pingpull.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_pingpull.yar"
         id = "521615d4-912b-4581-b5a9-a8b158ac9496"
         version = "1.0"
         description = "Detect the PingPull malware used by GALLUM in 2022"
@@ -204073,7 +204073,7 @@ rule implant_win_quantum_builder_lnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_quantum_builder_lnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_quantum_builder_lnk.yar"
         id = "65f8a426-8bf3-4f7f-b7d2-fd8da5b660f7"
         version = "1.0"
         description = "Detect .LNK files created using Quantum Builder"
@@ -204121,7 +204121,7 @@ rule implant_win_quasarrat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_quasarrat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_quasarrat.yar"
         id = "492fdffc-8e5f-4225-a2eb-cd6d80e6bcb8"
         version = "1.0"
         description = "Detect QuasarRAT (reted from samples 2023-03)"
@@ -204150,7 +204150,7 @@ rule implant_win_sliver_dll {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/implant_win_sliver_dll.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/implant_win_sliver_dll.yar"
         id = "41d83011-a08b-4245-b633-79fe6afaa4d2"
         author = "Sekoia.io"
         creation_date = "2021-11-08"
@@ -204184,7 +204184,7 @@ rule in2al5d_p3in4er_loader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/in2al5d_p3in4er_loader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/in2al5d_p3in4er_loader.yar"
         id = "6dd3046d-55fb-4bcc-8735-dbc0add4d570"
         version = "1.0"
         description = "Invalid printer loader detection based on the XOR key"
@@ -204203,7 +204203,7 @@ rule infostealer_mac_realst {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_mac_realst.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_mac_realst.yar"
         id = "16a89317-c92d-4e13-94d3-a85a915f52e5"
         version = "1.0"
         description = "Finds Realst Stealer samples based on specific strings"
@@ -204239,7 +204239,7 @@ rule infostealer_win_44caliber {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_44caliber.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_44caliber.yar"
         id = "44e5bbc1-f442-47d3-8431-25182f38439d"
         version = "1.0"
         description = "Finds samples of the 44Caliber stealer"
@@ -204271,7 +204271,7 @@ rule infostealer_win_acridrain_mar23 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_acridrain_mar23.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_acridrain_mar23.yar"
         id = "049b502a-0fb6-4fa9-a1ce-f01a40269bdb"
         version = "1.0"
         description = "Finds AcridRain samples"
@@ -204315,7 +204315,7 @@ rule infostealer_win_agrat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_agrat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_agrat.yar"
         id = "472effe8-5044-4ca1-88e0-3e19d445b9d1"
         version = "1.0"
         author = "Sekoia.io"
@@ -204346,7 +204346,7 @@ rule infostealer_win_aurora_str {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_aurora_str.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_aurora_str.yar"
         version = "1.0"
         description = "Finds Aurora botnet samples based on characteristic strings."
         author = "Sekoia.io"
@@ -204382,7 +204382,7 @@ rule infostealer_win_banditstealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_banditstealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_banditstealer.yar"
         id = "d1e45a5c-c06d-4161-8d30-fa94bcf0ea7a"
         version = "1.0"
         description = "Finds BanditStealer samples based on specific strings"
@@ -204421,7 +204421,7 @@ rule infostealer_win_bebra {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_bebra.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_bebra.yar"
         id = "e84d04a7-1232-47e5-b797-ac8e56066796"
         version = "1.0"
         description = "Find samples of Bebra Stealer based on specific strings"
@@ -204451,7 +204451,7 @@ rule infostealer_win_blackcap {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_blackcap.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_blackcap.yar"
         id = "1aa1fadb-3413-46e2-b733-1ad2134f7be2"
         version = "1.0"
         description = "Finds BlackCap Grabber samples (Python code obfuscated using Py-Fuscate)"
@@ -204474,7 +204474,7 @@ rule infostealer_win_blackguard_mar23 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_blackguard_mar23.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_blackguard_mar23.yar"
         id = "65804d31-2a0c-4b22-a8d9-8cbe1497f155"
         version = "1.0"
         description = "Finds BlackGuard samples based on specific strings (March 2023, version 5)"
@@ -204502,7 +204502,7 @@ rule infostealer_win_blustealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_blustealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_blustealer.yar"
         version = "1.0"
         description = "Detect the BluStealer infostealer based on characteristic strings"
         author = "Sekoia.io"
@@ -204535,7 +204535,7 @@ rule infostealer_win_cinoshistealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_cinoshistealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_cinoshistealer.yar"
         id = "2e9c066b-d5e3-4a25-8954-c10af285bcd3"
         version = "1.0"
         description = "Finds Cinoshi Stealer samples based on specific strings, or PE resources"
@@ -204568,7 +204568,7 @@ rule infostealer_win_daolpu_str {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_daolpu_str.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_daolpu_str.yar"
         id = "dde1cf12-48d8-45b6-b453-b7196e6b1271"
         version = "1.0"
         description = "Finds Daolpu Stealer samples based on specific strings."
@@ -204598,7 +204598,7 @@ rule infostealer_win_doenerium_str {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_doenerium_str.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_doenerium_str.yar"
         id = "1645a86f-1063-4e98-a1fa-85fc8c4e9691"
         version = "1.0"
         description = "Detect the Doenerium infostealer based on specific strings"
@@ -204631,7 +204631,7 @@ rule infostealer_win_ducklogs {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_ducklogs.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_ducklogs.yar"
         version = "1.0"
         description = "Detects DuckLogs based on specific strings"
         author = "Sekoia.io"
@@ -204665,7 +204665,7 @@ rule infostealer_win_edgeguard {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_edgeguard.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_edgeguard.yar"
         id = "bbdb362f-d235-48f8-8fa5-d340d4e3e3f0"
         version = "1.0"
         description = "Finds EdgeGuard Stealer samples based on specific strings"
@@ -204701,7 +204701,7 @@ rule infostealer_win_enigma_initial_loader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_enigma_initial_loader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_enigma_initial_loader.yar"
         id = "664fe8de-b406-4d63-9a4b-1c350b444f00"
         version = "1.0"
         description = "Find initial loader of Enigma Stealer based on specific strings"
@@ -204729,7 +204729,7 @@ rule infostealer_win_enigma_loader_module {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_enigma_loader_module.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_enigma_loader_module.yar"
         id = "664fe8de-b406-4d63-9a4b-1c350b444f01"
         version = "1.0"
         description = "Find loader module of Enigma Stealer based on specific strings"
@@ -204758,7 +204758,7 @@ rule infostealer_win_enigma_stealer_module {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_enigma_stealer_module.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_enigma_stealer_module.yar"
         id = "664fe8de-b406-4d63-9a4b-1c350b444f02"
         version = "1.0"
         description = "Find stealer module of Enigma Stealer based on specific strings"
@@ -204790,7 +204790,7 @@ rule infostealer_win_eternity {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_eternity.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_eternity.yar"
         id = "0ed8d4bd-d57f-40a8-a709-d69531d59847"
         version = "1.0"
         description = "Detect the Eternity infostealer based on specific strings"
@@ -204823,7 +204823,7 @@ rule infostealer_win_fwit_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_fwit_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_fwit_strings.yar"
         id = "332e89ad-d1fe-4da6-9354-0978ef173e78"
         version = "1.0"
         author = "Sekoia.io"
@@ -204845,7 +204845,7 @@ rule infostealer_win_ginzostealer_str {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_ginzostealer_str.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_ginzostealer_str.yar"
         id = "ef87e94b-9c53-44b4-b8a1-87d371a6d2cb"
         version = "1.0"
         description = "Finds samples of the Ginzo Stealer"
@@ -204869,7 +204869,7 @@ rule infostealer_win_gomorrah {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_gomorrah.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_gomorrah.yar"
         id = "df8f06ba-6c93-4ce3-9857-ced93753f917"
         version = "1.0"
         description = "Detect the Gomorrah infostealer based on specific strings"
@@ -204903,7 +204903,7 @@ rule infostealer_win_grmsk_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_grmsk_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_grmsk_strings.yar"
         version = "1.0"
         description = "Finds GrMsk samples based on the specific strings"
         author = "Sekoia.io"
@@ -204934,7 +204934,7 @@ rule infostealer_win_irontiger_chrome_stealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_irontiger_chrome_stealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_irontiger_chrome_stealer.yar"
         id = "8c5c3ed0-e1ea-4079-b330-ace8724bff2a"
         version = "1.0"
         description = "Detect the chrome_stealer malware"
@@ -204968,7 +204968,7 @@ rule infostealer_win_leaf {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_leaf.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_leaf.yar"
         id = "17d8e384-1092-4f27-b4f7-c0c0f7efcaa3"
         version = "1.0"
         description = "Find samples of Leaf Stealer based on specific strings"
@@ -205004,7 +205004,7 @@ rule infostealer_win_lighting {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_lighting.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_lighting.yar"
         id = "3c160c16-f417-4fa2-aa44-fb7b981fb2b3"
         version = "1.0"
         description = "Detect the Lighting infostealer based on specific strings"
@@ -205048,7 +205048,7 @@ rule infostealer_win_lumma_strings_aug23 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_lumma_strings_aug23.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_lumma_strings_aug23.yar"
         version = "1.0"
         description = "Finds Lumma samples based on the specific strings"
         author = "Sekoia.io"
@@ -205075,7 +205075,7 @@ rule infostealer_win_lumma_strings_sept23 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_lumma_strings_sept23.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_lumma_strings_sept23.yar"
         version = "1.0"
         description = "Finds Lumma samples based on the specific strings"
         author = "Sekoia.io"
@@ -205102,7 +205102,7 @@ rule infostealer_win_mars_stealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_mars_stealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_mars_stealer.yar"
         id = "3e2c7440b2fc9e4b039e6fa8152ac8fd"
         version = "1.0"
         description = "Detect Mars Stealer based on specific strings"
@@ -205148,7 +205148,7 @@ rule infostealer_win_mars_stealer_variant_llcppc1 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_mars_stealer_variant_llcppc1.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_mars_stealer_variant_llcppc1.yar"
         id = "3e2c7440b2fc9e4b039e6fa8152ac8fe"
         version = "1.0"
         description = "Detect Mars Stealer variand llcppc1"
@@ -205167,7 +205167,7 @@ rule infostealer_win_meduzastealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_meduzastealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_meduzastealer.yar"
         id = "1276f485-aa5d-491b-89d8-77f98dc496e1"
         version = "1.0"
         description = "Finds MeduzaStealer samples based on specific strings"
@@ -205197,7 +205197,7 @@ rule infostealer_win_metastealer_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_metastealer_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_metastealer_strings.yar"
         id = "1f4b6f0b-706e-48b0-889d-01c1b7f92776"
         version = "1.0"
         description = "Detects IOCs related to Metastealer"
@@ -205221,7 +205221,7 @@ rule infostealer_win_monster_stub {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_monster_stub.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_monster_stub.yar"
         id = "10d27d49-79ae-4edc-8c30-35506bdf2c42"
         version = "1.0"
         description = "Finds Monster Stealer stub (Python payload) based on specific strings."
@@ -205256,7 +205256,7 @@ rule infostealer_win_nekostealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_nekostealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_nekostealer.yar"
         id = "8b7d2708-9d33-4855-8e02-f6afedb7dda8"
         version = "1.0"
         description = "Detect the NekoStealer infostealer based on specific strings"
@@ -205280,7 +205280,7 @@ rule infostealer_win_nemesis_in_memory {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_nemesis_in_memory.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_nemesis_in_memory.yar"
         id = "01d85bd5-ea93-44ff-b36a-9cd9eb54d634"
         version = "1.0"
         description = "Finds Nemesis Stealer samples based on specific strings, from samples without strings obsucation, or from memory"
@@ -205311,7 +205311,7 @@ rule infostealer_win_nosu {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_nosu.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_nosu.yar"
         version = "1.0"
         description = "Finds Nosu samples based on characteristic strings"
         author = "Sekoia.io"
@@ -205332,7 +205332,7 @@ rule infostealer_win_pennywise_mar23 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_pennywise_mar23.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_pennywise_mar23.yar"
         id = "9852b7e7-dfff-44e6-9068-d287cc84b069"
         version = "1.0"
         description = "Finds PennyWise samples based on strings"
@@ -205362,7 +205362,7 @@ rule infostealer_win_phoenix {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_phoenix.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_phoenix.yar"
         id = "d63a8fcf-f897-4c36-a6ce-4bd4ae0154e5"
         version = "1.0"
         description = "Finds Phoenix Stealer samples based on specific strings"
@@ -205399,7 +205399,7 @@ rule infostealer_win_phoenixwave {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_phoenixwave.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_phoenixwave.yar"
         id = "67c05ea8-2f1b-4c60-b108-e05d7d0c6508"
         version = "1.0"
         description = "Detect the PhoenixWave infostealer based on specific strings"
@@ -205438,7 +205438,7 @@ rule infostealer_win_raccoon_str_takemypainback {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_raccoon_str_takemypainback.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_raccoon_str_takemypainback.yar"
         version = "1.0"
         description = "Detect Raccoon based on specific strings"
         author = "Sekoia.io"
@@ -205461,7 +205461,7 @@ rule infostealer_win_redline_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_redline_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_redline_strings.yar"
         version = "1.0"
         description = "Finds Redline samples based on characteristic strings"
         author = "Sekoia.io"
@@ -205512,7 +205512,7 @@ rule infostealer_win_solarmarker_dll {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_solarmarker_dll.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_solarmarker_dll.yar"
         version = "1.0"
         description = "Finds SolarMarker DLL based on characteristic strings"
         author = "Sekoia.io"
@@ -205544,7 +205544,7 @@ rule infostealer_win_solarmarker_powershell {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_solarmarker_powershell.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_solarmarker_powershell.yar"
         version = "1.0"
         description = "Finds SolarMarker PowerShell script based on characteristic strings"
         author = "Sekoia.io"
@@ -205573,7 +205573,7 @@ rule infostealer_win_spacestealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_spacestealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_spacestealer.yar"
         version = "1.0"
         description = "Detects SpaceStealer based on specific strings"
         author = "Sekoia.io"
@@ -205608,7 +205608,7 @@ rule infostealer_win_stealc_str_oct24 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_stealc_str_oct24.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_stealc_str_oct24.yar"
         id = "7448fafe-206c-4f9c-b5a3-cbabec12a45b"
         version = "1.0"
         description = "Finds Stealc standalone samples (or dumps) based on the strings"
@@ -205639,7 +205639,7 @@ rule infostealer_win_stealerium {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_stealerium.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_stealerium.yar"
         version = "1.0"
         description = "Detects Stealerium based on specific strings"
         author = "Sekoia.io"
@@ -205679,7 +205679,7 @@ rule infostealer_win_stormkitty {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_stormkitty.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_stormkitty.yar"
         id = "5014d2e5-af5c-4800-ab1e-b57de37a2450"
         version = "1.0"
         description = "Finds StormKitty samples (or their variants) based on specific strings"
@@ -205714,7 +205714,7 @@ rule infostealer_win_stormkitty_exfil_urls {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_stormkitty_exfil_urls.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_stormkitty_exfil_urls.yar"
         id = "d3b6e778-85da-4ab6-bc98-921897677485"
         version = "1.0"
         description = "Detect the open-source StormKitty spyware by looking for the github path"
@@ -205737,7 +205737,7 @@ rule infostealer_win_titan {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_titan.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_titan.yar"
         id = "0adbe616-0d91-4b05-b7a8-812cd79f9252"
         version = "1.0"
         description = "Finds samples of the Titan Stealer"
@@ -205766,7 +205766,7 @@ rule infostealer_win_vidar_str_jul22 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_vidar_str_jul22.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_vidar_str_jul22.yar"
         id = "1dc18694-aaac-41e6-979a-c06d5d62f5ea"
         version = "1.0"
         description = "Detect the Vidar infostealer based on specific strings"
@@ -205799,7 +205799,7 @@ rule infostealer_win_vidar_strings_nov23 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_vidar_strings_nov23.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_vidar_strings_nov23.yar"
         version = "1.0"
         description = "Finds Vidar samples based on the specific strings"
         author = "Sekoia.io"
@@ -205836,7 +205836,7 @@ rule infostealer_win_vulturi {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_vulturi.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_vulturi.yar"
         id = "5369cbfb-ff94-4484-b5a4-894feeed97e1"
         version = "1.0"
         description = "Detect the Vulturi infostealer based on specific strings"
@@ -205875,7 +205875,7 @@ rule infostealer_win_whitesnake_loader_feb23 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_whitesnake_loader_feb23.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_whitesnake_loader_feb23.yar"
         id = "f81a8a96-6fd2-4f5c-8a56-ff66ff1a80d3"
         version = "1.0"
         description = "Finds WhiteSnake samples (loader module, bat file)"
@@ -205902,7 +205902,7 @@ rule infostealer_win_whitesnake_stealer_feb23 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_whitesnake_stealer_feb23.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_whitesnake_stealer_feb23.yar"
         id = "68ae7fbc-4486-4b60-af5e-f37ddc58f170"
         version = "1.0"
         description = "Finds WhiteSnake samples (stealer module)"
@@ -205937,7 +205937,7 @@ rule infostealer_win_whitesnake_xor_rc4_july12 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_whitesnake_xor_rc4_july12.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_whitesnake_xor_rc4_july12.yar"
         id = "f2ebfcbd-9667-459a-a543-ce0be62c0dc4"
         version = "1.0"
         description = "Detects WhiteSnake Stealer XOR and RC4 version"
@@ -205961,7 +205961,7 @@ rule infostealer_win_xehook_str {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_xehook_str.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_xehook_str.yar"
         id = "fa76988d-f0a2-4fc2-a122-c104fd585f34"
         version = "1.0"
         description = "Finds XehookStealer standalone samples based on specific strings."
@@ -205997,7 +205997,7 @@ rule infostealer_win_xenostealer_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_xenostealer_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_xenostealer_strings.yar"
         id = "0a41788b-1fa7-44ff-af85-9c1ff1892aad"
         version = "1.0"
         description = "Finds XenoStealer standalone samples based on the strings"
@@ -206036,7 +206036,7 @@ rule infostealer_win_xfiles {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/infostealer_win_xfiles.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/infostealer_win_xfiles.yar"
         id = "3ad3ee19-6be8-484b-943c-05813cdcbd18"
         version = "1.0"
         description = "Detect the X-FILES infostealer based on specific strings"
@@ -206090,7 +206090,7 @@ rule installer_win_minibus {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/installer_win_minibus.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/installer_win_minibus.yar"
         id = "0f7f600d-d93b-4b5a-aa0e-7d91038409e6"
         version = "1.0"
         description = "Detect MINIBUS installer"
@@ -206118,7 +206118,7 @@ rule keylogger_win_donot {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/keylogger_win_donot.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/keylogger_win_donot.yar"
         id = "4f67dda7-da68-4496-a8b4-a8a769ddd763"
         version = "1.0"
         description = "Detect the DoNot's keylogger malware"
@@ -206138,7 +206138,7 @@ rule killfloor_avkiller_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/killfloor_avkiller_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/killfloor_avkiller_strings.yar"
         id = "ae6908c3-27d4-4d2c-af21-a9548dfcd487"
         version = "1.0"
         description = "Kill-Floor strings"
@@ -206167,7 +206167,7 @@ rule kimsuky_konni_dll {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/kimsuky_konni_dll.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/kimsuky_konni_dll.yar"
         id = "6a20c492-e932-41bd-ac4a-01d35bfb0c49"
         version = "1.0"
         description = "Rule based on structure offset and file extension"
@@ -206200,7 +206200,7 @@ rule koi_koiloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/koi_koiloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/koi_koiloader.yar"
         id = "b8289d78-42de-4919-b2c5-3c926ddd8043"
         version = "1.0"
         description = "Detects Koi Loader"
@@ -206223,7 +206223,7 @@ rule koi_netstealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/koi_netstealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/koi_netstealer.yar"
         id = "deb06e2a-848c-44b3-be95-017ebccf11f8"
         version = "1.0"
         description = "Detects NET ofbuscated Stealer used loaded by KoiLoader"
@@ -206247,7 +206247,7 @@ rule koi_powershell_loading_obfuscatednet {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/koi_powershell_loading_obfuscatednet.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/koi_powershell_loading_obfuscatednet.yar"
         id = "75a7460d-cc28-470e-9841-da8e46ee0101"
         version = "1.0"
         description = "Powershell script loading obfuscated .NET Koi module"
@@ -206269,7 +206269,7 @@ rule koiloader_lnk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/koiloader_lnk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/koiloader_lnk.yar"
         id = "e82975b9-94b7-4de8-8cd5-d594aa80cf02"
         version = "1.0"
         description = "LNK file leading to deploy KoiLoader"
@@ -206291,7 +206291,7 @@ rule koiloader_powershell_reflective_loading {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/koiloader_powershell_reflective_loading.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/koiloader_powershell_reflective_loading.yar"
         id = "9bbe4cea-3e64-4377-bf93-def9fb629734"
         version = "1.0"
         description = "Powershell script loading service.exe (related to Koi Loader)"
@@ -206314,7 +206314,7 @@ rule latrodectus_br4_js_dropper {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/latrodectus_br4_js_dropper.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/latrodectus_br4_js_dropper.yar"
         id = "042a598d-66fa-4994-a793-228355abd5dd"
         version = "1.0"
         description = "Detect the JS script used to drop Latrodectus"
@@ -206334,7 +206334,7 @@ rule latrodectus_exports {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/latrodectus_exports.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/latrodectus_exports.yar"
         version = "1.0"
         description = "detection based on the exports"
         creation_date = "2024-07-03"
@@ -206351,7 +206351,7 @@ rule launcher_win_bluehaze {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/launcher_win_bluehaze.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/launcher_win_bluehaze.yar"
         id = "ccfe0593-0a9f-4369-952e-5cef2f459bb3"
         version = "1.0"
         description = "Detect the BLUEHAZE malware"
@@ -206387,7 +206387,7 @@ rule launcher_win_mistcloak {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/launcher_win_mistcloak.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/launcher_win_mistcloak.yar"
         id = "3dbf5efa-d77c-436a-a080-9ac58a78425f"
         version = "1.0"
         description = "Detect the MISTCLOAK malware"
@@ -206421,7 +206421,7 @@ rule launcher_win_romcom_launcher {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/launcher_win_romcom_launcher.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/launcher_win_romcom_launcher.yar"
         id = "e8fa8239-a763-4be2-8f34-8e112e65b35e"
         version = "1.0"
         description = "Detect the launcher of RomCom malware"
@@ -206441,7 +206441,7 @@ rule launcher_win_stealthmutant_bat_launcher {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/launcher_win_stealthmutant_bat_launcher.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/launcher_win_stealthmutant_bat_launcher.yar"
         id = "7452291f-2244-469e-bb7c-5eff1ca17aa2"
         version = "1.0"
         description = "StealthMutant/StealthVector bat launcher"
@@ -206471,7 +206471,7 @@ rule lnk_astaroth {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/lnk_astaroth.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/lnk_astaroth.yar"
         id = "1f4ce619-6f94-400a-9b32-46f2018da25c"
         version = "1.0"
         description = "Astaroth LNK"
@@ -206508,7 +206508,7 @@ rule loader_amadey_clipper_plugin {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_amadey_clipper_plugin.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_amadey_clipper_plugin.yar"
         version = "1.0"
         description = "Finds Amadey's clipper plugin based on characteristic strings"
         author = "Sekoia.io"
@@ -206533,7 +206533,7 @@ rule loader_amadey_standalone_may23 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_amadey_standalone_may23.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_amadey_standalone_may23.yar"
         version = "1.0"
         description = "Finds standalone samples of Amadey based on characteristic strings"
         author = "Sekoia.io"
@@ -206554,7 +206554,7 @@ rule loader_amadey_stealer_plugin {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_amadey_stealer_plugin.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_amadey_stealer_plugin.yar"
         version = "1.0"
         description = "Finds Amadey's stealer plugin based on characteristic strings"
         author = "Sekoia.io"
@@ -206585,7 +206585,7 @@ rule loader_latrodectus_dll {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_latrodectus_dll.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_latrodectus_dll.yar"
         version = "1.0"
         description = "Finds Latrodectus samples based on the specific strings"
         author = "Sekoia.io"
@@ -206624,7 +206624,7 @@ rule loader_win_abcloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_abcloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_abcloader.yar"
         id = "c286ce75-a041-478e-a567-4bf1d5e66c01"
         version = "1.0"
         description = "Detect ABCloader"
@@ -206653,7 +206653,7 @@ rule loader_win_aresloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_aresloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_aresloader.yar"
         version = "1.0"
         description = "Finds AresLoader samples based on characteristic strings"
         author = "Sekoia.io"
@@ -206685,7 +206685,7 @@ rule loader_win_batloader_scripts {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_batloader_scripts.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_batloader_scripts.yar"
         version = "1.0"
         description = "Finds BatLoader samples based on the specific download URL"
         author = "Sekoia.io"
@@ -206719,7 +206719,7 @@ rule loader_win_bumblebee {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_bumblebee.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_bumblebee.yar"
         id = "ff36f512-c700-4f52-bc89-68ab9c69462c"
         version = "1.0"
         description = "Detect BUMBLEBEE based on specific strings"
@@ -206740,7 +206740,7 @@ rule loader_win_dodgebox {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_dodgebox.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_dodgebox.yar"
         id = "8d5f94f3-1add-4f34-ba9e-f8f576c4e5b8"
         version = "1.0"
         description = "Detect the DodgeBox malware using several criteria"
@@ -206770,7 +206770,7 @@ rule loader_win_erbium {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_erbium.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_erbium.yar"
         version = "1.0"
         description = "Detect the Erbium loader based on specific user-agent and URI"
         author = "Sekoia.io"
@@ -206793,7 +206793,7 @@ rule loader_win_fudloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_fudloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_fudloader.yar"
         id = "4c2ac614-89af-4449-9fd2-9f935e4c27b8"
         version = "1.0"
         description = "Finds FUD-Loader samples based on specific strings"
@@ -206821,7 +206821,7 @@ rule loader_win_gcleaner {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_gcleaner.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_gcleaner.yar"
         version = "1.0"
         description = "Detect the GCleaner loader using specific strings"
         author = "Sekoia.io"
@@ -206847,7 +206847,7 @@ rule loader_win_goshellcode {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_goshellcode.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_goshellcode.yar"
         version = "1.0"
         description = "Finds GoShellcode samples based on the specific strings"
         author = "Sekoia.io"
@@ -206874,7 +206874,7 @@ rule loader_win_jennlog {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_jennlog.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_jennlog.yar"
         id = "a69088e5-207f-494f-876b-766b8050e8c2"
         version = "1.0"
         description = "Jennlog loader used to deliver the Apostle ransomware"
@@ -206899,7 +206899,7 @@ rule loader_win_jinxloader_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_jinxloader_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_jinxloader_strings.yar"
         version = "1.0"
         description = "Finds JinxLoader samples based on the specific strings"
         author = "Sekoia.io"
@@ -206923,7 +206923,7 @@ rule loader_win_konni_bat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_konni_bat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_konni_bat.yar"
         id = "e8921336-6c91-4b46-bd3f-3cf4a9b31082"
         version = "1.0"
         description = "Detect the BAT files (named trap.bat or yup.bat) used by KONNI"
@@ -206949,7 +206949,7 @@ rule loader_win_konni_wpnprv {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_konni_wpnprv.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_konni_wpnprv.yar"
         id = "02162533-4ace-42bf-8df0-38b140487f01"
         version = "1.0"
         description = "Detect the wpnprv DLLs used for KONNI for UAC bypass"
@@ -206974,7 +206974,7 @@ rule loader_win_ninerat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_ninerat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_ninerat.yar"
         id = "b9aa3ddc-7892-402f-b045-182884ee9bad"
         version = "1.0"
         description = "Detect the NineRAT instrumentator"
@@ -207012,7 +207012,7 @@ rule loader_win_operationmagalenha_vbs {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_operationmagalenha_vbs.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_operationmagalenha_vbs.yar"
         version = "1.0"
         description = "Finds VBS file loading the PeepingTitle backdoor"
         author = "Sekoia.io"
@@ -207055,7 +207055,7 @@ rule loader_win_piccassoloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_piccassoloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_piccassoloader.yar"
         id = "91d9c2de-451e-467e-8f5c-38bbcce92b72"
         version = "1.0"
         description = "Detect the variant of Picasso used by GhostWriter as CVE-2023-38831 exploitation payload"
@@ -207075,7 +207075,7 @@ rule loader_win_purecrypter {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_purecrypter.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_purecrypter.yar"
         version = "1.0"
         description = "Detect the PureCrypter loader"
         author = "Sekoia.io"
@@ -207095,7 +207095,7 @@ rule loader_win_red0044_powershell_may24 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_red0044_powershell_may24.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_red0044_powershell_may24.yar"
         id = "ba3454b4-31cf-458d-8d78-c5cc5fa348ff"
         version = "1.0"
         description = "Finds PowerShell scripts used in a malvertising campaign to deliver NetSupport RAT"
@@ -207125,7 +207125,7 @@ rule loader_win_revil_loader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_revil_loader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_revil_loader.yar"
         id = "3c293e87-e2d7-475a-9536-8b991961fa11"
         version = "1.0"
         description = "Detect the REvil loader using DDL side loading. The detected ressource is a legitimate executable used to load the malicious .dll containing the ransomware"
@@ -207160,7 +207160,7 @@ rule loader_win_squirrelwaffle {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_squirrelwaffle.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_squirrelwaffle.yar"
         id = "bea3125e-6e84-435f-855b-fd3239a0deac"
         version = "1.0"
         description = "Detect the Squirrelwaffle DLL"
@@ -207180,7 +207180,7 @@ rule loader_win_stealthvector {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_stealthvector.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_stealthvector.yar"
         id = "ecf6421a-f492-43c4-9ed7-eb4724d24779"
         version = "1.0"
         description = "Detect the StealthVector malware, updated in July 2024"
@@ -207213,7 +207213,7 @@ rule loader_win_svcready_imports {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/loader_win_svcready_imports.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/loader_win_svcready_imports.yar"
         id = "e89aa736-acee-4881-b367-a9abfe9784ec"
         version = "1.0"
         description = "Finds samples of the SVCReady loader"
@@ -207240,7 +207240,7 @@ rule luckymouse_sysupdate_loader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/luckymouse_sysupdate_loader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/luckymouse_sysupdate_loader.yar"
         id = "6007e846-d467-4d07-b345-e25191b7c8bc"
         version = "1.0"
         description = "Detects decryption routine prologue of sysupdate loader"
@@ -207261,7 +207261,7 @@ rule luckymouse_sysupdate_payload {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/luckymouse_sysupdate_payload.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/luckymouse_sysupdate_payload.yar"
         id = "97df4700-de35-49a0-869e-ed89a6d9cbdd"
         version = "1.0"
         description = "Detects decryption routine prologue of sysupdate samples"
@@ -207281,7 +207281,7 @@ rule malware_httpshell_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_httpshell_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_httpshell_strings.yar"
         id = "58f25666-5dc2-4f4f-9fac-fc05d1e66945"
         version = "1.0"
         description = "Detects HTTPShell based on URL patterns"
@@ -207305,7 +207305,7 @@ rule malware_remcom_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_remcom_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_remcom_strings.yar"
         id = "7a56d55a-2f35-41ef-b7af-259baf215a62"
         version = "1.0"
         description = "Detects RemCom based on strings"
@@ -207331,7 +207331,7 @@ rule malware_sugargh0st_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_sugargh0st_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_sugargh0st_strings.yar"
         id = "51930498-b04a-4f13-8d14-ee975a28126e"
         version = "1.0"
         description = "Detects SugarGh0st based on strings"
@@ -207355,7 +207355,7 @@ rule malware_swordldr {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_swordldr.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_swordldr.yar"
         id = "4068c007-50f4-4913-a352-4a40dd4e452b"
         version = "1.0"
         description = "Detects Swordldr. Maybe chunk_1 is too restrictive"
@@ -207388,7 +207388,7 @@ rule malware_tinyshell_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_tinyshell_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_tinyshell_strings.yar"
         id = "51fe9986-cb33-4802-bb8d-fe3d4cdfdcc8"
         version = "1.0"
         description = "Detects TinyShell based on strings"
@@ -207416,7 +207416,7 @@ rule malware_valleyrat_1ststage_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_valleyrat_1ststage_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_valleyrat_1ststage_strings.yar"
         id = "6628ba47-37ad-4bdb-bbc0-7286d777000e"
         version = "1.0"
         description = "Detects ValleyRat 1stage"
@@ -207441,7 +207441,7 @@ rule malware_valleyrat_downloader_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_valleyrat_downloader_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_valleyrat_downloader_strings.yar"
         id = "12985f34-f894-402b-80d1-5d6b2486d730"
         version = "1.0"
         description = "Detects ValleyRat downloader"
@@ -207465,7 +207465,7 @@ rule malware_valleyrat_strings_config {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_valleyrat_strings_config.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_valleyrat_strings_config.yar"
         id = "bb186ab7-60cd-487e-8b9c-c2ff8f121454"
         version = "1.0"
         description = "ValleyRAT strings based on HIVE KEYS and config. "
@@ -207496,7 +207496,7 @@ rule malware_venom_admin_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_venom_admin_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_venom_admin_strings.yar"
         id = "4929340c-310b-4c59-a111-23409f973d22"
         version = "1.0"
         description = "Detects Venom admin strings"
@@ -207522,7 +207522,7 @@ rule malware_venom_agent_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_venom_agent_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_venom_agent_strings.yar"
         id = "87633510-8b39-4eb1-b95b-4ebff21f3bba"
         version = "1.0"
         description = "Detects Venom agent strings"
@@ -207557,7 +207557,7 @@ rule malware_win_lyceum_maldoc_macro_20220613 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_win_lyceum_maldoc_macro_20220613.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_win_lyceum_maldoc_macro_20220613.yar"
         id = "3046bffd-261f-4d5b-9015-f2e5fc31c9c9"
         version = "1.0"
         description = "Detect the macro contained in Lyceum maldoc to deploy its malware"
@@ -207576,7 +207576,7 @@ rule malware_win_mex {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_win_mex.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_win_mex.yar"
         id = "57fe8525-4bab-4078-ac6f-635f0f7963ec"
         version = "1.0"
         description = "Detect the MEX malware"
@@ -207637,7 +207637,7 @@ rule malware_win_passlib {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/malware_win_passlib.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/malware_win_passlib.yar"
         id = "609999e2-a644-4bf3-bce2-b0e1b0e7094b"
         version = "1.0"
         description = "Detect the Passlib malware"
@@ -207673,7 +207673,7 @@ rule manjusaka_samples {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/manjusaka_samples.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/manjusaka_samples.yar"
         id = "7aa8edb3-2e67-4632-af68-5b65c9aefe39"
         version = "1.0"
         author = "Sekoia.io"
@@ -207718,7 +207718,7 @@ rule merlin_crossplatform {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/merlin_crossplatform.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/merlin_crossplatform.yar"
         id = "c9c57f5e-26c3-43be-b2cf-10f5129d3be6"
         author = "Sekoia.io"
         creation_date = "2022-01-03"
@@ -207745,7 +207745,7 @@ rule merlin_linux_elf {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/merlin_linux_elf.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/merlin_linux_elf.yar"
         id = "d9c57f5e-26c3-43be-b2cf-10f5129d3be6"
         author = "Sekoia.io"
         creation_date = "2022-01-03"
@@ -207780,7 +207780,7 @@ rule merlin_win_dll {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/merlin_win_dll.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/merlin_win_dll.yar"
         id = "c9c57f5e-26c3-43be-b2cf-10f5129d3be5"
         author = "Sekoia.io"
         creation_date = "2022-01-03"
@@ -207823,7 +207823,7 @@ rule merlin_win_exe {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/merlin_win_exe.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/merlin_win_exe.yar"
         id = "c9c57f5e-26c3-43be-b2cf-10f5129d3be4"
         author = "Sekoia.io"
         creation_date = "2022-01-03"
@@ -207851,7 +207851,7 @@ rule miner_lin_xmrig_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/miner_lin_xmrig_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/miner_lin_xmrig_strings.yar"
         id = "2f99020b-424c-4433-860c-5e9ab4e1f1de"
         version = "1.0"
         description = "Detects XMRig ELF"
@@ -207891,7 +207891,7 @@ rule miner_win_xmrig_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/miner_win_xmrig_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/miner_win_xmrig_strings.yar"
         id = "35f203aa-20cd-4235-9ead-b34be14255d5"
         version = "1.0"
         description = "Detects XMRig EXE"
@@ -207930,7 +207930,7 @@ rule nomercy {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/nomercy.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/nomercy.yar"
         id = "2591f74b-8ab8-45ef-ba64-62a93df305c1"
         version = "1.0"
         hash1 = "9ecc76d4cda47a93681ddbb67b642c2e1f303ab834160ab94b79b47381e23a65"
@@ -207995,7 +207995,7 @@ rule observerstealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/observerstealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/observerstealer.yar"
         id = "52314870-c100-441d-9ccf-07588325a401"
         version = "1.0"
         description = "detection based on the strings"
@@ -208021,7 +208021,7 @@ rule pe_princeransomware_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/pe_princeransomware_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/pe_princeransomware_strings.yar"
         id = "9c5cad6e-2b11-469c-ace1-2dc51562b035"
         version = "1.0"
         description = "Prince Ransomware exe files"
@@ -208043,7 +208043,7 @@ rule pe_stealer_axilestealer_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/pe_stealer_axilestealer_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/pe_stealer_axilestealer_strings.yar"
         id = "412bfc3e-6bb7-4b0d-8bb3-96eae0cc9782"
         version = "1.0"
         description = "AxileStealer strings"
@@ -208075,7 +208075,7 @@ rule pe_stealer_scarletstealer_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/pe_stealer_scarletstealer_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/pe_stealer_scarletstealer_strings.yar"
         id = "ca930851-513f-44e5-abb4-ca0edfde3428"
         version = "1.0"
         description = "ScarletStealer strings"
@@ -208112,7 +208112,7 @@ rule platypus_winlinmac_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/platypus_winlinmac_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/platypus_winlinmac_strings.yar"
         id = "4519448d-b91b-4794-9521-359b8cf4af78"
         version = "1.0"
         description = "Catch Platypus based on strings"
@@ -208138,7 +208138,7 @@ rule plugx_final_payload {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/plugx_final_payload.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/plugx_final_payload.yar"
         id = "a4047324-81a7-4c17-be84-c0fa479d2f89"
         version = "1.0"
         description = "Detects encrypted plugx config with a specific size"
@@ -208163,7 +208163,7 @@ rule radx_stealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/radx_stealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/radx_stealer.yar"
         id = "bf2aae08-169c-4bc9-a1ac-80f4b79ef6d7"
         version = "1.0"
         description = "detection of RADX stealer based on function named in the .NET payload"
@@ -208187,7 +208187,7 @@ rule ransomware_lin_avoslocker_sections {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_lin_avoslocker_sections.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_lin_avoslocker_sections.yar"
         id = "3a7bf14d-24fb-47c9-b073-dd734f808983"
         version = "1.0"
         description = "Detect AvosLocker ransomware for Linux by using its section hashes"
@@ -208213,7 +208213,7 @@ rule ransomware_lin_avoslocker_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_lin_avoslocker_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_lin_avoslocker_strings.yar"
         version = "1.0"
         description = "Detect AvosLocker ransomware for Linux by using strings from its ransom note and the onion domains"
         author = "Sekoia.io"
@@ -208237,7 +208237,7 @@ rule ransomware_linux_icefire_2023 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_linux_icefire_2023.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_linux_icefire_2023.yar"
         id = "b04964f4-3fdc-4745-9f4a-95a5a79bc7e1"
         version = "1.0"
         description = "Rule to detect Linux IceFire ransomware samples."
@@ -208265,7 +208265,7 @@ rule ransomware_mallox {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_mallox.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_mallox.yar"
         id = "7e2edc94-26e4-4024-8bc0-8e90d76f5a96"
         version = "1.0"
         description = "Rule to detect mallox ransomware samples."
@@ -208307,7 +208307,7 @@ rule ransomware_win_agenda {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_agenda.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_agenda.yar"
         version = "1.0"
         description = "Finds Agenda ransomware (aka Qilin) samples based on characteristic strings"
         author = "Sekoia.io"
@@ -208337,7 +208337,7 @@ rule ransomware_win_avoslocker {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_avoslocker.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_avoslocker.yar"
         id = "fc5c2483-48cb-4282-b6cb-ac728b948607"
         version = "1.0"
         description = "Detect AvosLocker ransomware (2021-07)"
@@ -208365,7 +208365,7 @@ rule ransomware_win_blackcat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_blackcat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_blackcat.yar"
         id = "873355f7-3942-4171-9df7-f524bb6b6903"
         description = "Detect the BlackCat ransomware (Windows version)"
         author = "Sekoia.io"
@@ -208400,7 +208400,7 @@ rule ransomware_win_blackmatter {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_blackmatter.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_blackmatter.yar"
         id = "9b2d8ac3-b4d1-40f5-ac57-411547dcb2cf"
         version = "1.0"
         description = "Detect Black matter ransomware (2021-07-23)"
@@ -208418,7 +208418,7 @@ rule ransomware_win_chaos {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_chaos.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_chaos.yar"
         id = "c1876a18-0618-44e2-8919-b4a041de97e7"
         description = "Detects the Chaos Ransomware"
         author = "Sekoia.io"
@@ -208468,7 +208468,7 @@ rule ransomware_win_dodo_2023 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_dodo_2023.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_dodo_2023.yar"
         id = "190977d4-5a7a-4e15-8f90-085f82ec56c8"
         version = "1.0"
         description = "Rule to detect Dodo ransomware samples."
@@ -208494,7 +208494,7 @@ rule ransomware_win_eking_rich_header {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_eking_rich_header.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_eking_rich_header.yar"
         id = "9fe76f89-f27a-4a47-a61c-2d767a1a8acb"
         version = "1.0"
         description = "Detect Eking ransomware using its rich header"
@@ -208510,7 +208510,7 @@ rule ransomware_win_fonix {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_fonix.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_fonix.yar"
         id = "b28467d5-69a0-4a8b-8938-8fdac2ae8d19"
         version = "1.0"
         description = "Detect the Fonix / XINOF ransomware by spotting its specific debug path"
@@ -208530,7 +208530,7 @@ rule ransomware_win_honkai_jan2023 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_honkai_jan2023.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_honkai_jan2023.yar"
         id = "6ef91cb5-e122-4f91-bc15-3813b8f91cbf"
         version = "1.0"
         description = "Rule to detect Honkai ransomware samples."
@@ -208557,7 +208557,7 @@ rule ransomware_win_karma {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_karma.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_karma.yar"
         id = "efd87a17-7c99-404a-8ea6-2f5c2121f9f2"
         version = "1.0"
         description = "Detect the Karma ransomware payload"
@@ -208582,7 +208582,7 @@ rule ransomware_win_lorenz {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_lorenz.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_lorenz.yar"
         id = "6936cc61-efe5-4d13-b76f-e808ab331457"
         version = "1.1"
         description = "Detect the Lorenz ransomware"
@@ -208613,7 +208613,7 @@ rule ransomware_win_masons_jan2023 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_masons_jan2023.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_masons_jan2023.yar"
         id = "cf2af08b-b4a8-4245-9308-242e15aeb346"
         version = "1.0"
         description = "Rule to detect Masons ransomware samples."
@@ -208635,7 +208635,7 @@ rule ransomware_win_raworld {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_raworld.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_raworld.yar"
         id = "a9ed9c5a-7a0e-4c2e-90f4-d52f5589b2b8"
         version = "1.0"
         description = "Detects files related to stage 1 of a campaign from the ransomware group RA World."
@@ -208662,7 +208662,7 @@ rule ransomware_win_redeemer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_redeemer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_redeemer.yar"
         version = "1.0"
         description = "Finds Redeemer samples based on characteristic strings"
         author = "Sekoia.io"
@@ -208690,7 +208690,7 @@ rule ransomware_win_scransom {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_scransom.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_scransom.yar"
         id = "ea799295-1332-49c6-9816-035b91fc9b4f"
         version = "1.0"
         description = "Finds ScRansom samples based on specific strings"
@@ -208725,7 +208725,7 @@ rule ransomware_win_shrinklocker {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_shrinklocker.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_shrinklocker.yar"
         id = "93a6fbdd-ad62-456a-a1a5-b5ae3b242004"
         version = "1.0"
         description = "Detects files related to the ShrinkLocker ransomware"
@@ -208754,7 +208754,7 @@ rule ransomware_win_voidcrypt {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_voidcrypt.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_voidcrypt.yar"
         id = "394033cc-20fe-4ced-8d77-5f1061bb8c96"
         version = "1.0"
         description = "Detect the Limbozar / VoidCrypt ransomware"
@@ -208775,7 +208775,7 @@ rule ransomware_win_wing {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ransomware_win_wing.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ransomware_win_wing.yar"
         id = "c2fe8321-8013-4aa4-91a6-c0face3e6b52"
         version = "1.0"
         description = "Finds Wing ransomware samples based on specific strings"
@@ -208831,7 +208831,7 @@ rule rat_darkvision_string {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_darkvision_string.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_darkvision_string.yar"
         id = "ab698a79-42ee-452a-a3ba-1a9872d5e2bc"
         version = "1.0"
         description = "DarkVision RAT based on string"
@@ -208863,7 +208863,7 @@ rule rat_lin_gobrat_2023 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_lin_gobrat_2023.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_lin_gobrat_2023.yar"
         id = "ca36a586-f87f-445f-95dc-52d447c1d2a2"
         version = "1.0"
         description = "This rule detect samples that are downloaded on the GobRAT C2 URL path /a, /b and /c."
@@ -208887,7 +208887,7 @@ rule rat_win_arrow_str {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_arrow_str.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_arrow_str.yar"
         version = "1.0"
         description = "Finds Arrow RAT samples based on the specific malware strings"
         author = "Sekoia.io"
@@ -208918,7 +208918,7 @@ rule rat_win_asbit {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_asbit.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_asbit.yar"
         version = "1.0"
         description = "Finds Asbit samples based on characteristic strings"
         author = "Sekoia.io"
@@ -208940,7 +208940,7 @@ rule rat_win_asyncrat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_asyncrat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_asyncrat.yar"
         id = "d698e4a1-77ff-4cd7-acb3-27fb16168ceb"
         version = "1.0"
         description = "Detect AsyncRAT based on specific strings"
@@ -208970,7 +208970,7 @@ rule rat_win_atharvan {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_atharvan.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_atharvan.yar"
         id = "61347490-d281-4892-adba-89cf6187545f"
         version = "1.0"
         description = "Detect Atharvan RAT"
@@ -208989,7 +208989,7 @@ rule rat_win_babylon {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_babylon.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_babylon.yar"
         id = "ba9ab80a-ad7e-4746-aff2-9328440cbb25"
         version = "1.0"
         description = "Finds Babylon RAT samples based on specific strings"
@@ -209020,7 +209020,7 @@ rule rat_win_borat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_borat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_borat.yar"
         id = "9f8badb3-ee8b-45d9-8515-c847351bb1f5"
         version = "1.0"
         description = "Detect the Borat RAT besed on specific strings"
@@ -209049,7 +209049,7 @@ rule rat_win_dcrat_qwqdanchun {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_dcrat_qwqdanchun.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_dcrat_qwqdanchun.yar"
         id = "8206a410-48b3-425f-9dcb-7a528673a37a"
         version = "1.0"
         description = "Find DcRAT samples (qwqdanchun) based on specific strings"
@@ -209081,7 +209081,7 @@ rule rat_win_hiddenz {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_hiddenz.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_hiddenz.yar"
         id = "4e582cda-4c50-4554-8e26-9d26206a02ee"
         version = "1.0"
         description = "Lazy rule to detect Hiddenz's HVNC sample based on te malware name contained in numerous samples"
@@ -209102,7 +209102,7 @@ rule rat_win_konni_rat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_konni_rat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_konni_rat.yar"
         id = "032f1c79-6f03-4588-a4af-38b1f3ca1cb8"
         version = "1.0"
         description = "Detect the KONNI RAT DLL files (x32 and x64)"
@@ -209131,7 +209131,7 @@ rule rat_win_lilith {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_lilith.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_lilith.yar"
         id = "944637e6-c4e4-423f-9f4c-a26b4fce3729"
         version = "1.0"
         description = "Detect the Lilith malware"
@@ -209153,7 +209153,7 @@ rule rat_win_millenium {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_millenium.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_millenium.yar"
         version = "1.0"
         description = "Finds MilleniumRAT samples based on the specific strings"
         author = "Sekoia.io"
@@ -209187,7 +209187,7 @@ rule rat_win_nighthawk {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_nighthawk.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_nighthawk.yar"
         version = "1.0"
         description = "Detects Nighthawk RAT"
         hash1 = "0551ca07f05c2a8278229c1dc651a2b1273a39914857231b075733753cb2b988"
@@ -209214,7 +209214,7 @@ rule rat_win_ninerat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_ninerat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_ninerat.yar"
         id = "a9f4f78b-5b86-4ac1-9b9b-ba2672b938bf"
         version = "1.0"
         description = "Detect the NineRAT payload"
@@ -209246,7 +209246,7 @@ rule rat_win_ratel_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_ratel_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_ratel_strings.yar"
         id = "d0c8b89b-c811-47aa-9e03-717998c40d91"
         version = "1.0"
         description = "Detect RATel based on characteristic strings"
@@ -209278,7 +209278,7 @@ rule rat_win_remcos {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_remcos.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_remcos.yar"
         id = "011132f5-c5d9-4e97-bfed-0b94c9a30481"
         version = "1.0"
         description = "DEPRECATED : Find Remcos RAT samples based on specific strings"
@@ -209307,7 +209307,7 @@ rule rat_win_reverserat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_reverserat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_reverserat.yar"
         id = "8fbd395f-f44e-46d5-a942-7c7e88f37127"
         version = "1.0"
         description = "Detect SideCopy's ReverseRAT v3 observed in January 2023"
@@ -209330,7 +209330,7 @@ rule rat_win_romcom_payload {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_romcom_payload.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_romcom_payload.yar"
         id = "c391f84c-f0cb-42d8-a8d8-d59725bf74c2"
         version = "1.0"
         description = "Detect the RomCom malware"
@@ -209348,7 +209348,7 @@ rule rat_win_tutclient {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_tutclient.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_tutclient.yar"
         id = "2bd2d61f-3654-4acd-9773-8d3617c67ee0"
         version = "1.0"
         description = "Detect the open-source RAT TutClient"
@@ -209373,7 +209373,7 @@ rule rat_win_xeno_rat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_xeno_rat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_xeno_rat.yar"
         id = "4be1ff07-8180-42a8-9f51-b5e17bf23442"
         version = "1.0"
         description = "Xeno RAT is an open-source RAT, used by Kimsuky in January 2024"
@@ -209394,7 +209394,7 @@ rule rat_win_xworm_v2 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_xworm_v2.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_xworm_v2.yar"
         version = "1.0"
         description = "Finds XWorm v2 samples based on characteristic strings"
         author = "Sekoia.io"
@@ -209436,7 +209436,7 @@ rule rat_win_xworm_v3 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rat_win_xworm_v3.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rat_win_xworm_v3.yar"
         version = "1.0"
         description = "Finds XWorm (version XClient, v3) samples based on characteristic strings"
         author = "Sekoia.io"
@@ -209470,7 +209470,7 @@ rule recotool_adfind_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/recotool_adfind_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/recotool_adfind_strings.yar"
         id = "afca88ef-756a-4b2b-91d7-d18d730e7074"
         version = "1.0"
         description = "Detects Adfind utility based on strings"
@@ -209494,7 +209494,7 @@ rule reverseshell_win_1st_troy {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/reverseshell_win_1st_troy.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/reverseshell_win_1st_troy.yar"
         id = "b40b742d-8b1e-4d99-8df5-6cb8c9a7d8bd"
         version = "1.0"
         description = "Detect the 1st Troy Reverse Shell agent used by Andariel"
@@ -209527,7 +209527,7 @@ rule rootkit_diamorphine_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rootkit_diamorphine_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rootkit_diamorphine_strings.yar"
         id = "5a28be5c-9a57-4204-a7cc-42dfcaa2c2da"
         version = "1.0"
         description = "Detects Diamorphine linux rootkit based on strings"
@@ -209562,7 +209562,7 @@ rule rootkit_lin_winnti {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rootkit_lin_winnti.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rootkit_lin_winnti.yar"
         id = "c800038e-7f8a-4f24-bf0b-06aba6a828cb"
         version = "1.0"
         description = "Rootkit used by Winnti"
@@ -209598,7 +209598,7 @@ rule rootkit_win_purplefox_360_tct {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rootkit_win_purplefox_360_tct.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rootkit_win_purplefox_360_tct.yar"
         id = "e992d574-6a44-4bea-97e2-6d5579ce8d01"
         version = "1.0"
         description = "Detects Purple Fox payloads used during end-2021 and 2022 campaigns based on characteristics shared by TrendMicro details."
@@ -209623,7 +209623,7 @@ rule rootkit_win_purplefox_kernel_driver {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rootkit_win_purplefox_kernel_driver.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rootkit_win_purplefox_kernel_driver.yar"
         id = "798dc20b-76cd-4e31-b9ee-f363fb39cd58"
         version = "1.0"
         description = "Detect the Purple Fox trojan"
@@ -209660,7 +209660,7 @@ rule rootkit_win_purplefox_svchost_txt {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/rootkit_win_purplefox_svchost_txt.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/rootkit_win_purplefox_svchost_txt.yar"
         id = "e992d574-6a44-4bea-97e2-6d5579ce8d02"
         version = "1.0"
         description = "Detects Purple Fox payloads used during end-2021 and 2022 campaigns based on characteristics shared by TrendMicro details."
@@ -209686,7 +209686,7 @@ rule shell_win_danfuan {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/shell_win_danfuan.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/shell_win_danfuan.yar"
         id = "d1cf9988-270b-4a22-bdd5-f40b625715a8"
         version = "1.0"
         description = "Detect the Danfuan malware"
@@ -209708,7 +209708,7 @@ rule spyware_and_bahamut {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/spyware_and_bahamut.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/spyware_and_bahamut.yar"
         id = "d416997e-baf1-412c-bf39-905a6e19b65e"
         version = "1.0"
         description = "Detect Bahamut's spyware based on common information gathering function names"
@@ -209732,7 +209732,7 @@ rule spyware_and_fastfire {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/spyware_and_fastfire.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/spyware_and_fastfire.yar"
         id = "93c0ffd5-faa5-4ead-8848-1c44b459dc29"
         version = "1.0"
         description = "Detect the FastFire malware"
@@ -209759,7 +209759,7 @@ rule spyware_and_strongpity_mobile_backdoor {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/spyware_and_strongpity_mobile_backdoor.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/spyware_and_strongpity_mobile_backdoor.yar"
         id = "58ceb85b-d94f-47b2-86e4-59bd41f4fea8"
         version = "1.0"
         description = "Detect the mobile backdoor using the name used in the certificate"
@@ -209778,7 +209778,7 @@ rule stealer_win_demotryspy {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/stealer_win_demotryspy.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/stealer_win_demotryspy.yar"
         id = "70af0e40-b177-49a3-bff4-723f3f4aa375"
         version = "1.0"
         author = "Sekoia.io"
@@ -209804,7 +209804,7 @@ rule stealer_win_luca {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/stealer_win_luca.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/stealer_win_luca.yar"
         id = "d2cc1442-0ba5-4e81-9fea-e9e078903eed"
         version = "1.0"
         description = "Detect Luca stealer. Open source Rust stealer."
@@ -209855,7 +209855,7 @@ rule stealer_win_mgbot_credential_stealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/stealer_win_mgbot_credential_stealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/stealer_win_mgbot_credential_stealer.yar"
         id = "e06501c1-c842-43f7-a429-9026bc0a4fd4"
         version = "1.0"
         description = "Detect MgBot credential stealer plugin"
@@ -209880,7 +209880,7 @@ rule stealer_win_strela {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/stealer_win_strela.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/stealer_win_strela.yar"
         id = "2c98f84a-4329-476b-98b8-d8e2387b1b69"
         version = "1.0"
         description = "Detects IOCs related to the Strela stealer"
@@ -209904,7 +209904,7 @@ rule storm_1811_files_dat {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/storm_1811_files_dat.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/storm_1811_files_dat.yar"
         id = "8b14f276-0c39-422b-9b19-d96b139a7ae8"
         version = "1.0"
         description = "Detects files used in a campaign performed by the intrusion set Storm-1811"
@@ -209932,7 +209932,7 @@ rule storm_1811_screenconnect_update {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/storm_1811_screenconnect_update.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/storm_1811_screenconnect_update.yar"
         id = "252ef24a-14dc-41e8-ba91-dcb9b6deb428"
         version = "1.0"
         description = "Detects files used in a campaign performed by the intrusion set Storm-1811"
@@ -209958,7 +209958,7 @@ rule strongpity_malware {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/strongpity_malware.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/strongpity_malware.yar"
         id = "f19a685c-599d-42cf-a5d8-7a2375102f97"
         version = "1.0"
         description = "Detects obfuscation used by StrongPity"
@@ -209983,7 +209983,7 @@ rule ta410_control_flow_obfuscation {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ta410_control_flow_obfuscation.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ta410_control_flow_obfuscation.yar"
         id = "2a784f9b-3624-4c5d-8a64-db7d3c33a8f7"
         version = "1.0"
         description = "Detects control flow obfuscation used by TA410 in XXXModule_dlcore0"
@@ -210011,7 +210011,7 @@ rule technique_csv_dde_exec_regex {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/technique_csv_dde_exec_regex.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/technique_csv_dde_exec_regex.yar"
         id = "71d0e987-51ab-49bc-9d0d-d2f9006af1de"
         version = "1.0"
         description = "Find .csv file exploiting DDE technique"
@@ -210034,7 +210034,7 @@ rule tinyfluff_nodejs {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tinyfluff_nodejs.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tinyfluff_nodejs.yar"
         id = "ca8cbd90-f275-4442-8354-b8b069e2efc3"
         version = "1.0"
         description = "Detect TinyFluff backdoor by OldGremlin"
@@ -210059,7 +210059,7 @@ rule tool_advancedrun_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_advancedrun_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_advancedrun_strings.yar"
         id = "842a996e-0cf2-485f-9d3c-ccbd40c9ab6c"
         version = "1.0"
         description = "Detects AdvancedRun strings"
@@ -210083,7 +210083,7 @@ rule tool_bore_rust_any_platform {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_bore_rust_any_platform.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_bore_rust_any_platform.yar"
         id = "c0ec0d72-de8e-4b96-9db6-a7a4e2f693f1"
         version = "1.0"
         description = "Detects bore tunneling tool"
@@ -210115,7 +210115,7 @@ rule tool_bypassgodzilla {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_bypassgodzilla.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_bypassgodzilla.yar"
         id = "fa492f97-a46c-422d-a617-c503744ee22e"
         version = "1.0"
         description = "Detects payload of BypassGodzilla"
@@ -210157,7 +210157,7 @@ rule tool_cheat_engine {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_cheat_engine.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_cheat_engine.yar"
         id = "51d4246c-f7a1-4589-8f97-bd85d1fe4a0e"
         version = "1.0"
         description = "Detects Cheat Engine driver"
@@ -210183,7 +210183,7 @@ rule tool_chisel_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_chisel_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_chisel_strings.yar"
         id = "667a8aa3-772b-45f1-8c89-acb7b976888d"
         version = "1.0"
         description = "Detects Chisel"
@@ -210208,7 +210208,7 @@ rule tool_dogtunnel_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_dogtunnel_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_dogtunnel_strings.yar"
         id = "00705613-6367-454f-b3f2-1e2b0a52459c"
         version = "1.0"
         description = "Detects Dog Tunnel based on strings"
@@ -210232,7 +210232,7 @@ rule tool_dynamicwrapper_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_dynamicwrapper_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_dynamicwrapper_strings.yar"
         id = "bbfad0a8-8b86-47c7-bf70-0a3f6859d64b"
         version = "1.0"
         description = "Detects DynamicWrapperX"
@@ -210255,7 +210255,7 @@ rule tool_edrsandblast_api_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_edrsandblast_api_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_edrsandblast_api_strings.yar"
         id = "8a5dc171-dce8-4b5a-96e9-53dd1855e8c1"
         version = "1.0"
         description = "Detects EDRSandblast API strings"
@@ -210280,7 +210280,7 @@ rule tool_edrsandblast_cli_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_edrsandblast_cli_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_edrsandblast_cli_strings.yar"
         id = "baf3c68a-1d28-464e-8240-28cc66c8c151"
         version = "1.0"
         description = "Detects EDRSandblast CLI strings"
@@ -210303,7 +210303,7 @@ rule tool_edrsandblast_kernelcallbacks {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_edrsandblast_kernelcallbacks.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_edrsandblast_kernelcallbacks.yar"
         id = "74cf4444-5bd6-4167-930a-5dbf2e529f92"
         version = "1.0"
         description = "Detects EDRSandblast KernelCallbacks strings"
@@ -210326,7 +210326,7 @@ rule tool_edrsandblast_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_edrsandblast_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_edrsandblast_strings.yar"
         id = "7059b89c-80b5-4768-b3eb-02f173f628b0"
         version = "1.0"
         description = "Detects EDRSandblast strings"
@@ -210359,7 +210359,7 @@ rule tool_efspotato {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_efspotato.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_efspotato.yar"
         id = "4440ea37-d7d0-4107-867c-576c6e2f4f7e"
         version = "1.0"
         author = "Sekoia.io"
@@ -210380,7 +210380,7 @@ rule tool_ehole {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_ehole.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_ehole.yar"
         id = "7d30ffd0-fada-4ef4-98c3-5572a4e1e140"
         version = "1.0"
         author = "Sekoia.io"
@@ -210405,7 +210405,7 @@ rule tool_enum4linux_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_enum4linux_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_enum4linux_strings.yar"
         id = "6b3094fe-1292-4da3-a1ed-9e255be531da"
         version = "1.0"
         description = "Detects enum4linux based on strings"
@@ -210431,7 +210431,7 @@ rule tool_execit_obfuscator_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_execit_obfuscator_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_execit_obfuscator_strings.yar"
         id = "59eaeb20-150b-41a4-b866-1c91a07623ac"
         version = "1.0"
         description = "Detects ExecIT Dlls"
@@ -210463,7 +210463,7 @@ rule tool_exploit_badpotato_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_exploit_badpotato_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_exploit_badpotato_strings.yar"
         id = "079aabbc-6978-4d71-92d2-d2a7ce1cc915"
         version = "1.0"
         description = "Detects BadPotato compiled exploit"
@@ -210489,7 +210489,7 @@ rule tool_exploit_comahawk_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_exploit_comahawk_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_exploit_comahawk_strings.yar"
         id = "cc0d10ae-1a14-48c1-9c45-d65fac15f8f1"
         version = "1.0"
         description = "Detects COMahawk exploit compiled binaries"
@@ -210514,7 +210514,7 @@ rule tool_exploit_rottenpotato_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_exploit_rottenpotato_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_exploit_rottenpotato_strings.yar"
         id = "453646d4-b128-40ea-8840-4c53b8f1e486"
         version = "1.0"
         description = "Detects RottenPotato compiled binaries"
@@ -210545,7 +210545,7 @@ rule tool_godpotato {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_godpotato.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_godpotato.yar"
         id = "cc396771-f187-43ae-903f-147d15483c46"
         version = "1.0"
         author = "Sekoia.io"
@@ -210572,7 +210572,7 @@ rule tool_gost_tunnel_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_gost_tunnel_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_gost_tunnel_strings.yar"
         id = "2de7aae9-9cf8-4007-aa27-5caea4123713"
         version = "1.0"
         description = "Detects GOST Go Tunnel, based on strings"
@@ -210611,7 +210611,7 @@ rule tool_gsocket_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_gsocket_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_gsocket_strings.yar"
         id = "55fb2f2b-1074-4b6d-9113-48eaeb0e1e27"
         version = "1.0"
         description = "Detects Gsocket based on strings"
@@ -210643,7 +210643,7 @@ rule tool_htran_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_htran_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_htran_strings.yar"
         id = "0184937e-eefa-4c6d-ae00-9b0af80dc7db"
         version = "1.0"
         description = "Detects HTran based on strings"
@@ -210669,7 +210669,7 @@ rule tool_impersonate_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_impersonate_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_impersonate_strings.yar"
         id = "2ab345a2-9366-4673-b398-a59ba6954af5"
         version = "1.0"
         description = "Detects Impersonate"
@@ -210697,7 +210697,7 @@ rule tool_inswor_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_inswor_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_inswor_strings.yar"
         id = "99aaad33-510a-41b9-9022-800588c18d6d"
         version = "1.0"
         description = "Detects In-Swor based on strings"
@@ -210719,7 +210719,7 @@ rule tool_iodine_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_iodine_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_iodine_strings.yar"
         id = "029766cc-80fb-423d-adc5-8867c438c5d3"
         version = "1.0"
         description = "Detects iodine based on strings"
@@ -210743,7 +210743,7 @@ rule tool_juicypotato_exploit_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_juicypotato_exploit_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_juicypotato_exploit_strings.yar"
         id = "03d697ae-69a7-490b-8b3c-9a8c21fb46a2"
         version = "1.0"
         description = "Detects the JuicyPotato exploit based on strings"
@@ -210772,7 +210772,7 @@ rule tool_juicypotatong_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_juicypotatong_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_juicypotatong_strings.yar"
         id = "4634251b-ea41-4f58-aabd-db83ccf4edaa"
         version = "1.0"
         description = "Detects JuicyPotatoNG"
@@ -210793,7 +210793,7 @@ rule tool_koblas_server_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_koblas_server_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_koblas_server_strings.yar"
         id = "ebd891da-69dd-474c-9e08-63d0b4cc654e"
         version = "1.0"
         description = "Detects Koblas server"
@@ -210816,7 +210816,7 @@ rule tool_ladon_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_ladon_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_ladon_strings.yar"
         id = "7f06f755-a103-4e74-a9df-136355775233"
         version = "1.0"
         description = "Detects Ladon based on strings"
@@ -210881,7 +210881,7 @@ rule tool_lsass_dump_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_lsass_dump_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_lsass_dump_strings.yar"
         id = "bf024dc6-a1c8-4c3f-9bf8-8d246c129639"
         version = "1.0"
         description = "Detects Lsass dump based on strings"
@@ -210904,7 +210904,7 @@ rule tool_masky_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_masky_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_masky_strings.yar"
         id = "542670ee-9f2e-4148-853d-a3f055bd584c"
         version = "1.0"
         description = "Detects Masky tool"
@@ -210929,7 +210929,7 @@ rule tool_multidump_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_multidump_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_multidump_strings.yar"
         id = "4897c898-01dd-40d2-bf28-266231c88f8a"
         version = "1.0"
         description = "Detects MultiDump"
@@ -210955,7 +210955,7 @@ rule tool_nping_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_nping_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_nping_strings.yar"
         id = "fcfd9539-b224-45b4-9252-0b4d56a40be4"
         version = "1.0"
         description = "Detects NPing"
@@ -210979,7 +210979,7 @@ rule tool_nssm_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_nssm_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_nssm_strings.yar"
         id = "fab99d44-6494-4bfc-80c0-67c45bad0425"
         version = "1.0"
         description = "Detects nssm tool"
@@ -211005,7 +211005,7 @@ rule tool_paexec_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_paexec_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_paexec_strings.yar"
         id = "c48b897c-0d88-4fa9-b64b-0e14a38a62d7"
         version = "1.0"
         description = "Detects PAExec based on strings"
@@ -211028,7 +211028,7 @@ rule tool_pchunter_and_related_certificate {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_pchunter_and_related_certificate.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_pchunter_and_related_certificate.yar"
         id = "757c7738-4ee8-4b4e-bdda-0c5b0c010f40"
         version = "1.0"
         description = "Detects PCHunter and associated binairies & drivers"
@@ -211047,7 +211047,7 @@ rule tool_petitpotato {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_petitpotato.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_petitpotato.yar"
         id = "72808202-a124-478e-bc60-59d35824b948"
         version = "1.0"
         author = "Sekoia.io"
@@ -211070,7 +211070,7 @@ rule tool_pivotnacci {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_pivotnacci.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_pivotnacci.yar"
         id = "31ecb08a-fc92-4cbe-a865-7ce869a5fa6a"
         version = "1.0"
         description = "Detects Pivotnacci"
@@ -211095,7 +211095,7 @@ rule tool_pivotnacci_webshell {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_pivotnacci_webshell.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_pivotnacci_webshell.yar"
         id = "729b6381-b59d-46fe-9ad4-b8b68fb0ceea"
         version = "1.0"
         description = "Detects pivotnacci webshell"
@@ -211122,7 +211122,7 @@ rule tool_powershell_unicorn {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_powershell_unicorn.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_powershell_unicorn.yar"
         id = "287c1669-2ee1-488e-bf66-a99bfe309c90"
         version = "1.0"
         description = "Detects Unicorn Powershell"
@@ -211143,7 +211143,7 @@ rule tool_printnotifypotato {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_printnotifypotato.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_printnotifypotato.yar"
         id = "8dde175f-025a-4c27-bcc6-d0016dd7238c"
         version = "1.0"
         author = "Sekoia.io"
@@ -211169,7 +211169,7 @@ rule tool_quarkspwdump {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_quarkspwdump.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_quarkspwdump.yar"
         id = "859823f9-6d47-4b0f-844b-d3af7bad498b"
         version = "1.0"
         author = "Sekoia.io"
@@ -211191,7 +211191,7 @@ rule tool_rathole_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_rathole_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_rathole_strings.yar"
         id = "39d11285-a3bf-46c3-901d-ab46601a9066"
         version = "1.0"
         description = "Detects RATHole based on strings"
@@ -211220,7 +211220,7 @@ rule tool_realblindingedr_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_realblindingedr_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_realblindingedr_strings.yar"
         id = "505dcbee-ae37-47c1-a322-2c52d10e68d7"
         version = "1.0"
         description = "Detects RealBlindingEDR based on strings"
@@ -211248,7 +211248,7 @@ rule tool_reversessh_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_reversessh_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_reversessh_strings.yar"
         id = "b20c2c8e-3910-4545-a87a-3d428283a447"
         version = "1.0"
         description = "Detects reverse SSH based on strings"
@@ -211277,7 +211277,7 @@ rule tool_revsocks_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_revsocks_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_revsocks_strings.yar"
         id = "f5f34e74-0795-4c81-a385-218a8197a0b7"
         version = "1.0"
         description = "Detects revsocks client"
@@ -211306,7 +211306,7 @@ rule tool_rsockstun_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_rsockstun_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_rsockstun_strings.yar"
         id = "94d8cb39-3421-441c-8404-62a591b86912"
         version = "1.0"
         description = "Detects Rsockstun based on strings"
@@ -211330,7 +211330,7 @@ rule tool_rubeus_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_rubeus_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_rubeus_strings.yar"
         id = "df1860d0-ec34-4c2d-bd83-5f16b26d075c"
         version = "1.0"
         description = "Detects Rubeus"
@@ -211358,7 +211358,7 @@ rule tool_runpeinmemory_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_runpeinmemory_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_runpeinmemory_strings.yar"
         id = "64129ab0-b599-4760-ab21-20c475c2c07f"
         version = "1.0"
         description = "Detects standard implementation of RunPEInMemory"
@@ -211381,7 +211381,7 @@ rule tool_safetykatz {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_safetykatz.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_safetykatz.yar"
         id = "90f93244-38a7-4574-87c6-15d494e9173b"
         version = "1.0"
         author = "Sekoia.io"
@@ -211403,7 +211403,7 @@ rule tool_scanline_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_scanline_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_scanline_strings.yar"
         id = "65677b81-d077-4d01-8398-cbb06ce49edf"
         version = "1.0"
         description = "Detects scanline (non-packed)"
@@ -211425,7 +211425,7 @@ rule tool_sharpefspotato_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_sharpefspotato_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_sharpefspotato_strings.yar"
         id = "4286c72b-c0b9-4d2c-9847-68fc39ed4894"
         version = "1.0"
         description = "Detects SharpEfsPotato based on strings"
@@ -211447,7 +211447,7 @@ rule tool_sharphoundexecutable_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_sharphoundexecutable_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_sharphoundexecutable_strings.yar"
         id = "2cf8046e-5b4d-4ff7-b4b2-7aaeaf58883b"
         version = "1.0"
         description = "Detects the SharpHound tool"
@@ -211472,7 +211472,7 @@ rule tool_sharphoundpowershell_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_sharphoundpowershell_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_sharphoundpowershell_strings.yar"
         id = "f27a0bdc-1a8c-43f9-843c-6c8506726f37"
         version = "1.0"
         description = "Detects SharpHound Powershell"
@@ -211496,7 +211496,7 @@ rule tool_sharpnbtscan_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_sharpnbtscan_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_sharpnbtscan_strings.yar"
         id = "e9d28dcb-b4b1-4d66-b225-ed0925f307d9"
         version = "1.0"
         description = "Detects SharpNBTScan based on strings"
@@ -211519,7 +211519,7 @@ rule tool_sharpsecdump {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_sharpsecdump.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_sharpsecdump.yar"
         id = "359bf48b-81c8-4d12-ac02-777d4865411a"
         version = "1.0"
         author = "Sekoia.io"
@@ -211542,7 +211542,7 @@ rule tool_soaphound_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_soaphound_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_soaphound_strings.yar"
         id = "adf48506-f07d-445a-83cc-0aed3b6b55eb"
         version = "1.0"
         description = "Detects SOAPHound based on strings"
@@ -211567,7 +211567,7 @@ rule tool_ssf_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_ssf_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_ssf_strings.yar"
         id = "47fc3df8-a153-4045-a5f0-ed30df662984"
         version = "1.0"
         description = "Detects SSF based on strings"
@@ -211594,7 +211594,7 @@ rule tool_swor {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_swor.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_swor.yar"
         id = "75ce2ed7-2972-4e04-98dc-451acf80c842"
         version = "1.0"
         description = "Detects swor"
@@ -211622,7 +211622,7 @@ rule tool_sy_runas {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_sy_runas.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_sy_runas.yar"
         id = "cb1f3707-6716-49b5-9fe0-45c5baf2e491"
         version = "1.0"
         author = "Sekoia.io"
@@ -211646,7 +211646,7 @@ rule tool_tacticalrmm_installer_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_tacticalrmm_installer_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_tacticalrmm_installer_strings.yar"
         id = "c4a0ba33-b458-4c2a-abfa-4c33481d6491"
         version = "1.0"
         description = "Detects TacticalRMM installer"
@@ -211670,7 +211670,7 @@ rule tool_tokenplayer_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_tokenplayer_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_tokenplayer_strings.yar"
         id = "74ed8812-f113-47a9-9ff2-6cbe2746ee11"
         version = "1.0"
         description = "Detects TokenPlayer based on strings"
@@ -211699,7 +211699,7 @@ rule tool_webshell_b374k_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_webshell_b374k_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_webshell_b374k_strings.yar"
         id = "f53fc668-e1fc-4b85-b850-59aceefb6418"
         version = "1.0"
         description = "Detects b374k webshell"
@@ -211724,7 +211724,7 @@ rule tool_win_blackfly_proxy_config {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_win_blackfly_proxy_config.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_win_blackfly_proxy_config.yar"
         id = "c8a8be5d-bd28-4306-9466-ad582e53fede"
         version = "1.0"
         description = "Detect Blackfly proxy configuration tool"
@@ -211754,7 +211754,7 @@ rule tool_win_driverjack {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_win_driverjack.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_win_driverjack.yar"
         id = "08bc0fe8-38f1-4c73-99c8-2659b4a55815"
         version = "1.0"
         author = "Sekoia.io"
@@ -211778,7 +211778,7 @@ rule tool_win_forkplayground {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_win_forkplayground.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_win_forkplayground.yar"
         id = "ec9af403-7647-447d-af17-c6931363a166"
         version = "1.0"
         description = "Detect the ForkPlayground malware"
@@ -211802,7 +211802,7 @@ rule tool_win_gosecretsdump {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_win_gosecretsdump.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_win_gosecretsdump.yar"
         id = "9225fe95-e37c-48ff-b5b5-680f255349bd"
         version = "1.0"
         description = "Finds gosecretsdump EXE based on strings"
@@ -211833,7 +211833,7 @@ rule tool_win_lightrail {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_win_lightrail.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_win_lightrail.yar"
         id = "39259f2c-11fe-4edd-8a9e-f36920132272"
         version = "1.0"
         description = "Detect the LIGHTRAIL tunneler used by UNC1549"
@@ -211861,7 +211861,7 @@ rule tool_win_sharpshares {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_win_sharpshares.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_win_sharpshares.yar"
         id = "ef90d573-12f8-4216-9a9e-96e7d1e841d0"
         version = "1.0"
         description = "Finds sharpshares EXE based on strings"
@@ -211891,7 +211891,7 @@ rule tool_win_snap2html {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_win_snap2html.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_win_snap2html.yar"
         id = "9865daac-f23b-417e-813e-cbed03f45161"
         version = "1.0"
         description = "Finds Snap2HTML samples based on specific strings. Legitimate tool used by ransomware affiliates to perform discovery"
@@ -211921,7 +211921,7 @@ rule tool_xiebroc2_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_xiebroc2_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_xiebroc2_strings.yar"
         id = "8451878e-5371-440b-b8ac-f9e6f7643d3c"
         version = "1.0"
         description = "Detects XiebroC2 based on strings"
@@ -211965,7 +211965,7 @@ rule tool_yasso_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/tool_yasso_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/tool_yasso_strings.yar"
         id = "31ec7510-6770-4fde-b835-e8b12f8f2b30"
         version = "1.0"
         description = "Detects Yasso based on strings"
@@ -211990,7 +211990,7 @@ rule trojan_and_keepspy {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/trojan_and_keepspy.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/trojan_and_keepspy.yar"
         id = "9390e7c8-a996-45cc-b642-c23d4b7dcf34"
         version = "1.0"
         description = "Finds KeepSpy samples based on specific strings"
@@ -212016,7 +212016,7 @@ rule trojan_android_brata {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/trojan_android_brata.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/trojan_android_brata.yar"
         id = "fde9b82e-c677-44ed-b512-b225a3aba201"
         author = "Sekoia.io"
         creation_date = "2022-01-27"
@@ -212049,7 +212049,7 @@ rule trojan_android_cerberus {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/trojan_android_cerberus.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/trojan_android_cerberus.yar"
         id = "3ea398bd-a80c-40f4-ad52-73b528add4ad"
         author = "Sekoia.io"
         creation_date = "2022-01-24"
@@ -212079,7 +212079,7 @@ rule trojan_android_xenomorph {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/trojan_android_xenomorph.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/trojan_android_xenomorph.yar"
         id = "ec65ca1b-e71f-4772-8be0-2a2b6a690987"
         author = "Sekoia.io"
         creation_date = "2022-02-25"
@@ -212103,7 +212103,7 @@ rule trojan_win_bbtok_dll1_sep23 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/trojan_win_bbtok_dll1_sep23.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/trojan_win_bbtok_dll1_sep23.yar"
         id = "eebed24b-24ec-4a85-852c-52d0acc9a698"
         version = "1.0"
         description = "Finds BBTok installation DLL file"
@@ -212135,7 +212135,7 @@ rule trojan_win_bbtok_iso_sep23 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/trojan_win_bbtok_iso_sep23.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/trojan_win_bbtok_iso_sep23.yar"
         id = "6032853d-b872-4b2e-913d-366e7f3d0f32"
         version = "1.0"
         description = "Finds BBTok installation ISO file"
@@ -212161,7 +212161,7 @@ rule trojan_win_bbtok_lnk_sep23 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/trojan_win_bbtok_lnk_sep23.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/trojan_win_bbtok_lnk_sep23.yar"
         id = "b1d5dae6-d92f-4a4a-ae90-528cdb3e9e4c"
         version = "1.0"
         description = "Finds BBTok installation LNK file"
@@ -212186,7 +212186,7 @@ rule trojan_win_grandoreiro {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/trojan_win_grandoreiro.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/trojan_win_grandoreiro.yar"
         version = "1.0"
         description = "Finds Grandorerio samples based on the specific strings"
         author = "Sekoia.io"
@@ -212216,7 +212216,7 @@ rule truesightkiller_avkiller_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/truesightkiller_avkiller_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/truesightkiller_avkiller_strings.yar"
         id = "8f249ac4-5181-4169-9eb2-7d73ec4fd68d"
         version = "1.0"
         description = "TrueSightKiller based on string"
@@ -212265,7 +212265,7 @@ rule typhon_reborn_stealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/typhon_reborn_stealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/typhon_reborn_stealer.yar"
         id = "aab7279b-b651-4092-b988-d186d0a433de"
         version = "1.0"
         description = "Typhon Reborn v2 string based detection"
@@ -212285,7 +212285,7 @@ rule unk_quad7_fsynet_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/unk_quad7_fsynet_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/unk_quad7_fsynet_strings.yar"
         id = "897b2421-c177-48c0-8f5b-82d8434208cb"
         version = "1.0"
         description = "Matches node-r-control, asr_node, node-relay"
@@ -212322,7 +212322,7 @@ rule unk_quad7_netd_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/unk_quad7_netd_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/unk_quad7_netd_strings.yar"
         id = "3f527f0e-c101-4356-9024-fc61aea644d1"
         version = "1.0"
         description = "Matches netd binary"
@@ -212349,7 +212349,7 @@ rule unk_quad7_updtae_reverse_shell_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/unk_quad7_updtae_reverse_shell_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/unk_quad7_updtae_reverse_shell_strings.yar"
         id = "02d5394e-734c-4744-b293-1bf96bf1518c"
         version = "1.0"
         description = "Reverse shell used by Quad7 operators"
@@ -212378,7 +212378,7 @@ rule unknown_7777_xlogin {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/unknown_7777_xlogin.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/unknown_7777_xlogin.yar"
         id = "ce0beffc-f957-43ef-a739-f4a1099a7a67"
         version = "1.0"
         description = "Detects the xlogin bind shell and its variants"
@@ -212406,7 +212406,7 @@ rule unknown_quad7_wildcard_login {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/unknown_quad7_wildcard_login.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/unknown_quad7_wildcard_login.yar"
         id = "01510244-0795-4299-aa66-056a2b4682e7"
         version = "1.0"
         description = "Detects the (x|r|a)login bind shells"
@@ -212433,7 +212433,7 @@ rule ursnif {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ursnif.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ursnif.yar"
         description = "Ursnif Payload"
         author = "Sekoia.io"
         id = "ac392af3-c344-453c-9427-5bb46223e01c"
@@ -212460,7 +212460,7 @@ rule ursnif_ldr4 {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/ursnif_ldr4.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/ursnif_ldr4.yar"
         description = "Ursnif LDR4"
         author = "Sekoia.io"
         id = "73e63481-8a89-4342-87f0-8dc7ad459396"
@@ -212490,7 +212490,7 @@ rule vpn_mul_softether {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/vpn_mul_softether.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/vpn_mul_softether.yar"
         id = "a1fbf4fe-b934-4a66-b6b1-ebe2f83505cd"
         version = "1.0"
         description = "Detect the open-source SoftEther VPN"
@@ -212523,7 +212523,7 @@ rule water_sigbin_group {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/water_sigbin_group.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/water_sigbin_group.yar"
         id = "c49728e8-db7e-4d83-97d2-7d56b51f8a52"
         version = "1.0"
         description = "Detects IOCs related to the 8220 Mining group."
@@ -212545,7 +212545,7 @@ rule webshell_icesword_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/webshell_icesword_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/webshell_icesword_strings.yar"
         id = "2c6b3cec-4200-4386-8cd5-4004c9b5b96a"
         version = "1.0"
         description = "Detects icesword webshell"
@@ -212569,7 +212569,7 @@ rule webshell_wso_webshell_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/webshell_wso_webshell_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/webshell_wso_webshell_strings.yar"
         id = "84340792-73a4-4d61-9957-6cfa1f6444a7"
         version = "1.0"
         description = "Detects the WSO webshells"
@@ -212593,7 +212593,7 @@ rule weevely_webshell_payload {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/weevely_webshell_payload.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/weevely_webshell_payload.yar"
         id = "f2879c6e-3d1b-41be-8b1d-4f0503fd4b29"
         version = "1.0"
         description = "Detects weevely webshell"
@@ -212614,7 +212614,7 @@ rule win_infostealer_serpent_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/win_infostealer_serpent_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/win_infostealer_serpent_strings.yar"
         id = "ad9e2366-c95e-4090-a0db-48f3cc325209"
         version = "1.0"
         description = "Serpent Stealer string"
@@ -212641,7 +212641,7 @@ rule win_loader_astasialoader_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/win_loader_astasialoader_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/win_loader_astasialoader_strings.yar"
         id = "8dfabf28-4b5a-43db-87e9-5b9080541ec3"
         version = "1.0"
         description = "AstasiaLoader strings"
@@ -212670,7 +212670,7 @@ rule win_malware_agnianestealer {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/win_malware_agnianestealer.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/win_malware_agnianestealer.yar"
         id = "704c85b7-8b82-4160-ae1b-fd1054cae8e2"
         version = "1.0"
         description = "Detect the Agniane stealer using strings"
@@ -212692,7 +212692,7 @@ rule win_malware_janelarat_strings {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/win_malware_janelarat_strings.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/win_malware_janelarat_strings.yar"
         id = "891f182e-8a7a-4d0c-a481-62c198bb901b"
         version = "1.0"
         description = "Detect the JanelaRAT malware"
@@ -212716,7 +212716,7 @@ rule win_malware_statc_downloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/win_malware_statc_downloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/win_malware_statc_downloader.yar"
         id = "4a2e9607-635b-4cd8-ba27-d70e0c76fd45"
         version = "1.0"
         description = "Statc Downloader powershell script. Base64 powershell"
@@ -212748,7 +212748,7 @@ rule wiper_win_caddywiper {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/wiper_win_caddywiper.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/wiper_win_caddywiper.yar"
         id = "869d44ff-79fc-403d-a45d-d33712da5bd0"
         version = "1.0"
         description = "Detect CaddyWiper"
@@ -212786,7 +212786,7 @@ rule wiper_win_dnwipe {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/wiper_win_dnwipe.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/wiper_win_dnwipe.yar"
         id = "522fdaa5-8fe6-4e37-aaf8-13e3a7787d21"
         version = "1.0"
         description = "Detect the dnWipe malware"
@@ -212813,7 +212813,7 @@ rule wiper_win_isaacwiper {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/wiper_win_isaacwiper.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/wiper_win_isaacwiper.yar"
         id = "b081e3a3-612e-46ae-93af-82e7ee98fcf7"
         version = "1.0"
         description = "Detect the IsaacWiper using multiple methods + ReversingLab rule's condition"
@@ -212859,7 +212859,7 @@ rule wiper_win_nominatus_toxicbattery {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/wiper_win_nominatus_toxicbattery.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/wiper_win_nominatus_toxicbattery.yar"
         id = "0262378f-f509-4ea4-a3eb-cd0183c4361d"
         version = "1.0"
         description = "Detect the Nominatus_ToxicBattery malware"
@@ -212902,7 +212902,7 @@ rule wiper_win_ruransom {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/wiper_win_ruransom.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/wiper_win_ruransom.yar"
         id = "7bf3694b-c689-482f-88cd-b1f3b86bbc36"
         version = "1.0"
         description = "Detect the RURansom malware"
@@ -212929,7 +212929,7 @@ rule xworm_dotnet_injector {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/xworm_dotnet_injector.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/xworm_dotnet_injector.yar"
         id = "50581a9d-afc3-43da-9e34-3a553cbd01b4"
         version = "1.0"
         description = ".NET injector used by XWorm TA"
@@ -212954,7 +212954,7 @@ rule yara_runascs {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/yara_runascs.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/yara_runascs.yar"
         id = "1720f042-2cc6-4ef1-b66c-fe8a4214366a"
         version = "1.0"
         author = "Sekoia.io"
@@ -212989,7 +212989,7 @@ rule zip_win_abcloader {
     meta:
         license = "DRL-1.1"
         tueri_source = "sekoia"
-        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/93cbe5e32e7a6276e620b2c696fc13bddd6dd9cc/yara_rules/zip_win_abcloader.yar"
+        tueri_source_url = "https://github.com/SEKOIA-IO/Community/blob/890f65b1af4a23657d1af844b4eaa8422c39f258/yara_rules/zip_win_abcloader.yar"
         id = "0d14b34a-9095-48fa-b616-4e8239f3b547"
         version = "1.0"
         description = "Use the CRC32 to detect a zip containing the doc file used to drop and launch ABCloader"
