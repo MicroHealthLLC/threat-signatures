@@ -4413,7 +4413,7 @@
     ],
     "license": "GPL-2.0",
     "path": "upstream/gitlab/c/buffer/rule-StrCat-StrCatA.yml",
-    "sha256": "2c6b5a905931099dee2b78784cabc86f877ddd264ce59cc18019b42c4a3f45e5",
+    "sha256": "b2890d010cc69f4edc2b5d3a957a7f29f34855f649c42178f4838f3b5dc72c7b",
     "source": "gitlab",
     "status": "active",
     "upstream_id": "c_buffer_rule-StrCat-StrCatA"
@@ -5085,7 +5085,7 @@
     "license": "MIT",
     "path": "upstream/gitlab/csharp/crypto/rule-CertificateValidationDisabled.yml",
     "reason": "Replaced by mh.microhealth.csharp.crypto.certificate-validation-disabled: the same rule with its lambda pattern written `(...) => true` instead of `(...) => true;`, which Opengrep 1.32.0 no longer parses for C# (the rule failed to load in both bundles). It still reports a ServerCertificateValidationCallback lambda or method that returns true.",
-    "sha256": "fc55ec4e6f5db16cc8018808ccb12aabf51049c284ae27cd7e335bae84c57ffe",
+    "sha256": "60394e0d36a8be95c8ee38a98b3f635370d09a0bcc94c2cd3946037be7a7c92b",
     "source": "gitlab",
     "status": "disabled",
     "upstream_id": "csharp_crypto_rule-CertificateValidationDisabled"
@@ -34189,9 +34189,9 @@
   },
   "sources": {
    "gitlab": {
-    "commit": "83144bd2ec7d3200cda96347fa923f81c8ad8413",
+    "commit": "0b2d308160562fa28e2c6326f44bf03d3995c6e7",
     "path": "upstream/gitlab",
-    "ref": "v2.10.2",
+    "ref": "v2.10.3",
     "url": "https://gitlab.com/gitlab-org/security-products/sast-rules.git"
    },
    "microhealth": {

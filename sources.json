@@ -358,8 +358,8 @@
     "sources": {
       "gitlab": {
         "url": "https://gitlab.com/gitlab-org/security-products/sast-rules.git",
-        "ref": "v2.10.2",
-        "commit": "83144bd2ec7d3200cda96347fa923f81c8ad8413",
+        "ref": "v2.10.3",
+        "commit": "0b2d308160562fa28e2c6326f44bf03d3995c6e7",
         "track": "tags",
         "path": "upstream/gitlab",
         "categories": [
