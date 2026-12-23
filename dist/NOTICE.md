@@ -42,6 +42,6 @@ LICENSE says which sids are which — and OSSEC is GPLv2 throughout.
 
 | Area | Upstream | Licence | Copyright | Pinned to |
 |---|---|---|---|---|
-| `dist/nids/etopen/` | https://rules.emergingthreats.net/open/suricata-7.0.3/emerging.rules.tar.gz | BSD-3-Clause and GPL-2.0-only | Copyright 2003-2026 Emerging Threats / Proofpoint, Inc. | version 11361, sha256 `a72c8f7f6a73` |
-| `dist/hids/ossec/` | [ossec/ossec-hids](https://github.com/ossec/ossec-hids) | GPL-2.0-only | Copyright (C) 2003-2013 Trend Micro Inc. | `92cc66014ee9` |
-| `dist/hids/sigma/` | [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) | DRL-1.1 | Copyright SigmaHQ and the rule authors | `f76bd016a2a6` |
+| `dist/nids/etopen/` | https://rules.emergingthreats.net/open/suricata-7.0.3/emerging.rules.tar.gz | BSD-3-Clause and GPL-2.0-only | Copyright 2003-2026 Emerging Threats / Proofpoint, Inc. | version 11362, sha256 `596d6386d0ac` |
+| `dist/hids/ossec/` | [ossec/ossec-hids](https://github.com/ossec/ossec-hids) | GPL-2.0-only | Copyright (C) 2003-2013 Trend Micro Inc. | `240d0751dae4` |
+| `dist/hids/sigma/` | [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) | DRL-1.1 | Copyright SigmaHQ and the rule authors | `7e5653f48a85` |
