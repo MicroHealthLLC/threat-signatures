@@ -3,7 +3,7 @@
  "counts": {
   "hids": 0,
   "mirrored": {
-   "etopen": 52768,
+   "etopen": 52772,
    "ossec": 1439,
    "sigma": 3638
   },
@@ -14,7 +14,7 @@
    "product": 296
   },
   "sha256": 13288,
-  "yara_rules": 7587
+  "yara_rules": 7590
  },
  "mirrors": {
   "etopen": {
@@ -24,15 +24,15 @@
    "files": {
     "BSD-License.txt": "2fba5e256c061fd24855c2a46d2ecf9f4eed7869cdf3b5a22d53fc26578ae906",
     "LICENSE": "03ecce62500a3fbc131dc41b99b3e69632101542e3fc9a303698ef8578c4d4b3",
-    "MIRROR.json": "3e5af92bdb9273191196576cab0dfc9996d63d377b2b052c23f7e965ab97431f",
+    "MIRROR.json": "3e67405620c54911e35987acf81b9b7b6deb16cf805d2cc0cf2fa4cdcabcaf70",
     "classification.config": "94d360a6a9b47e4d5658b1bf9050407fff8317f47c295c8a801dbc3ecc982bad",
     "gpl-2.0.txt": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
     "rules/botcc.portgrouped.rules": "3daac5427d24c2b31c9d92fb0e28215f1ee8e36012691f4c9f88585370753b7a",
-    "rules/botcc.rules": "086383bccd960e1d0c61273bf9b7ef58b339b816d0454a1338d7a4795b985650",
-    "rules/ciarmy.rules": "ff80b39d7b24b5c0164cb72341f6057e515956deace0be04e032de14a7e19a73",
-    "rules/compromised.rules": "49b86b0cd424975f81bc068775f032442a725e3850ab72441e16b43088badb91",
-    "rules/drop.rules": "ad0062068d909ed7cc39bf695c5bf625c172d00b273205f344695c7c2704755a",
-    "rules/dshield.rules": "591665edec094b6250084d0481f0bc1e8ba87f87d47b8b6f8a6aeac3dd379c95",
+    "rules/botcc.rules": "2421b3ea208c8e607d30674324cdc0496635acc456c75af249b0410d114629e3",
+    "rules/ciarmy.rules": "0182da8ef43085c1ccbd80589d7be3b8db9f529fc0dae0cac840770e9c3ab58d",
+    "rules/compromised.rules": "c357fb255d405d4fd5284dac4be66a865f18c3cb2d56bc73a8ec2d39c0e94ab6",
+    "rules/drop.rules": "9cc0426bffa2e9d9422f363adfdcbc9598d85e43c4a34c0e6ea8274ae0e516c4",
+    "rules/dshield.rules": "1892e0ca58d273ab3f29d08b76e00769b184757be107dc6e9927dd928de7b918",
     "rules/emerging-activex.rules": "8a5b646620841fd88c1afaf208e9c339400da881ca7e9bcb4ad017da4ee55d75",
     "rules/emerging-adware_pup.rules": "33239da856a19eab18613e4bc0e64c0139bc7923762718857b606441c1785e22",
     "rules/emerging-attack_response.rules": "fffe6082d83952d294e0da965830d776a4310e8b620e7426242220f35ec60597",
@@ -42,7 +42,7 @@
     "rules/emerging-dns.rules": "30f7c5e9a26c56ce2e12d613061c782d61e05b8236c628dde8c867b5413bdf3b",
     "rules/emerging-dos.rules": "1f947b87792bada09a5aabd0dc9cbb2f039ef64712aa403d8ef6d6e10f839872",
     "rules/emerging-dyn_dns.rules": "1448aacf705459c0cf340024b977f773bf927b8df8d2d539655990017763b228",
-    "rules/emerging-exploit.rules": "ed8370f23127d8b1dde735faeff18587f62edfd8c2d1848190a352373674d913",
+    "rules/emerging-exploit.rules": "bdfd72a6386500901ae64752f8043b5215c002e1b8c86ea03c6c9f2ab4c60c58",
     "rules/emerging-exploit_kit.rules": "cb66e2aea224292aafb7cfd3ae56c0acc92f7c009678d85b64b4f2805245fa57",
     "rules/emerging-file_sharing.rules": "6b53a3ffbd39653f783ab4dab4741ab90145c4241efeed257fe8a1838dc70e12",
     "rules/emerging-ftp.rules": "bf2437490618bdc4593a3c6b8a21cd788ac66384a4e36d3934e3a71a99fb2553",
@@ -51,8 +51,8 @@
     "rules/emerging-icmp.rules": "1f72497234427df644084add2d895de09366be9aa27c641657dc0d4af9d3c60a",
     "rules/emerging-imap.rules": "f908bec7f28ac2a0b042d9f2bf2ee85dfc825f2bed1b29805790a81b3d4c800b",
     "rules/emerging-inappropriate.rules": "1ce535b63b23da62b0d07a6261bee8934d2e71dfb6a13013880444570add5190",
-    "rules/emerging-info.rules": "744055f662c530666404d02ad3ff121566c9dc8865be8dd3ef8c355a69343034",
-    "rules/emerging-malware.rules": "e75f2876177499bb996fb033fa3b3f0ae17e269ebe9fb7e70c12d618906fbb72",
+    "rules/emerging-info.rules": "ed6edc99dd44a727871698d1bb0eee223e556159721db72424732a7a3b7c7c1f",
+    "rules/emerging-malware.rules": "3a6d025d1fb1dc9ed58f3310e8791e5541b162f70dcf731f25b11a6bceddc360",
     "rules/emerging-misc.rules": "95160443511f1dc582741bc187937393353599e21d9572cf7060ff457fdb3d6d",
     "rules/emerging-mobile_malware.rules": "45dcc17606045f6d86aa9dadcd0bcc79fff8593f8dfe7aad2e91c7a07158d725",
     "rules/emerging-netbios.rules": "4ca5c143f3ed62566ad679506089ba316d07f8433c17bead52f2a1c74133c1e6",
@@ -74,15 +74,15 @@
     "rules/emerging-voip.rules": "a4b76f4c52deb665d81f2f826ab7a355295e30ce1f11aba2b0bf171712337660",
     "rules/emerging-web_client.rules": "ad4aba8725942381c27d4a60deeb2e6e4b465076e7c8580222943b3fe19ad3f4",
     "rules/emerging-web_server.rules": "d44e0204cc7026df4762a7eef0af00dd89e634d3934520abef29eae979d58a3d",
-    "rules/emerging-web_specific_apps.rules": "958c11e97888331c2344f8c5d8a7685a86713fc68f7e01f4e93a049998a06f9a",
+    "rules/emerging-web_specific_apps.rules": "81ab4435a4cba39c910266b1f71fe0f4ba423ffabdfb7ebcd49def56aaa52302",
     "rules/emerging-worm.rules": "722f4301aa0526738b5dcd2a2620dbc0466fc802ef788d4fce63ad6a00557888",
-    "rules/threatview_CS_c2.rules": "55c5fe1df93bbb5e2a74f2c204dea01a5697b1e199ebc1a4469a03efa2c74adb",
-    "rules/tor.rules": "4ee76f744acbafce58d39152f03222d7c4292a2ee18ee29e9d93da29dee23c07"
+    "rules/threatview_CS_c2.rules": "54dd9fb075ac82ac903ae141165b9adba97f8a4215680ef9d1725475b014ddb8",
+    "rules/tor.rules": "bb2ca467e4e8369b0031d038d4fd79f593a98f25c3a7184d085351945112c927"
    },
    "kept": 55,
    "license": "BSD-3-Clause and GPL-2.0-only",
-   "pin": "596d6386d0ac7e7184526716aa26dd33914d3ad1a8f606e305f33b47d33596a7",
-   "rules": 52768
+   "pin": "25becb71c0d2dd78852a8b793ac2e8ec9038bb9fcbab2e05d233b603fecd65ab",
+   "rules": 52772
   },
   "ossec": {
    "dropped": {},
@@ -34683,7 +34683,7 @@
    "license": "MIT"
   },
   "sekoia": {
-   "commit": "890f65b1af4a23657d1af844b4eaa8422c39f258",
+   "commit": "81d6998261ebfa68ab9154b651db3421b40da61f",
    "dropped": {
     "apt_apt28_susp_graphite_downloader": "a suspicious-looking rule, not a malware verdict (its name says \"susp\")",
     "apt_apt31_pakdoor": "the same rule is already in the set under another name",
@@ -34750,7 +34750,7 @@
    "license": "DRL-1.1"
   },
   "signaturebase": {
-   "commit": "a64d7083c60480dac8771b5b8ed3f156c193d93c",
+   "commit": "1e703c529e2cad86c564aed3b973f7b5ffcdcc32",
    "dropped": {
     "ACE_Containing_EXE": "its author scores it 50 of 100, below the 70 a verdict needs",
     "APT28_CHOPSTICK": "its author scores it 60 of 100, below the 70 a verdict needs",
@@ -36520,6 +36520,7 @@
     "SUSP_LNX_ARCH_Install_Hook_Jun26": "a suspicious-looking rule, not a malware verdict (its name says \"susp\")",
     "SUSP_LNX_ARCH_PKGBUILD_NPM_Dependency_Jun26": "a suspicious-looking rule, not a malware verdict (its name says \"susp\")",
     "SUSP_LNX_ARCH_SRCINFO_NPM_Dependency_Jun26": "a suspicious-looking rule, not a malware verdict (its name says \"susp\")",
+    "SUSP_LNX_Anacron_Backdoor_Payload_Dec26": "needs a scanner's external variables",
     "SUSP_LNX_Base64_Download_Exec_Apr24": "a suspicious-looking rule, not a malware verdict (its name says \"susp\")",
     "SUSP_LNX_Base64_Exec_Apr24": "a suspicious-looking rule, not a malware verdict (its name says \"susp\")",
     "SUSP_LNX_ByteEncoder_Jan25": "a suspicious-looking rule, not a malware verdict (its name says \"susp\")",
@@ -37105,7 +37106,7 @@
     "zacosmall_php": "mined from samples by a machine (auto-generated), not a reviewed signature"
    },
    "hashes": 0,
-   "kept": 3563,
+   "kept": 3566,
    "license": "DRL-1.1"
   },
   "stairwell": {
