@@ -59,7 +59,7 @@
     "signaturebase": {
       "repo": "Neo23x0/signature-base",
       "branch": "master",
-      "commit": "a64d7083c60480dac8771b5b8ed3f156c193d93c",
+      "commit": "1e703c529e2cad86c564aed3b973f7b5ffcdcc32",
       "license": "DRL-1.1",
       "copyright": "Florian Roth and the signature-base contributors",
       "include": {
@@ -146,7 +146,7 @@
     "sekoia": {
       "repo": "SEKOIA-IO/Community",
       "branch": "main",
-      "commit": "890f65b1af4a23657d1af844b4eaa8422c39f258",
+      "commit": "81d6998261ebfa68ab9154b651db3421b40da61f",
       "license": "DRL-1.1",
       "copyright": "SEKOIA.IO",
       "include": {
@@ -238,8 +238,8 @@
       "kind": "tarball",
       "url": "https://rules.emergingthreats.net/open/suricata-7.0.3/emerging.rules.tar.gz",
       "version_url": "https://rules.emergingthreats.net/open/suricata-7.0.3/version.txt",
-      "version": "11362",
-      "sha256": "596d6386d0ac7e7184526716aa26dd33914d3ad1a8f606e305f33b47d33596a7",
+      "version": "11363",
+      "sha256": "25becb71c0d2dd78852a8b793ac2e8ec9038bb9fcbab2e05d233b603fecd65ab",
       "license": "BSD-3-Clause and GPL-2.0-only",
       "copyright": "Copyright 2003-2026 Emerging Threats / Proofpoint, Inc.",
       "area": "nids/etopen",

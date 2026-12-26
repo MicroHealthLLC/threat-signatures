@@ -1,4 +1,4 @@
-Neo23x0/signature-base at a64d7083c60480dac8771b5b8ed3f156c193d93c
+Neo23x0/signature-base at 1e703c529e2cad86c564aed3b973f7b5ffcdcc32
 
 # Detection Rule License (DRL) 1.1
 
