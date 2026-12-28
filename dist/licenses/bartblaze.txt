@@ -1,4 +1,4 @@
-bartblaze/Yara-rules at 53d575275173d1beba460e4d7bd911cd1daf27ea
+bartblaze/Yara-rules at f7ef33949d1dba0c35bbf52ca45aa9ce3ddb6f72
 
 MIT License
 
