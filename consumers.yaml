@@ -17,3 +17,4 @@ consumers:
   - {repo: MicroHealthLLC/SimplrSSH, branch: integration}
   - {repo: MicroHealthLLC/SimplrRadio, branch: integration}
   - {repo: MicroHealthLLC/kb-saas, branch: integration}
+  - {repo: MicroHealthLLC/tuerillm, branch: main}

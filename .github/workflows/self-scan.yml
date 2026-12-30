@@ -1,0 +1,45 @@
+name: Self scan
+# This repository's own security scan: the shared workflow it publishes
+# (security-scan.yml), called by path, so a change to a scanner is run on a pull
+# request here before main releases it to every caller. Reports are run
+# artifacts and SARIF in code scanning, as for any caller.
+#
+# A pull request fails on a HIGH or CRITICAL finding, SAST counting only what
+# the pull request introduces; other runs fail only when a scanner did not run.
+# A pull request from a fork has no secrets, and the scanners need AWS_ROLE to
+# pull their FIPS images: it is scanned by the push that merges it.
+on:
+  pull_request:
+  push:
+    branches: [integration]
+  schedule:
+    - cron: "30 2 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: self-scan-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  security:
+    if: >-
+      github.repository == 'MicroHealthLLC/threat-signatures' &&
+      (github.event_name != 'pull_request' ||
+       github.event.pull_request.head.repo.full_name == github.repository)
+    permissions:
+      contents: read
+      actions: read
+      security-events: write # SARIF to code scanning
+      id-token: write # OIDC: AWS role, and which commit's rules run
+    uses: ./.github/workflows/security-scan.yml
+    with:
+      aws_region: ${{ vars.AWS_REGION_EAST_1 }}
+      baseline_ref: ${{ github.base_ref }}
+      fail_on: ${{ github.event_name == 'pull_request' && 'high' || 'none' }}
+      # Nothing here is deployed, so there is no URL to scan.
+      zap: false
+    secrets:
+      AWS_ROLE: ${{ secrets.AWS_ROLE }}
