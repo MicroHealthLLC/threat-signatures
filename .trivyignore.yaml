@@ -20,7 +20,7 @@ secrets:
   - id: stripe-secret-token
     paths: [overrides.yaml, rules.lock.json]
   - id: slack-web-hook
-    paths: [dist/internal.yaml, upstream/opengrep/generic/secrets/security/detected-slack-webhook.yaml]
+    paths: [dist/sast/microhealth/internal.yaml, upstream/opengrep/generic/secrets/security/detected-slack-webhook.yaml]
 misconfigurations:
   # Rule-test fixture: a Dockerfile whose last stage runs as root on purpose.
   - id: DS-0002
