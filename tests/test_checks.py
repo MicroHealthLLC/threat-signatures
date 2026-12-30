@@ -1,6 +1,7 @@
 import hashlib
 import json
 import os
+import subprocess
 import sys
 import unittest
 
@@ -57,6 +58,22 @@ class Contributions(unittest.TestCase):
         good = '<rule id="100500" level="10">\n  <match>evil-tool</match>\n  <description>Tueri: x</description>\n</rule>'
         self.assertEqual(checks.verify(*rule_file("hids", good, "xml")), [])
         self.assertTrue(checks.verify(*rule_file("hids", "<rule id=", "xml")))
+
+    def test_hids_refuses_entities(self):
+        rule = '<rule id="100001" level="5"><description>&x;</description></rule>'
+        for dtd in ('<!DOCTYPE g [<!ENTITY x "y">]>', '<!DOCTYPE g [<!ENTITY x SYSTEM "file:///etc/passwd">]>', '<!ENTITY x "y">'):
+            for text in (dtd + rule, "</group>" + dtd + "<group>" + rule, '<?xml version="1.0"?>' + dtd + rule):
+                self.assertIn("not well-formed XML", checks.check_hids(text) or "")
+
+    def test_a_long_run_of_spaces_does_not_stall_the_splitter(self):
+        # In a child process: a regression would otherwise hang the suite.
+        code = "import yara_split; yara_split.split('rule a :' + ' ' * 200000 + '!'); yara_split.split('private ' * 25000)"
+        subprocess.run([sys.executable, "-c", code], cwd=os.path.dirname(checks.__file__), check=True, timeout=20)
+
+    def test_rule_tags(self):
+        for head in ("rule a : t1 t2 {", "rule a:t1 t2{", "private global rule a\n:\n t1\n t2 \n{"):
+            r = yara_split.split(head + " condition: true }")[0]
+            self.assertEqual((r.name, r.tags), ("a", {"t1", "t2"}))
 
     def test_sast(self):
         good = "rules:\n  - id: t.eval\n    message: eval\n    severity: ERROR\n    languages: [python]\n    pattern: eval($X)\n"

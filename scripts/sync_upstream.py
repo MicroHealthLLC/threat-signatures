@@ -40,6 +40,7 @@ def api(path: str) -> dict:
     tok = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
     if tok:
         req.add_header("Authorization", f"Bearer {tok}")
+    # noopengrep: mh.gitlab.python_urlopen_rule-urllib-urlopen, mh.opengrep.python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected — always https://api.github.com/; the path is built from sources.json in this repository; a sync tool run by the upstream workflow, never by a service.
     with urllib.request.urlopen(req, timeout=60) as r:
         return json.load(r)
 
