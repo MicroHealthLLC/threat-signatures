@@ -3,7 +3,7 @@
  "counts": {
   "hids": 0,
   "mirrored": {
-   "etopen": 52815,
+   "etopen": 52814,
    "ossec": 1439,
    "sigma": 3638
   },
@@ -24,15 +24,15 @@
    "files": {
     "BSD-License.txt": "2fba5e256c061fd24855c2a46d2ecf9f4eed7869cdf3b5a22d53fc26578ae906",
     "LICENSE": "03ecce62500a3fbc131dc41b99b3e69632101542e3fc9a303698ef8578c4d4b3",
-    "MIRROR.json": "3870108f569b2434ac715e2c5e7e08fb4ae38bed82c41ef948b80ad4d70637fc",
+    "MIRROR.json": "b6227e350c90fbb284f9323f010f41c94f0d2b94586d94ba5ad5deab85445a9c",
     "classification.config": "94d360a6a9b47e4d5658b1bf9050407fff8317f47c295c8a801dbc3ecc982bad",
     "gpl-2.0.txt": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
     "rules/botcc.portgrouped.rules": "3daac5427d24c2b31c9d92fb0e28215f1ee8e36012691f4c9f88585370753b7a",
-    "rules/botcc.rules": "ecc323d58477e0ef237f6c88c6a8494347947d7ded2a0f2aaa5c0a41f68d91d6",
-    "rules/ciarmy.rules": "56febc8aad66e6e69ce3224fc3083b4daa8acf5a6aa6104c03c3be4509756a91",
-    "rules/compromised.rules": "5125aa076552820f178126dbbf838932377a23327ac15f44da1622f412ecdd52",
-    "rules/drop.rules": "f8aaac3c53c6ef8dd6d1585d8a157c88ffbcfc267fa01d09fd99c751297858b1",
-    "rules/dshield.rules": "e073a9d133c6a4ab608c0958d544eac1bd5c55b6ce1f35fdb5083a32cab3133f",
+    "rules/botcc.rules": "4b58f788d92398c68d367d6a57becd6d5f3b0245cc6cb28ab2dbf5f8b2cec001",
+    "rules/ciarmy.rules": "261dff9beda9883b0066a7a02bb6d64a84029958a5c077343c661029bed085cb",
+    "rules/compromised.rules": "a4dcb613562da249d90ca74308f37ee8b1a4147a3194243f8a5126b1aacfd831",
+    "rules/drop.rules": "9a653681860e607cc5dbe7417793ab5f79d71d1a344d61091ee098b98a43db46",
+    "rules/dshield.rules": "33c384453a8574b3e2f0f7ddf5d48508e3c0beed8ff47a380035ceb3302d7723",
     "rules/emerging-activex.rules": "8a5b646620841fd88c1afaf208e9c339400da881ca7e9bcb4ad017da4ee55d75",
     "rules/emerging-adware_pup.rules": "33239da856a19eab18613e4bc0e64c0139bc7923762718857b606441c1785e22",
     "rules/emerging-attack_response.rules": "fffe6082d83952d294e0da965830d776a4310e8b620e7426242220f35ec60597",
@@ -52,7 +52,7 @@
     "rules/emerging-imap.rules": "f908bec7f28ac2a0b042d9f2bf2ee85dfc825f2bed1b29805790a81b3d4c800b",
     "rules/emerging-inappropriate.rules": "1ce535b63b23da62b0d07a6261bee8934d2e71dfb6a13013880444570add5190",
     "rules/emerging-info.rules": "069438d52130df8664e3f53653f0b8fc4f748a36e9cc0d9c4c589e4c97f5f659",
-    "rules/emerging-malware.rules": "5693181cf87daba41fb26c5c4d5d6210f76f6b19604e0e7ebf92e801658bb77b",
+    "rules/emerging-malware.rules": "0b8b67a0d1db32a28ab7ae21b059e22ef060d7f287d8f620b733daa4cac0f0f8",
     "rules/emerging-misc.rules": "95160443511f1dc582741bc187937393353599e21d9572cf7060ff457fdb3d6d",
     "rules/emerging-mobile_malware.rules": "45dcc17606045f6d86aa9dadcd0bcc79fff8593f8dfe7aad2e91c7a07158d725",
     "rules/emerging-netbios.rules": "4ca5c143f3ed62566ad679506089ba316d07f8433c17bead52f2a1c74133c1e6",
@@ -73,22 +73,22 @@
     "rules/emerging-user_agents.rules": "3178223084da3dd37b131da8454a95e07683909728ae468f09c871c84651108b",
     "rules/emerging-voip.rules": "a4b76f4c52deb665d81f2f826ab7a355295e30ce1f11aba2b0bf171712337660",
     "rules/emerging-web_client.rules": "ad4aba8725942381c27d4a60deeb2e6e4b465076e7c8580222943b3fe19ad3f4",
-    "rules/emerging-web_server.rules": "d44e0204cc7026df4762a7eef0af00dd89e634d3934520abef29eae979d58a3d",
+    "rules/emerging-web_server.rules": "439a58fd20842bf874ac2e0bae67f750378cc9556de4bceccb5394f8a3909c50",
     "rules/emerging-web_specific_apps.rules": "81ab4435a4cba39c910266b1f71fe0f4ba423ffabdfb7ebcd49def56aaa52302",
     "rules/emerging-worm.rules": "722f4301aa0526738b5dcd2a2620dbc0466fc802ef788d4fce63ad6a00557888",
-    "rules/threatview_CS_c2.rules": "52190f4c27ca6754edb7e682b28fe9b16ecd901fc2830d7287007f232cabfab6",
-    "rules/tor.rules": "f6e03192a29fe0177cdb8cb0613002c5858276cb08f23903a2146dbc05410302"
+    "rules/threatview_CS_c2.rules": "83c2a26d81d3a732985128089d2757d64262e2a3258b52f2d966d6653a4843f5",
+    "rules/tor.rules": "1ef64abea2e3baccc260a0d7eb4c094be950d922954117f0e8ae891db4cc4c11"
    },
    "kept": 55,
    "license": "BSD-3-Clause and GPL-2.0-only",
-   "pin": "151308d12cf560343202644dda7afebf486c8e7985a9a06d217f0b96edc4b822",
-   "rules": 52815
+   "pin": "8a34547eddb20d44a5c20c55edd02ac3cf6d0b06079d7fd3e6c268fcf1249175",
+   "rules": 52814
   },
   "ossec": {
    "dropped": {},
    "files": {
     "LICENSE": "9c09723e3b8610593c48e5cbb47b6a9dcbafd9e83e5bfb3e5e7e287b8f985f3f",
-    "MIRROR.json": "b9a6363cd8815729f012093d6dc1fe85869069ab6f8b1c554f63d73273474243",
+    "MIRROR.json": "21004a782a4f0ae8f6390f4f90459c3cb8137ff26334d36c792424c3b7f8f996",
     "decoder.xml": "262ec808c1dffc436a80a642117f1aa6e8531e17d6374339bdf41517ecbd74fa",
     "ossec-server.conf": "f7da251a9dad89c57706cbfc521f341e177f3327982345186620199999ce0b17",
     "rules/apache_rules.xml": "b75258c15ad26c8eb52d942c676d4bc6400aa797e576e9b43d01cad85af80b9c",
@@ -239,14 +239,14 @@
    },
    "kept": 148,
    "license": "GPL-2.0-only",
-   "pin": "14efe057c307e8ef2a69c165c69006b54130f02c",
+   "pin": "833323f1218dfdcb13e4b5a6746ee07e8ccbe87e",
    "rules": 1439
   },
   "sigma": {
    "dropped": {},
    "files": {
     "LICENSE": "4213ed7e21d9435b0aa0aa7d11016e6ab3e4664fa71738ff507306fadce79597",
-    "MIRROR.json": "ae251ca0fa38db9d7c76c52cc8c7cb965012c0852a8107ae179e2bdbf45b066d",
+    "MIRROR.json": "d03d54203eebac9e209b77e0528f1f8472ff68faedf9ddd42b34052d96bf417e",
     "regression_data/rules-emerging-threats/2019/TA/Operation-Wocao/proc_creation_win_apt_wocao/1cfac73c-be78-4f9a-9b08-5bde0c3953ab.json": "a2187887c4bbb50c6a7408dfccb22c9848554ed4740cab234b90444d2a2d12e9",
     "regression_data/rules-emerging-threats/2021/Malware/BlackByte/proc_creation_win_malware_blackbyte_ransomware/999e8307-a775-4d5f-addc-4855632335be.json": "173128c2c6e7f7a525cdd20420e029b3545e2c6508f85c2e874066bb6da77835",
     "regression_data/rules-emerging-threats/2021/Malware/BlackByte/registry_set_win_malware_blackbyte_privesc_registry/83314318-052a-4c90-a1ad-660ece38d276.json": "7162e1ae8648c80caa16672b915fc8ffbdaa07d62dce56b9042e3175b71cca48",
@@ -1112,7 +1112,7 @@
     "rules-emerging-threats/2024/TA/DPRK/dns_query_win_apt_dprk_malicious_domains.yml": "78ff99c1b3ccb3faea4a7c6a55379fb9f43760bc953278005d70b805eab9f73a",
     "rules-emerging-threats/2024/TA/FIN7/proc_creation_win_apt_fin7_exploitation_indicators.yml": "498c811b09352f9308549bc9e3f52e87cebc60d294b6d116df5a95b939220bb8",
     "rules-emerging-threats/2024/TA/Forest-Blizzard/file_event_win_apt_forest_blizzard_activity.yml": "749032c71332ba6f2793e3ec59925c208818c176894f000826e1320b641dd7bd",
-    "rules-emerging-threats/2024/TA/Forest-Blizzard/file_event_win_apt_forest_blizzard_constrained_js.yml": "a14454dd408587511f07c715acbc253d38f262b10d4adce38fde46f7fca27370",
+    "rules-emerging-threats/2024/TA/Forest-Blizzard/file_event_win_apt_forest_blizzard_constrained_js.yml": "de080fa988c6f5ffc829df16da4d80e061e62f82d66c0f50bed80dc61a9cdcdb",
     "rules-emerging-threats/2024/TA/Forest-Blizzard/proc_creation_win_apt_forest_blizzard_activity.yml": "1ffd73c4226d3bba32a86b2b649a5744278f2405888a6167dc62bdb114f7b36a",
     "rules-emerging-threats/2024/TA/Forest-Blizzard/registry_set_apt_forest_blizzard_custom_protocol_handler.yml": "a1580ebbf029664e7a5e5f91a360eacc3827857bfe3352067bc7ef49b9d38a6f",
     "rules-emerging-threats/2024/TA/Forest-Blizzard/registry_set_apt_forest_blizzard_custom_protocol_handler_dll.yml": "d041b204f1e1703f7cd220ee0361619f016361e37a456c59aabaf44e32f3fe64",
@@ -3135,7 +3135,7 @@
     "rules/windows/process_creation/proc_creation_win_hktl_cobaltstrike_process_patterns.yml": "6de1df3583feec2e612cd413230663a9e7734ecbdb90c96d09a91adbdeb1bc10",
     "rules/windows/process_creation/proc_creation_win_hktl_coercedpotato.yml": "8f37c7228beff73c469ae9ed0013839e9081dd7aae38fb1de5824db63ef4ecca",
     "rules/windows/process_creation/proc_creation_win_hktl_covenant.yml": "e7669204f2abbc65cdbd4662ba37838b19309d5cdf0251c59b6b9af669c8b772",
-    "rules/windows/process_creation/proc_creation_win_hktl_crackmapexec_execution.yml": "b5025160d8050b272b0801762cf4d6cdb0c128980bf5c69261ef55568bcb2c71",
+    "rules/windows/process_creation/proc_creation_win_hktl_crackmapexec_execution.yml": "8501aa4e99c5318038f1bc8dd708763010ff989f6cbb8e2dc80d688416d75510",
     "rules/windows/process_creation/proc_creation_win_hktl_crackmapexec_execution_patterns.yml": "50ac206f681a74ce81e033c3b5f09e99f8c83b163379ae572341515822664519",
     "rules/windows/process_creation/proc_creation_win_hktl_crackmapexec_patterns.yml": "5a17890c7c5452a124e94b6a88c2c59e6ee619750a540582d6ed082a7a001f95",
     "rules/windows/process_creation/proc_creation_win_hktl_crackmapexec_powershell_obfuscation.yml": "2930e5798428d3c325c19393d148906e2edf87c868aac0ea2c2b1eeb4605164a",
@@ -4362,7 +4362,7 @@
    },
    "kept": 4113,
    "license": "DRL-1.1",
-   "pin": "7e5653f48a85fd2e12f79f2ead7451776e49dce0",
+   "pin": "7421f5e4ffa9edc630c54fcd7dd34c57203ac1c8",
    "rules": 3638
   }
  },
