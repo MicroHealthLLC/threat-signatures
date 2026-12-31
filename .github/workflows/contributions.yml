@@ -27,6 +27,7 @@ jobs:
       contents: write
       pull-requests: write
     steps:
+      # noopengrep: mh.opengrep.yaml.github-actions.security.pull-request-target-code-checkout.pull-request-target-code-checkout — this checks out the BASE branch, never the pull request's code; tests/test_workflow.py holds it to base.ref.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # actions/checkout v7.0.1
         with:
           ref: ${{ github.event.pull_request.base.ref }}

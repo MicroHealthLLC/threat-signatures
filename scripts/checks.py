@@ -9,6 +9,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+# noopengrep: mh.opengrep.python.lang.security.use-defused-xml.use-defused-xml — its one use, check_hids, parses inside a <group> element, where XML allows no DOCTYPE, so no entity can be declared (tests/test_checks.py test_hids_refuses_entities); this file is standard library only.
 import xml.etree.ElementTree as ET
 
 import purpose

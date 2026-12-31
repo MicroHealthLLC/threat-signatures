@@ -2,7 +2,7 @@
 # Derived by MicroHealth from upstream/opengrep/generic/secrets/gitleaks/private-key.yaml
 # (mh.opengrep.generic.secrets.gitleaks.private-key.private-key, disabled in overrides.yaml in favour of this copy).
 # Change: a PEM armour whose whole body is one template interpolation
-# (`-----BEGIN OPENSSH PRIVATE KEY-----\n${lines.join('\n')}\n-----END ...`)
+# (an OPENSSH armour around `${lines.join('\n')}`)
 # is code that encodes a key made at run time, not a key; it no longer
 # matches. Any literal key material between the armour lines still does.
 # The body is also matched lazily (`*?`, was `*`), so each armoured block is
@@ -10,7 +10,7 @@
 # last END in the file, which no exclusion could then tell apart.
 # Narrowed after Fluenta (2026-10-14): an armour whose whole body is an
 # ellipsis (`...` or `…`), e.g. an input placeholder
-# `'-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----'`, shows the
+# that is only the BEGIN line, `...` and the END line, shows the
 # shape of a key and holds no key material; it no longer matches (2 hits in
 # Fluenta). Any body with key characters is still reported.
 rules:

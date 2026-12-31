@@ -32,7 +32,6 @@ import re
 import sys
 import tarfile
 import urllib.request
-import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -45,7 +44,7 @@ CACHE = os.path.join(ROOT, ".cache")
 MAX_ARCHIVE = 96 << 20
 MAX_MEMBER = 64 << 20
 # A member name upstream may use: no separator games, no absolute path.
-NAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9_.\-]*(/[A-Za-z0-9][A-Za-z0-9_.\-]*)*$")
+NAME_PART = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.\-]*")
 
 
 class MirrorError(Exception):
@@ -53,7 +52,7 @@ class MirrorError(Exception):
 
 
 def _safe(name: str) -> bool:
-    return bool(NAME_RE.match(name)) and ".." not in name.split("/")
+    return all(NAME_PART.fullmatch(part) for part in name.split("/"))
 
 
 def fetch_tarball(url: str, sha256: str) -> dict[str, bytes]:
