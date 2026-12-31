@@ -9,7 +9,10 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 
-_HEAD = re.compile(r"\b((?:(?:private|global)\s+)*)rule\s+([A-Za-z_][A-Za-z0-9_]*)\s*(?::\s*([A-Za-z0-9_\s]+?))?\s*\{")
+# Contributions are untrusted, so no two neighbouring parts may match the same
+# whitespace: `:\s*([\w\s]+?)\s*\{` took cubic time on a long run of spaces.
+# noopengrep: mh.opengrep.python.lang.security.audit.regex-dos.regex_dos — the repeated group is bounded and each repeat starts with a fixed word; tests/test_checks.py times it on 200,000 characters.
+_HEAD = re.compile(r"\b((?:(?:private|global)\s+){0,8})rule\s+([A-Za-z_][A-Za-z0-9_]*)\s*(?::([A-Za-z0-9_\s]+))?\{")
 _IMPORT = re.compile(r'^\s*import\s+"([^"]+)"', re.M)
 _WORD = re.compile(r"[A-Za-z_]+")
 _IDENT = re.compile(r"\b[A-Za-z_][A-Za-z0-9_]*\b")
@@ -199,7 +202,8 @@ def add_meta(rule: Rule, pairs: list[tuple[str, str]]) -> str:
     if m:
         return rule.text[: m.end()] + ("" if rule.text[m.end() - 1] == "\n" else "\n") + lines + rule.text[m.end() :]
     m = re.search(r"\{", clean)
-    assert m
+    if not m:
+        raise ValueError(f"rule {rule.name} has no body")
     return rule.text[: m.end()] + "\n    meta:\n" + lines + rule.text[m.end() :].lstrip("\n")
 
 

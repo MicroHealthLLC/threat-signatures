@@ -60,6 +60,7 @@ def fetch(repo: str, commit: str) -> dict[str, bytes]:
     if not os.path.exists(cached):
         url = f"https://codeload.github.com/{repo}/tar.gz/{commit}"
         req = urllib.request.Request(url, headers={"User-Agent": "threat-signatures-build"})
+        # noopengrep: mh.gitlab.python_urlopen_rule-urllib-urlopen, mh.opengrep.python.lang.security.audit.dynamic-urllib-use-detected.dynamic-urllib-use-detected — always https://codeload.github.com/; the repository and commit come from sources.json in this repository; a build tool, never a service.
         with urllib.request.urlopen(req, timeout=120) as r:
             data = r.read()
         tmp = cached + ".part"
