@@ -1,7 +1,7 @@
 {
  "mirror": "ossec",
  "upstream": "ossec/ossec-hids",
- "pin": "833323f1218dfdcb13e4b5a6746ee07e8ccbe87e",
+ "pin": "9a7aaf308fa5f6a901809b1288b0f2b229f3dc90",
  "license": "GPL-2.0-only",
  "copyright": "Copyright (C) 2003-2013 Trend Micro Inc.",
  "note": "OSSEC's own decoders and rules, the host IDS corpus. GPL-2.0-only throughout, so it is mirrored whole and never merged with anything. ossec-server.conf is carried so a consumer can read the <include> order; the regression events under contrib/ossec-testing are carried so the engine can replay them."
