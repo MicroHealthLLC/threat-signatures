@@ -1,7 +1,7 @@
 {
  "mirror": "sigma",
  "upstream": "SigmaHQ/sigma",
- "pin": "7421f5e4ffa9edc630c54fcd7dd34c57203ac1c8",
+ "pin": "a75d8c60219e454740c88a104b2526ad94bb03ba",
  "license": "DRL-1.1",
  "copyright": "Copyright SigmaHQ and the rule authors",
  "note": "SigmaHQ's detection rules under the Detection Rule License 1.1. The rules are mirrored as SigmaHQ writes them; which statuses a consumer imports and how they are translated is the consumer's policy, not this repository's. regression_data/ carries SigmaHQ's own regression events, which a consumer replays against the rule they belong to. rules-threat-hunting, -placeholder, -compliance, -dfir, deprecated and unsupported are not mirrored: they are not verdicts about a host."
